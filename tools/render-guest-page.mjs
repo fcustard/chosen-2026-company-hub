@@ -56,7 +56,7 @@ export function renderGuestPage(data, company = [], creativeTeam = null) {
 <meta name="twitter:image:alt" content="CHOSEN: The Story Before the Manger. December 20, 2026, 6 PM, Sunrise, Florida. Free admission.">
 <link rel="preload" as="image" href="${asset}chosen-hero.webp" media="(min-width: 1051px)">
 <link rel="preload" as="image" href="${asset}chosen-hero-mobile.webp" media="(max-width: 1050px)">
-<link rel="stylesheet" href="${asset}guest.css?v=20261116-creative1">
+<link rel="stylesheet" href="${asset}guest.css?v=20261130-title-star">
 ${generalFlyersStylesheet}
 <script type="application/ld+json">${json(schema)}</script>
 <script src="${asset}guest.js?v=20261111-3" defer></script>
@@ -74,7 +74,7 @@ ${generalFlyersStylesheet}
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-inner wrap"><div class="hero-copy">
     <p class="eyebrow"><span aria-hidden="true">✦</span> The Faith Center presents</p>
-    <h1 id="show-title">CHOSEN</h1><p class="subtitle">The Story Before the Manger</p>
+    <h1 id="show-title">CH<span class="title-o">O</span>SEN</h1><p class="subtitle">The Story Before the Manger</p>
     <div class="gold-rule" aria-hidden="true"></div>
     <h2>${esc(g.hook)}</h2>
     <p class="hero-description">A Broadway-style Christmas production that brings Mary and Joseph’s story to life through music, dance, and drama.</p>
