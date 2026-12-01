@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:07:49.325Z",
+  "updated": "2026-12-01T23:38:17.131Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -27,7 +27,7 @@
     "status": "CONFIRMED",
     "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
     "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Dancers + youth work first (youth release time TBD)",
+    "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Teen Dancers",
     "callGroups": [],
     "calledPeople": [],
     "calledPeopleIds": [],
@@ -60,7 +60,7 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Dancers + youth work first (youth release time TBD)",
+        "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Teen Dancers",
         "callGroups": [],
         "calledPeople": [],
         "calledPeopleIds": [],
@@ -157,7 +157,7 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Dancers + youth work first (youth release time TBD)",
+        "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Teen Dancers",
         "callGroups": [],
         "calledPeople": [],
         "calledPeopleIds": [],
@@ -5286,7 +5286,7 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Dancers + youth work first (youth release time TBD)",
+        "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Teen Dancers",
         "callGroups": [],
         "calledPeople": [],
         "calledPeopleIds": [],
@@ -10783,7 +10783,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-01T05:07:49.329Z",
+    "updated": "2026-12-01T23:38:17.139Z",
     "kind": "scripts"
   },
   "music": {
@@ -11152,7 +11152,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-01T05:07:49.329Z",
+    "updated": "2026-12-01T23:38:17.139Z",
     "kind": "music"
   }
 }
