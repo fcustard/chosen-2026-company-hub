@@ -56,7 +56,7 @@ export function renderGuestPage(data, company = [], creativeTeam = null) {
 <meta name="twitter:image:alt" content="CHOSEN: The Story Before the Manger. December 20, 2026, 6 PM, Sunrise, Florida. Free admission.">
 <link rel="preload" as="image" href="${asset}chosen-hero.webp" media="(min-width: 1051px)">
 <link rel="preload" as="image" href="${asset}chosen-hero-mobile.webp" media="(max-width: 1050px)">
-<link rel="stylesheet" href="${asset}guest.css?v=20261130-title-star">
+<link rel="stylesheet" href="${asset}guest.css?v=20261201-brand-stars">
 ${generalFlyersStylesheet}
 <script type="application/ld+json">${json(schema)}</script>
 <script src="${asset}guest.js?v=20261111-3" defer></script>
@@ -64,7 +64,7 @@ ${generalFlyersStylesheet}
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="header-inner"><a class="small-brand" href="chosen.html" aria-label="CHOSEN home">CHOSEN<span>The Faith Center</span></a>
+  <div class="header-inner"><a class="small-brand" href="chosen.html" aria-label="CHOSEN home">CH<span class="title-o">O</span>SEN<span class="brand-subtitle">The Faith Center</span></a>
   <nav aria-label="Show navigation"><a href="#story">The Story</a>${hasPreview ? '<a href="#preview">Preview</a>' : ''}<a href="#cast">The Cast</a>${creativeSection ? '<a href="#creative-team">Creative Team</a>' : ''}<a href="#details">Plan Your Visit</a><a href="#share-flyers">Share Flyers</a></nav>
   <a class="header-cta" href="resources/marketing/chosen-2026.ics" download="chosen-2026.ics">Save the Date<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
 </header>
@@ -104,7 +104,7 @@ ${creativeSection}
 <section class="invite-section"><div class="wrap"><p class="eyebrow ink">Good things are better together</p><h2>Who will you bring?</h2><p>Send a little hope their way. Invite someone to CHOSEN.</p><div class="share-actions"><a class="button dark" href="${esc('https://wa.me/?text=' + encodeURIComponent(g.share_text + '\n' + e.url))}" target="_blank" rel="noopener">Invite on WhatsApp <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a><button class="button light" id="share-show" type="button">Share the Show <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></button><button class="copy-link" id="copy-show" type="button">Copy Link</button></div><p id="share-status" role="status" aria-live="polite"></p><p id="manual-share" hidden>Copy this link: <a href="${esc(e.url)}">${esc(e.url)}</a></p></div></section>
 <div class="wrap">${renderGeneralFlyers()}</div>
 </main>
-<footer><div class="wrap footer-inner"><a class="footer-brand" href="chosen.html">CHOSEN<span>The Story Before the Manger</span></a><p>The Faith Center · Sunrise, Florida<br>December 20, 2026 · 6:00 PM · Free admission</p><a href="https://thefaithcenterint.org/" target="_blank" rel="noopener">Visit The Faith Center <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></footer>
+<footer><div class="wrap footer-inner"><a class="footer-brand" href="chosen.html" aria-label="CHOSEN: The Story Before the Manger">CH<span class="title-o">O</span>SEN<span class="brand-subtitle">The Story Before the Manger</span></a><p>The Faith Center · Sunrise, Florida<br>December 20, 2026 · 6:00 PM · Free admission</p><a href="https://thefaithcenterint.org/" target="_blank" rel="noopener">Visit The Faith Center <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></footer>
 <div class="mobile-attend"><p>DEC 20 <span>6 PM · FREE ADMISSION</span></p><a href="resources/marketing/chosen-2026.ics" download="chosen-2026.ics">Save the Date <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
 </body></html>`;
 }
