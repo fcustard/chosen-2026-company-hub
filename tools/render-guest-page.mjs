@@ -77,7 +77,7 @@ ${generalFlyersStylesheet}
     <h1 id="show-title">CHOSEN</h1><p class="subtitle">The Story Before the Manger</p>
     <div class="gold-rule" aria-hidden="true"></div>
     <h2>${esc(g.hook)}</h2>
-    <p class="hero-description">A Christmas stage production<br class="desktop-break"> told through music, dance, and drama.</p>
+    <p class="hero-description">A Broadway-style Christmas production that brings Mary and Joseph’s story to life through music, dance, and drama.</p>
     <p class="hero-date"><time datetime="2026-12-20T18:00:00-05:00">Sunday, December 20, 2026 · 6:00 PM</time><span>Sunrise, Florida <i aria-hidden="true">·</i> <strong>Free admission</strong></span></p>
     <div class="actions">${calendar}<a class="text-link" href="#details">Plan Your Visit <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
   </div></div>
