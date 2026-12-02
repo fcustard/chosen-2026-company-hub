@@ -104,6 +104,17 @@ export function mergeFutureCalendarRows(rows, personalRows, company, published, 
   }
   for (const [key, calls] of personal) {
     const event = incoming.get(key);
+    // Keep Full Company inclusive when Personal Calls supplies exceptions.
+    // Materialize every active person with the event window, then retain the
+    // approved individual overrides. The public browsing labels stay intact.
+    if (event.calledGroups.includes('Full Company')) {
+      event.callGroups = [...event.calledGroups];
+      const first = event.start.match(/\d{1,2}:\d{2} [AP]M$/)[0];
+      const last = event.end.match(/\d{1,2}:\d{2} [AP]M$/)[0];
+      for (const person of company.people) {
+        if (!calls.has(person.id)) calls.set(person.id, { name:person.name, first, last });
+      }
+    }
     if (event.calledPeopleIds.some(id => !calls.has(id))) throw new Error('Incomplete personal call roster: ' + key);
     event.calledPeopleIds = [...calls.keys()];
     event.calledPeople = [...calls.values()].map(p => p.name);

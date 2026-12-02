@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createCalendarBaseline } from './calendar-merge.mjs';
 import { mergeFutureCalendarRows } from './future-calendar-source.mjs';
+import { personMatchesCall, personalCallSummary } from '../personal-calls.js';
 
 const header = Array(27).fill('');
 Object.assign(header, { 0:'Date', 4:'Rehearsal Plan', 5:'Who Is Called', 9:'Event Key',
@@ -49,4 +50,19 @@ test('invalid, incomplete, duplicate, or unconfirmed future calls stop publicati
 test('future source edits retain the existing conflict protection for reviewed overrides', () => {
   const f=fixture(); f.published[1].work='Reviewed override'; f.rows[1][4]='New source edit';
   assert.throws(()=>merge(f),/reviewed Hub override/);
+});
+
+test('Full Company personal exceptions preserve every active person and complete windows', () => {
+  const f = fixture();
+  f.rows[1][23] = '';
+  f.rows[1][24] = 'Full Company';
+  f.personal[1][5] = '8:30 PM';
+  const call = merge(f).rehearsals[1];
+  assert.deepEqual(call.calledGroups, []);
+  assert.deepEqual(call.callGroups, ['Full Company']);
+  assert.equal(call.calledPeopleIds.length, f.company.people.length);
+  for (const person of f.company.people) assert.ok(personMatchesCall(person, call));
+  assert.equal(personalCallSummary(f.company.people[0], call).report, '6:30 PM');
+  assert.equal(personalCallSummary(f.company.people[0], call).through, '8:30 PM');
+  assert.equal(personalCallSummary(f.company.people[1], call).through, '9:30 PM');
 });

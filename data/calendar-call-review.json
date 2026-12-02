@@ -239,5 +239,55 @@
     "sourceRange": "Master Calendar F48:AA56",
     "decision": "Full Company; READY for all nine remaining scheduled rehearsals. Existing event windows and stated dancer timing retained. Replaced targeted/TBD call wording where it conflicted with Full Company. No future Personal Calls rows exist that could narrow the roster.",
     "publicationScope": "Calendar-only activation; preserve script and show-day calls."
+  },
+  "childrenDecemberReleasePolicy": {
+    "approvedAt": "2026-12-02T23:16:46.795Z",
+    "source": "Director clarified: only children with acting parts in Scenes 10–12 stay after 8:30 PM before tech week; all children stay full length during tech week.",
+    "earlyReleaseNames": [
+      "Alexandria Platt",
+      "Annalise Mongeois",
+      "Ariella Davidson",
+      "Nelcia Fostin"
+    ],
+    "lateActingExceptions": [
+      {
+        "name": "Delvin Rogers Jr",
+        "role": "Young Shepherd",
+        "scenes": [
+          12
+        ]
+      },
+      {
+        "name": "Gelvina Maxime",
+        "role": "Nia",
+        "scenes": [
+          10,
+          12
+        ]
+      },
+      {
+        "name": "James Myers",
+        "role": "Simon",
+        "scenes": [
+          10,
+          12
+        ]
+      }
+    ],
+    "earlyReleaseEventKeys": [
+      "CHOSEN-20261202-REH",
+      "CHOSEN-20261203-REH",
+      "CHOSEN-20261209-REH",
+      "CHOSEN-20261210-REH"
+    ],
+    "techWeekEventKeys": [
+      "CHOSEN-20261216-REH",
+      "CHOSEN-20261217-REH",
+      "CHOSEN-20261219-REH"
+    ],
+    "personalCallsRange": "Personal Calls!A363:G390",
+    "sourceRange": "Master Calendar F48:AA56",
+    "decision": "8:30 PM evening release for children without acting parts in Scenes 10–12 before tech week. Saturday windows end at 2:00 PM. Full scheduled calls for all children from Dec 16. Keep every active company member invited while materializing complete personal windows for calls with exceptions.",
+    "publicationScope": "Calendar-only; existing scripts, event dates, venue access, and show-day calls preserved."
   }
 }
