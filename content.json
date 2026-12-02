@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:28:57.315Z",
+  "updated": "2026-12-02T22:48:38.037Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -28,15 +28,23 @@
     "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
     "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
     "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Teen Dancers",
-    "callGroups": [],
+    "callGroups": [
+      "Full Company",
+      "Dancers",
+      "Children/Youth"
+    ],
     "calledPeople": [],
     "calledPeopleIds": [],
-    "calledGroups": [],
-    "exactCallStatus": "REVIEW",
+    "calledGroups": [
+      "Full Company",
+      "Dancers",
+      "Children/Youth"
+    ],
+    "exactCallStatus": "READY",
     "callDataVersion": 3,
     "work": "Memory check; sequence cleanup; music/choreo refresh",
     "focus": "",
-    "prep": "Section assignments will be posted after Dec. 2 reassembly notes.",
+    "prep": "Full Company is called for this rehearsal.",
     "notice": "",
     "changeType": ""
   },
@@ -61,15 +69,23 @@
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Teen Dancers",
-        "callGroups": [],
+        "callGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Memory check; sequence cleanup; music/choreo refresh",
         "focus": "",
-        "prep": "Section assignments will be posted after Dec. 2 reassembly notes.",
+        "prep": "Full Company is called for this rehearsal.",
         "notice": "",
         "changeType": ""
       },
@@ -88,12 +104,18 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30PM–8:30 PM-Dancers\n 6:30PM–9:30 PM — Full Company /  targeted sections (section assignments TBD)",
-        "callGroups": [],
+        "called": "6:30PM–8:30 PM-Dancers\n 6:30PM–9:30 PM — Full Company",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Full or split run; microphone technique if equipment available",
         "focus": "",
@@ -158,15 +180,23 @@
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Teen Dancers",
-        "callGroups": [],
+        "callGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Memory check; sequence cleanup; music/choreo refresh",
         "focus": "",
-        "prep": "Section assignments will be posted after Dec. 2 reassembly notes.",
+        "prep": "Full Company is called for this rehearsal.",
         "notice": "",
         "changeType": ""
       },
@@ -185,12 +215,18 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30PM–8:30 PM-Dancers\n 6:30PM–9:30 PM — Full Company /  targeted sections (section assignments TBD)",
-        "callGroups": [],
+        "called": "6:30PM–8:30 PM-Dancers\n 6:30PM–9:30 PM — Full Company",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Full or split run; microphone technique if equipment available",
         "focus": "",
@@ -262,7 +298,7 @@
         "callDataVersion": 3,
         "work": "No-stop run; notes after",
         "focus": "",
-        "prep": "Specific call list will be posted after NO-STOP RUN #1.",
+        "prep": "Full Company is called.",
         "notice": "",
         "changeType": ""
       },
@@ -281,12 +317,18 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Targeted problem-scene cast + vocal/band leads (specific call list TBD after Dec. 9 run notes)/ 6:30 PM- 8:30 PM Dance Ensemble",
-        "callGroups": [],
+        "called": "6:30–9:30 PM — Full Company + vocal/band leads/ 6:30 PM- 8:30 PM Dance Ensemble",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Music transitions; mic technique; targeted fixes",
         "focus": "",
@@ -324,7 +366,7 @@
         "callDataVersion": 3,
         "work": "Main-stage run + props/costume + tech elements available",
         "focus": "",
-        "prep": "Emergency fixes only; no new creative material. Specific call list will be posted after NO-STOP RUN #2.",
+        "prep": "Emergency fixes only; no new creative material. Full Company is called.",
         "notice": "",
         "changeType": ""
       },
@@ -343,16 +385,22 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Targeted cast + Vocal Company (specific call list TBD after Dec. 12 run notes)\n 6:30-9:30PM Dance Ensemble/",
-        "callGroups": [],
+        "called": "6:30–9:30 PM — Full Company + Vocal Company\n 6:30-9:30PM Dance Ensemble/",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Vocals; dialogue trouble spots; emergency fixes only",
         "focus": "",
-        "prep": "Final cue-pickup call list will be posted after Dec. 16 notes.",
+        "prep": "Full Company is called for the final notes rehearsal.",
         "notice": "",
         "changeType": ""
       },
@@ -371,12 +419,20 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Full Company + Dancers +Crew as called (final department/cast call list TBD)",
-        "callGroups": [],
+        "called": "6:30–9:30 PM — Full Company + Dancers + Crew/Tech",
+        "callGroups": [
+          "Full Company",
+          "Dancers",
+          "Crew/Tech"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers",
+          "Crew/Tech"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Final room run / cue pickup; production crew check",
         "focus": "",
@@ -5287,15 +5343,23 @@
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "6:30 PM–8:30 PM-Dancers\n 6:30pm–9:30 PM — Full Company; Teen Dancers",
-        "callGroups": [],
+        "callGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Memory check; sequence cleanup; music/choreo refresh",
         "focus": "",
-        "prep": "Section assignments will be posted after Dec. 2 reassembly notes.",
+        "prep": "Full Company is called for this rehearsal.",
         "notice": "",
         "changeType": ""
       },
@@ -5314,12 +5378,18 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30PM–8:30 PM-Dancers\n 6:30PM–9:30 PM — Full Company /  targeted sections (section assignments TBD)",
-        "callGroups": [],
+        "called": "6:30PM–8:30 PM-Dancers\n 6:30PM–9:30 PM — Full Company",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Full or split run; microphone technique if equipment available",
         "focus": "",
@@ -5391,7 +5461,7 @@
         "callDataVersion": 3,
         "work": "No-stop run; notes after",
         "focus": "",
-        "prep": "Specific call list will be posted after NO-STOP RUN #1.",
+        "prep": "Full Company is called.",
         "notice": "",
         "changeType": ""
       },
@@ -5410,12 +5480,18 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Targeted problem-scene cast + vocal/band leads (specific call list TBD after Dec. 9 run notes)/ 6:30 PM- 8:30 PM Dance Ensemble",
-        "callGroups": [],
+        "called": "6:30–9:30 PM — Full Company + vocal/band leads/ 6:30 PM- 8:30 PM Dance Ensemble",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Music transitions; mic technique; targeted fixes",
         "focus": "",
@@ -5453,7 +5529,7 @@
         "callDataVersion": 3,
         "work": "Main-stage run + props/costume + tech elements available",
         "focus": "",
-        "prep": "Emergency fixes only; no new creative material. Specific call list will be posted after NO-STOP RUN #2.",
+        "prep": "Emergency fixes only; no new creative material. Full Company is called.",
         "notice": "",
         "changeType": ""
       },
@@ -5472,16 +5548,22 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Targeted cast + Vocal Company (specific call list TBD after Dec. 12 run notes)\n 6:30-9:30PM Dance Ensemble/",
-        "callGroups": [],
+        "called": "6:30–9:30 PM — Full Company + Vocal Company\n 6:30-9:30PM Dance Ensemble/",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Vocals; dialogue trouble spots; emergency fixes only",
         "focus": "",
-        "prep": "Final cue-pickup call list will be posted after Dec. 16 notes.",
+        "prep": "Full Company is called for the final notes rehearsal.",
         "notice": "",
         "changeType": ""
       },
@@ -5500,12 +5582,20 @@
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Full Company + Dancers +Crew as called (final department/cast call list TBD)",
-        "callGroups": [],
+        "called": "6:30–9:30 PM — Full Company + Dancers + Crew/Tech",
+        "callGroups": [
+          "Full Company",
+          "Dancers",
+          "Crew/Tech"
+        ],
         "calledPeople": [],
         "calledPeopleIds": [],
-        "calledGroups": [],
-        "exactCallStatus": "REVIEW",
+        "calledGroups": [
+          "Full Company",
+          "Dancers",
+          "Crew/Tech"
+        ],
+        "exactCallStatus": "READY",
         "callDataVersion": 3,
         "work": "Final room run / cue pickup; production crew check",
         "focus": "",
@@ -10399,19 +10489,24 @@
     ],
     "groups": [
       {
+        "id": "children-youth",
+        "name": "Children/Youth",
+        "count": 2
+      },
+      {
         "id": "crew-tech",
         "name": "Crew/Tech",
-        "count": 4
+        "count": 6
       },
       {
         "id": "dancers",
         "name": "Dancers",
-        "count": 8
+        "count": 18
       },
       {
         "id": "full-company",
         "name": "Full Company",
-        "count": 10
+        "count": 20
       }
     ],
     "count": 10,
@@ -10783,7 +10878,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-02T18:28:57.322Z",
+    "updated": "2026-12-02T22:48:38.044Z",
     "kind": "scripts"
   },
   "music": {
@@ -11152,7 +11247,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-02T18:28:57.322Z",
+    "updated": "2026-12-02T22:48:38.044Z",
     "kind": "music"
   }
 }
