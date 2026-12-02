@@ -221,5 +221,23 @@
       "CHOSEN-20261112-REH"
     ],
     "purpose": "Publish director-approved November 11/12 calendar changes using the calendar-only workflow; do not wait on a separate Master Script refresh."
+  },
+  "remainingRehearsalsFullCompany": {
+    "approvedAt": "2026-12-02T22:46:16.805Z",
+    "source": "Director instruction: update the Hub so the full company gets all remaining rehearsals in My Calls, including December 2.",
+    "eventKeys": [
+      "CHOSEN-20261202-REH",
+      "CHOSEN-20261203-REH",
+      "CHOSEN-20261205-REH",
+      "CHOSEN-20261209-REH",
+      "CHOSEN-20261210-REH",
+      "CHOSEN-20261212-REH",
+      "CHOSEN-20261216-REH",
+      "CHOSEN-20261217-REH",
+      "CHOSEN-20261219-REH"
+    ],
+    "sourceRange": "Master Calendar F48:AA56",
+    "decision": "Full Company; READY for all nine remaining scheduled rehearsals. Existing event windows and stated dancer timing retained. Replaced targeted/TBD call wording where it conflicted with Full Company. No future Personal Calls rows exist that could narrow the roster.",
+    "publicationScope": "Calendar-only activation; preserve script and show-day calls."
   }
 }
