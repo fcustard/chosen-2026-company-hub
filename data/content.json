@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:18:16.411Z",
+  "updated": "2026-12-03T18:37:56.034Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -13,25 +13,24 @@
     "calendarFeed": "https://fcustard.github.io/chosen-2026-company-hub/chosen-calendar.ics"
   },
   "nextRehearsal": {
-    "id": "CHOSEN-20261202-REH",
-    "eventKey": "CHOSEN-20261202-REH",
-    "start": "2026-12-02T23:30:00.000Z",
-    "end": "2026-12-03T02:30:00.000Z",
-    "date": "December 2, 2026",
-    "dateIso": "2026-12-02",
-    "day": "Wednesday",
-    "dateLabel": "December 2, 2026",
-    "dayLabel": "Wednesday",
+    "id": "CHOSEN-20261203-REH",
+    "eventKey": "CHOSEN-20261203-REH",
+    "start": "2026-12-03T23:30:00.000Z",
+    "end": "2026-12-04T02:30:00.000Z",
+    "date": "December 3, 2026",
+    "dateIso": "2026-12-03",
+    "day": "Thursday",
+    "dateLabel": "December 3, 2026",
+    "dayLabel": "Thursday",
     "time": "6:30 PM–9:30 PM",
-    "title": "CHOSEN Rehearsal - Reassembly",
+    "title": "CHOSEN Rehearsal - Run / integration",
     "status": "CONFIRMED",
     "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
     "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
     "called": "6:30–9:30 PM — Full Company\nChildren without acting parts in Scenes 10, 11, or 12: released at 8:30 PM.\nDelvin Rogers Jr., Gelvina Maxime, and James Myers: remain until 9:30 PM for their acting parts in Scenes 10–12.",
     "callGroups": [
       "Full Company",
-      "Dancers",
-      "Children/Youth"
+      "Dancers"
     ],
     "calledPeople": [
       {
@@ -373,394 +372,21 @@
     },
     "calledGroups": [
       "Full Company",
-      "Dancers",
-      "Children/Youth"
+      "Dancers"
     ],
     "exactCallStatus": "READY",
     "callDataVersion": 3,
-    "work": "Memory check; sequence cleanup; music/choreo refresh",
+    "work": "Full or split run; microphone technique if equipment available",
     "focus": "",
-    "prep": "Full Company is called for this rehearsal.\n\nCHILDREN'S CALL: 8:30 PM release before tech week, except Delvin Rogers Jr., Gelvina Maxime, and James Myers, who have acting parts in Scenes 10–12 and remain until 9:30 PM.",
+    "prep": "Saturday access may shift if a homegoing service is scheduled; check the live calendar before traveling.\n\nCHILDREN'S CALL: 8:30 PM release before tech week, except Delvin Rogers Jr., Gelvina Maxime, and James Myers, who have acting parts in Scenes 10–12 and remain until 9:30 PM.",
     "notice": "",
     "changeType": ""
   },
   "thisWeek": {
     "title": "This Week",
-    "start": "2026-12-02T05:00:00.000Z",
-    "end": "2026-12-09T04:59:59.000Z",
+    "start": "2026-12-03T05:00:00.000Z",
+    "end": "2026-12-10T04:59:59.000Z",
     "rehearsals": [
-      {
-        "id": "CHOSEN-20261202-REH",
-        "eventKey": "CHOSEN-20261202-REH",
-        "start": "2026-12-02T23:30:00.000Z",
-        "end": "2026-12-03T02:30:00.000Z",
-        "date": "December 2, 2026",
-        "dateIso": "2026-12-02",
-        "day": "Wednesday",
-        "dateLabel": "December 2, 2026",
-        "dayLabel": "Wednesday",
-        "time": "6:30 PM–9:30 PM",
-        "title": "CHOSEN Rehearsal - Reassembly",
-        "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Full Company\nChildren without acting parts in Scenes 10, 11, or 12: released at 8:30 PM.\nDelvin Rogers Jr., Gelvina Maxime, and James Myers: remain until 9:30 PM for their acting parts in Scenes 10–12.",
-        "callGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
-        ],
-        "calledPeople": [
-          {
-            "displayName": "Alexandria Platt"
-          },
-          {
-            "displayName": "Annalise Mongeois"
-          },
-          {
-            "displayName": "Ariella Davidson"
-          },
-          {
-            "displayName": "Delvin Rogers Jr"
-          },
-          {
-            "displayName": "Gelvina Maxime"
-          },
-          {
-            "displayName": "James Myers"
-          },
-          {
-            "displayName": "Nelcia Fostin"
-          },
-          {
-            "displayName": "Abi"
-          },
-          {
-            "displayName": "Alicia Butler"
-          },
-          {
-            "displayName": "Allania Mitchell"
-          },
-          {
-            "displayName": "Alyssa Johnson"
-          },
-          {
-            "displayName": "Anaia Downer"
-          },
-          {
-            "displayName": "Andre Sartin"
-          },
-          {
-            "displayName": "Arielle Brown"
-          },
-          {
-            "displayName": "Ashley Pierre"
-          },
-          {
-            "displayName": "Aubrie Lewis"
-          },
-          {
-            "displayName": "Audrey Howell-McClenney"
-          },
-          {
-            "displayName": "Blaise"
-          },
-          {
-            "displayName": "Caleb Davilmar"
-          },
-          {
-            "displayName": "Caris Hunte"
-          },
-          {
-            "displayName": "Carmen Brown"
-          },
-          {
-            "displayName": "Cedrick Massey"
-          },
-          {
-            "displayName": "Charla-Yvonne Cornelius"
-          },
-          {
-            "displayName": "Chris Mcanuff"
-          },
-          {
-            "displayName": "Clifton MCclenney"
-          },
-          {
-            "displayName": "Dana Quamina"
-          },
-          {
-            "displayName": "DeAndra Gray"
-          },
-          {
-            "displayName": "Dorrien Jones"
-          },
-          {
-            "displayName": "Edison Browne"
-          },
-          {
-            "displayName": "Etta Wright"
-          },
-          {
-            "displayName": "Fredrick Custard"
-          },
-          {
-            "displayName": "Gabriela Sardinas"
-          },
-          {
-            "displayName": "Gabriella Fearon"
-          },
-          {
-            "displayName": "Jayden Harris"
-          },
-          {
-            "displayName": "Jordyn Starks"
-          },
-          {
-            "displayName": "Jéovanie André"
-          },
-          {
-            "displayName": "Kaela Moses"
-          },
-          {
-            "displayName": "Kennedy McCalla"
-          },
-          {
-            "displayName": "Kevin Hohn"
-          },
-          {
-            "displayName": "Kourtney—Ann Palmer"
-          },
-          {
-            "displayName": "Lauryn Butler"
-          },
-          {
-            "displayName": "Lounise Blaise"
-          },
-          {
-            "displayName": "Marcus Mainer"
-          },
-          {
-            "displayName": "Marissa Downie"
-          },
-          {
-            "displayName": "Michael Stover"
-          },
-          {
-            "displayName": "Moenike Custard"
-          },
-          {
-            "displayName": "Natasha Thomas"
-          },
-          {
-            "displayName": "Nigel Adaka"
-          },
-          {
-            "displayName": "Sanaa"
-          },
-          {
-            "displayName": "Shanice Palmer"
-          },
-          {
-            "displayName": "Shavonne Adaka"
-          },
-          {
-            "displayName": "Sheen Jospeh"
-          },
-          {
-            "displayName": "Tasha Simeon"
-          },
-          {
-            "displayName": "Tyfany Adaka"
-          },
-          {
-            "displayName": "Victorya Champagne"
-          }
-        ],
-        "calledPeopleIds": [
-          "P-alexandria-platt",
-          "P-annalise-mongeois",
-          "P-ariella-davidson",
-          "P-delvin-rogers-jr",
-          "P-gelvina-maxime",
-          "P-james-myers",
-          "P-nelcia-fosttin",
-          "P-abi",
-          "P-alicia-butler",
-          "P-allania-mitchell",
-          "P-alyssa-johnson",
-          "P-anaia-downer",
-          "P-andre-sartin",
-          "P-arielle-brown",
-          "P-ashley-pierre",
-          "P-aubrie-lewis",
-          "P-audrey-howell-mcclenney",
-          "P-blaise",
-          "P-caleb-davilmar",
-          "P-caris-hunte",
-          "P-carmen-brown",
-          "P-cedrick-massey",
-          "P-charla-yvonne-cornelius",
-          "P-chris-mcanuff",
-          "P-clifton-mcclenney",
-          "P-dana-quamina",
-          "P-deandra-gray",
-          "P-dorrien-jones",
-          "P-edison-browne",
-          "P-etta-wright",
-          "P-fredrick-custard",
-          "P-gabriela-sardinas",
-          "P-gabriella-fearon",
-          "P-jayden-harris",
-          "P-jordyn-starks",
-          "P-jeovanie-andre",
-          "P-kaela-moses",
-          "P-kennedy-mccalla",
-          "P-kevin-hohn",
-          "P-kourtney-ann-palmer",
-          "P-lauryn-butler",
-          "P-lounise-blaise",
-          "P-marcus-mainer",
-          "P-marissa-downie",
-          "P-michael-stover",
-          "P-moenike-custard",
-          "P-natasha-thomas",
-          "P-nigel-adaka",
-          "P-sanaa",
-          "P-shanice-palmer",
-          "P-shavonne-adaka",
-          "P-sheen-jospeh",
-          "P-tasha-simeon",
-          "P-tyfany-adaka",
-          "P-victorya-champagne"
-        ],
-        "personalCallTimes": {
-          "P-alexandria-platt": "6:30 PM",
-          "P-annalise-mongeois": "6:30 PM",
-          "P-ariella-davidson": "6:30 PM",
-          "P-delvin-rogers-jr": "6:30 PM",
-          "P-gelvina-maxime": "6:30 PM",
-          "P-james-myers": "6:30 PM",
-          "P-nelcia-fosttin": "6:30 PM",
-          "P-abi": "6:30 PM",
-          "P-alicia-butler": "6:30 PM",
-          "P-allania-mitchell": "6:30 PM",
-          "P-alyssa-johnson": "6:30 PM",
-          "P-anaia-downer": "6:30 PM",
-          "P-andre-sartin": "6:30 PM",
-          "P-arielle-brown": "6:30 PM",
-          "P-ashley-pierre": "6:30 PM",
-          "P-aubrie-lewis": "6:30 PM",
-          "P-audrey-howell-mcclenney": "6:30 PM",
-          "P-blaise": "6:30 PM",
-          "P-caleb-davilmar": "6:30 PM",
-          "P-caris-hunte": "6:30 PM",
-          "P-carmen-brown": "6:30 PM",
-          "P-cedrick-massey": "6:30 PM",
-          "P-charla-yvonne-cornelius": "6:30 PM",
-          "P-chris-mcanuff": "6:30 PM",
-          "P-clifton-mcclenney": "6:30 PM",
-          "P-dana-quamina": "6:30 PM",
-          "P-deandra-gray": "6:30 PM",
-          "P-dorrien-jones": "6:30 PM",
-          "P-edison-browne": "6:30 PM",
-          "P-etta-wright": "6:30 PM",
-          "P-fredrick-custard": "6:30 PM",
-          "P-gabriela-sardinas": "6:30 PM",
-          "P-gabriella-fearon": "6:30 PM",
-          "P-jayden-harris": "6:30 PM",
-          "P-jordyn-starks": "6:30 PM",
-          "P-jeovanie-andre": "6:30 PM",
-          "P-kaela-moses": "6:30 PM",
-          "P-kennedy-mccalla": "6:30 PM",
-          "P-kevin-hohn": "6:30 PM",
-          "P-kourtney-ann-palmer": "6:30 PM",
-          "P-lauryn-butler": "6:30 PM",
-          "P-lounise-blaise": "6:30 PM",
-          "P-marcus-mainer": "6:30 PM",
-          "P-marissa-downie": "6:30 PM",
-          "P-michael-stover": "6:30 PM",
-          "P-moenike-custard": "6:30 PM",
-          "P-natasha-thomas": "6:30 PM",
-          "P-nigel-adaka": "6:30 PM",
-          "P-sanaa": "6:30 PM",
-          "P-shanice-palmer": "6:30 PM",
-          "P-shavonne-adaka": "6:30 PM",
-          "P-sheen-jospeh": "6:30 PM",
-          "P-tasha-simeon": "6:30 PM",
-          "P-tyfany-adaka": "6:30 PM",
-          "P-victorya-champagne": "6:30 PM"
-        },
-        "personalCallEndTimes": {
-          "P-alexandria-platt": "8:30 PM",
-          "P-annalise-mongeois": "8:30 PM",
-          "P-ariella-davidson": "8:30 PM",
-          "P-delvin-rogers-jr": "9:30 PM",
-          "P-gelvina-maxime": "9:30 PM",
-          "P-james-myers": "9:30 PM",
-          "P-nelcia-fosttin": "8:30 PM",
-          "P-abi": "9:30 PM",
-          "P-alicia-butler": "9:30 PM",
-          "P-allania-mitchell": "9:30 PM",
-          "P-alyssa-johnson": "9:30 PM",
-          "P-anaia-downer": "9:30 PM",
-          "P-andre-sartin": "9:30 PM",
-          "P-arielle-brown": "9:30 PM",
-          "P-ashley-pierre": "9:30 PM",
-          "P-aubrie-lewis": "9:30 PM",
-          "P-audrey-howell-mcclenney": "9:30 PM",
-          "P-blaise": "9:30 PM",
-          "P-caleb-davilmar": "9:30 PM",
-          "P-caris-hunte": "9:30 PM",
-          "P-carmen-brown": "9:30 PM",
-          "P-cedrick-massey": "9:30 PM",
-          "P-charla-yvonne-cornelius": "9:30 PM",
-          "P-chris-mcanuff": "9:30 PM",
-          "P-clifton-mcclenney": "9:30 PM",
-          "P-dana-quamina": "9:30 PM",
-          "P-deandra-gray": "9:30 PM",
-          "P-dorrien-jones": "9:30 PM",
-          "P-edison-browne": "9:30 PM",
-          "P-etta-wright": "9:30 PM",
-          "P-fredrick-custard": "9:30 PM",
-          "P-gabriela-sardinas": "9:30 PM",
-          "P-gabriella-fearon": "9:30 PM",
-          "P-jayden-harris": "9:30 PM",
-          "P-jordyn-starks": "9:30 PM",
-          "P-jeovanie-andre": "9:30 PM",
-          "P-kaela-moses": "9:30 PM",
-          "P-kennedy-mccalla": "9:30 PM",
-          "P-kevin-hohn": "9:30 PM",
-          "P-kourtney-ann-palmer": "9:30 PM",
-          "P-lauryn-butler": "9:30 PM",
-          "P-lounise-blaise": "9:30 PM",
-          "P-marcus-mainer": "9:30 PM",
-          "P-marissa-downie": "9:30 PM",
-          "P-michael-stover": "9:30 PM",
-          "P-moenike-custard": "9:30 PM",
-          "P-natasha-thomas": "9:30 PM",
-          "P-nigel-adaka": "9:30 PM",
-          "P-sanaa": "9:30 PM",
-          "P-shanice-palmer": "9:30 PM",
-          "P-shavonne-adaka": "9:30 PM",
-          "P-sheen-jospeh": "9:30 PM",
-          "P-tasha-simeon": "9:30 PM",
-          "P-tyfany-adaka": "9:30 PM",
-          "P-victorya-champagne": "9:30 PM"
-        },
-        "calledGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
-        ],
-        "exactCallStatus": "READY",
-        "callDataVersion": 3,
-        "work": "Memory check; sequence cleanup; music/choreo refresh",
-        "focus": "",
-        "prep": "Full Company is called for this rehearsal.\n\nCHILDREN'S CALL: 8:30 PM release before tech week, except Delvin Rogers Jr., Gelvina Maxime, and James Myers, who have acting parts in Scenes 10–12 and remain until 9:30 PM.",
-        "notice": "",
-        "changeType": ""
-      },
       {
         "id": "CHOSEN-20261203-REH",
         "eventKey": "CHOSEN-20261203-REH",
@@ -1164,34 +790,26 @@
         "prep": "CHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
         "notice": "",
         "changeType": ""
-      }
-    ],
-    "count": 3
-  },
-  "schedule": {
-    "title": "Schedule",
-    "timezone": "America/New_York",
-    "rehearsals": [
+      },
       {
-        "id": "CHOSEN-20261202-REH",
-        "eventKey": "CHOSEN-20261202-REH",
-        "start": "2026-12-02T23:30:00.000Z",
-        "end": "2026-12-03T02:30:00.000Z",
-        "date": "December 2, 2026",
-        "dateIso": "2026-12-02",
+        "id": "CHOSEN-20261209-REH",
+        "eventKey": "CHOSEN-20261209-REH",
+        "start": "2026-12-09T23:30:00.000Z",
+        "end": "2026-12-10T02:30:00.000Z",
+        "date": "December 9, 2026",
+        "dateIso": "2026-12-09",
         "day": "Wednesday",
-        "dateLabel": "December 2, 2026",
+        "dateLabel": "December 9, 2026",
         "dayLabel": "Wednesday",
         "time": "6:30 PM–9:30 PM",
-        "title": "CHOSEN Rehearsal - Reassembly",
+        "title": "CHOSEN Rehearsal - NO-STOP RUN #1",
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "6:30–9:30 PM — Full Company\nChildren without acting parts in Scenes 10, 11, or 12: released at 8:30 PM.\nDelvin Rogers Jr., Gelvina Maxime, and James Myers: remain until 9:30 PM for their acting parts in Scenes 10–12.",
         "callGroups": [
           "Full Company",
-          "Dancers",
-          "Children/Youth"
+          "Dancers"
         ],
         "calledPeople": [
           {
@@ -1533,17 +1151,23 @@
         },
         "calledGroups": [
           "Full Company",
-          "Dancers",
-          "Children/Youth"
+          "Dancers"
         ],
         "exactCallStatus": "READY",
         "callDataVersion": 3,
-        "work": "Memory check; sequence cleanup; music/choreo refresh",
+        "work": "No-stop run; notes after",
         "focus": "",
-        "prep": "Full Company is called for this rehearsal.\n\nCHILDREN'S CALL: 8:30 PM release before tech week, except Delvin Rogers Jr., Gelvina Maxime, and James Myers, who have acting parts in Scenes 10–12 and remain until 9:30 PM.",
+        "prep": "Full Company is called.\n\nCHILDREN'S CALL: 8:30 PM release before tech week, except Delvin Rogers Jr., Gelvina Maxime, and James Myers, who have acting parts in Scenes 10–12 and remain until 9:30 PM.",
         "notice": "",
         "changeType": ""
-      },
+      }
+    ],
+    "count": 3
+  },
+  "schedule": {
+    "title": "Schedule",
+    "timezone": "America/New_York",
+    "rehearsals": [
       {
         "id": "CHOSEN-20261203-REH",
         "eventKey": "CHOSEN-20261203-REH",
@@ -2870,6 +2494,378 @@
       }
     ],
     "pastRehearsals": [
+      {
+        "id": "CHOSEN-20261202-REH",
+        "eventKey": "CHOSEN-20261202-REH",
+        "start": "2026-12-02T23:30:00.000Z",
+        "end": "2026-12-03T02:30:00.000Z",
+        "date": "December 2, 2026",
+        "dateIso": "2026-12-02",
+        "day": "Wednesday",
+        "dateLabel": "December 2, 2026",
+        "dayLabel": "Wednesday",
+        "time": "6:30 PM–9:30 PM",
+        "title": "CHOSEN Rehearsal - Reassembly",
+        "status": "CONFIRMED",
+        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "6:30–9:30 PM — Full Company\nChildren without acting parts in Scenes 10, 11, or 12: released at 8:30 PM.\nDelvin Rogers Jr., Gelvina Maxime, and James Myers: remain until 9:30 PM for their acting parts in Scenes 10–12.",
+        "callGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "calledPeople": [
+          {
+            "displayName": "Alexandria Platt"
+          },
+          {
+            "displayName": "Annalise Mongeois"
+          },
+          {
+            "displayName": "Ariella Davidson"
+          },
+          {
+            "displayName": "Delvin Rogers Jr"
+          },
+          {
+            "displayName": "Gelvina Maxime"
+          },
+          {
+            "displayName": "James Myers"
+          },
+          {
+            "displayName": "Nelcia Fostin"
+          },
+          {
+            "displayName": "Abi"
+          },
+          {
+            "displayName": "Alicia Butler"
+          },
+          {
+            "displayName": "Allania Mitchell"
+          },
+          {
+            "displayName": "Alyssa Johnson"
+          },
+          {
+            "displayName": "Anaia Downer"
+          },
+          {
+            "displayName": "Andre Sartin"
+          },
+          {
+            "displayName": "Arielle Brown"
+          },
+          {
+            "displayName": "Ashley Pierre"
+          },
+          {
+            "displayName": "Aubrie Lewis"
+          },
+          {
+            "displayName": "Audrey Howell-McClenney"
+          },
+          {
+            "displayName": "Blaise"
+          },
+          {
+            "displayName": "Caleb Davilmar"
+          },
+          {
+            "displayName": "Caris Hunte"
+          },
+          {
+            "displayName": "Carmen Brown"
+          },
+          {
+            "displayName": "Cedrick Massey"
+          },
+          {
+            "displayName": "Charla-Yvonne Cornelius"
+          },
+          {
+            "displayName": "Chris Mcanuff"
+          },
+          {
+            "displayName": "Clifton MCclenney"
+          },
+          {
+            "displayName": "Dana Quamina"
+          },
+          {
+            "displayName": "DeAndra Gray"
+          },
+          {
+            "displayName": "Dorrien Jones"
+          },
+          {
+            "displayName": "Edison Browne"
+          },
+          {
+            "displayName": "Etta Wright"
+          },
+          {
+            "displayName": "Fredrick Custard"
+          },
+          {
+            "displayName": "Gabriela Sardinas"
+          },
+          {
+            "displayName": "Gabriella Fearon"
+          },
+          {
+            "displayName": "Jayden Harris"
+          },
+          {
+            "displayName": "Jordyn Starks"
+          },
+          {
+            "displayName": "Jéovanie André"
+          },
+          {
+            "displayName": "Kaela Moses"
+          },
+          {
+            "displayName": "Kennedy McCalla"
+          },
+          {
+            "displayName": "Kevin Hohn"
+          },
+          {
+            "displayName": "Kourtney—Ann Palmer"
+          },
+          {
+            "displayName": "Lauryn Butler"
+          },
+          {
+            "displayName": "Lounise Blaise"
+          },
+          {
+            "displayName": "Marcus Mainer"
+          },
+          {
+            "displayName": "Marissa Downie"
+          },
+          {
+            "displayName": "Michael Stover"
+          },
+          {
+            "displayName": "Moenike Custard"
+          },
+          {
+            "displayName": "Natasha Thomas"
+          },
+          {
+            "displayName": "Nigel Adaka"
+          },
+          {
+            "displayName": "Sanaa"
+          },
+          {
+            "displayName": "Shanice Palmer"
+          },
+          {
+            "displayName": "Shavonne Adaka"
+          },
+          {
+            "displayName": "Sheen Jospeh"
+          },
+          {
+            "displayName": "Tasha Simeon"
+          },
+          {
+            "displayName": "Tyfany Adaka"
+          },
+          {
+            "displayName": "Victorya Champagne"
+          }
+        ],
+        "calledPeopleIds": [
+          "P-alexandria-platt",
+          "P-annalise-mongeois",
+          "P-ariella-davidson",
+          "P-delvin-rogers-jr",
+          "P-gelvina-maxime",
+          "P-james-myers",
+          "P-nelcia-fosttin",
+          "P-abi",
+          "P-alicia-butler",
+          "P-allania-mitchell",
+          "P-alyssa-johnson",
+          "P-anaia-downer",
+          "P-andre-sartin",
+          "P-arielle-brown",
+          "P-ashley-pierre",
+          "P-aubrie-lewis",
+          "P-audrey-howell-mcclenney",
+          "P-blaise",
+          "P-caleb-davilmar",
+          "P-caris-hunte",
+          "P-carmen-brown",
+          "P-cedrick-massey",
+          "P-charla-yvonne-cornelius",
+          "P-chris-mcanuff",
+          "P-clifton-mcclenney",
+          "P-dana-quamina",
+          "P-deandra-gray",
+          "P-dorrien-jones",
+          "P-edison-browne",
+          "P-etta-wright",
+          "P-fredrick-custard",
+          "P-gabriela-sardinas",
+          "P-gabriella-fearon",
+          "P-jayden-harris",
+          "P-jordyn-starks",
+          "P-jeovanie-andre",
+          "P-kaela-moses",
+          "P-kennedy-mccalla",
+          "P-kevin-hohn",
+          "P-kourtney-ann-palmer",
+          "P-lauryn-butler",
+          "P-lounise-blaise",
+          "P-marcus-mainer",
+          "P-marissa-downie",
+          "P-michael-stover",
+          "P-moenike-custard",
+          "P-natasha-thomas",
+          "P-nigel-adaka",
+          "P-sanaa",
+          "P-shanice-palmer",
+          "P-shavonne-adaka",
+          "P-sheen-jospeh",
+          "P-tasha-simeon",
+          "P-tyfany-adaka",
+          "P-victorya-champagne"
+        ],
+        "personalCallTimes": {
+          "P-alexandria-platt": "6:30 PM",
+          "P-annalise-mongeois": "6:30 PM",
+          "P-ariella-davidson": "6:30 PM",
+          "P-delvin-rogers-jr": "6:30 PM",
+          "P-gelvina-maxime": "6:30 PM",
+          "P-james-myers": "6:30 PM",
+          "P-nelcia-fosttin": "6:30 PM",
+          "P-abi": "6:30 PM",
+          "P-alicia-butler": "6:30 PM",
+          "P-allania-mitchell": "6:30 PM",
+          "P-alyssa-johnson": "6:30 PM",
+          "P-anaia-downer": "6:30 PM",
+          "P-andre-sartin": "6:30 PM",
+          "P-arielle-brown": "6:30 PM",
+          "P-ashley-pierre": "6:30 PM",
+          "P-aubrie-lewis": "6:30 PM",
+          "P-audrey-howell-mcclenney": "6:30 PM",
+          "P-blaise": "6:30 PM",
+          "P-caleb-davilmar": "6:30 PM",
+          "P-caris-hunte": "6:30 PM",
+          "P-carmen-brown": "6:30 PM",
+          "P-cedrick-massey": "6:30 PM",
+          "P-charla-yvonne-cornelius": "6:30 PM",
+          "P-chris-mcanuff": "6:30 PM",
+          "P-clifton-mcclenney": "6:30 PM",
+          "P-dana-quamina": "6:30 PM",
+          "P-deandra-gray": "6:30 PM",
+          "P-dorrien-jones": "6:30 PM",
+          "P-edison-browne": "6:30 PM",
+          "P-etta-wright": "6:30 PM",
+          "P-fredrick-custard": "6:30 PM",
+          "P-gabriela-sardinas": "6:30 PM",
+          "P-gabriella-fearon": "6:30 PM",
+          "P-jayden-harris": "6:30 PM",
+          "P-jordyn-starks": "6:30 PM",
+          "P-jeovanie-andre": "6:30 PM",
+          "P-kaela-moses": "6:30 PM",
+          "P-kennedy-mccalla": "6:30 PM",
+          "P-kevin-hohn": "6:30 PM",
+          "P-kourtney-ann-palmer": "6:30 PM",
+          "P-lauryn-butler": "6:30 PM",
+          "P-lounise-blaise": "6:30 PM",
+          "P-marcus-mainer": "6:30 PM",
+          "P-marissa-downie": "6:30 PM",
+          "P-michael-stover": "6:30 PM",
+          "P-moenike-custard": "6:30 PM",
+          "P-natasha-thomas": "6:30 PM",
+          "P-nigel-adaka": "6:30 PM",
+          "P-sanaa": "6:30 PM",
+          "P-shanice-palmer": "6:30 PM",
+          "P-shavonne-adaka": "6:30 PM",
+          "P-sheen-jospeh": "6:30 PM",
+          "P-tasha-simeon": "6:30 PM",
+          "P-tyfany-adaka": "6:30 PM",
+          "P-victorya-champagne": "6:30 PM"
+        },
+        "personalCallEndTimes": {
+          "P-alexandria-platt": "8:30 PM",
+          "P-annalise-mongeois": "8:30 PM",
+          "P-ariella-davidson": "8:30 PM",
+          "P-delvin-rogers-jr": "9:30 PM",
+          "P-gelvina-maxime": "9:30 PM",
+          "P-james-myers": "9:30 PM",
+          "P-nelcia-fosttin": "8:30 PM",
+          "P-abi": "9:30 PM",
+          "P-alicia-butler": "9:30 PM",
+          "P-allania-mitchell": "9:30 PM",
+          "P-alyssa-johnson": "9:30 PM",
+          "P-anaia-downer": "9:30 PM",
+          "P-andre-sartin": "9:30 PM",
+          "P-arielle-brown": "9:30 PM",
+          "P-ashley-pierre": "9:30 PM",
+          "P-aubrie-lewis": "9:30 PM",
+          "P-audrey-howell-mcclenney": "9:30 PM",
+          "P-blaise": "9:30 PM",
+          "P-caleb-davilmar": "9:30 PM",
+          "P-caris-hunte": "9:30 PM",
+          "P-carmen-brown": "9:30 PM",
+          "P-cedrick-massey": "9:30 PM",
+          "P-charla-yvonne-cornelius": "9:30 PM",
+          "P-chris-mcanuff": "9:30 PM",
+          "P-clifton-mcclenney": "9:30 PM",
+          "P-dana-quamina": "9:30 PM",
+          "P-deandra-gray": "9:30 PM",
+          "P-dorrien-jones": "9:30 PM",
+          "P-edison-browne": "9:30 PM",
+          "P-etta-wright": "9:30 PM",
+          "P-fredrick-custard": "9:30 PM",
+          "P-gabriela-sardinas": "9:30 PM",
+          "P-gabriella-fearon": "9:30 PM",
+          "P-jayden-harris": "9:30 PM",
+          "P-jordyn-starks": "9:30 PM",
+          "P-jeovanie-andre": "9:30 PM",
+          "P-kaela-moses": "9:30 PM",
+          "P-kennedy-mccalla": "9:30 PM",
+          "P-kevin-hohn": "9:30 PM",
+          "P-kourtney-ann-palmer": "9:30 PM",
+          "P-lauryn-butler": "9:30 PM",
+          "P-lounise-blaise": "9:30 PM",
+          "P-marcus-mainer": "9:30 PM",
+          "P-marissa-downie": "9:30 PM",
+          "P-michael-stover": "9:30 PM",
+          "P-moenike-custard": "9:30 PM",
+          "P-natasha-thomas": "9:30 PM",
+          "P-nigel-adaka": "9:30 PM",
+          "P-sanaa": "9:30 PM",
+          "P-shanice-palmer": "9:30 PM",
+          "P-shavonne-adaka": "9:30 PM",
+          "P-sheen-jospeh": "9:30 PM",
+          "P-tasha-simeon": "9:30 PM",
+          "P-tyfany-adaka": "9:30 PM",
+          "P-victorya-champagne": "9:30 PM"
+        },
+        "calledGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "exactCallStatus": "READY",
+        "callDataVersion": 3,
+        "work": "Memory check; sequence cleanup; music/choreo refresh",
+        "focus": "",
+        "prep": "Full Company is called for this rehearsal.\n\nCHILDREN'S CALL: 8:30 PM release before tech week, except Delvin Rogers Jr., Gelvina Maxime, and James Myers, who have acting parts in Scenes 10–12 and remain until 9:30 PM.",
+        "notice": "",
+        "changeType": ""
+      },
       {
         "id": "CHOSEN-20261121-REH",
         "eventKey": "CHOSEN-20261121-REH",
@@ -7680,378 +7676,6 @@
     ],
     "allRehearsals": [
       {
-        "id": "CHOSEN-20261202-REH",
-        "eventKey": "CHOSEN-20261202-REH",
-        "start": "2026-12-02T23:30:00.000Z",
-        "end": "2026-12-03T02:30:00.000Z",
-        "date": "December 2, 2026",
-        "dateIso": "2026-12-02",
-        "day": "Wednesday",
-        "dateLabel": "December 2, 2026",
-        "dayLabel": "Wednesday",
-        "time": "6:30 PM–9:30 PM",
-        "title": "CHOSEN Rehearsal - Reassembly",
-        "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Full Company\nChildren without acting parts in Scenes 10, 11, or 12: released at 8:30 PM.\nDelvin Rogers Jr., Gelvina Maxime, and James Myers: remain until 9:30 PM for their acting parts in Scenes 10–12.",
-        "callGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
-        ],
-        "calledPeople": [
-          {
-            "displayName": "Alexandria Platt"
-          },
-          {
-            "displayName": "Annalise Mongeois"
-          },
-          {
-            "displayName": "Ariella Davidson"
-          },
-          {
-            "displayName": "Delvin Rogers Jr"
-          },
-          {
-            "displayName": "Gelvina Maxime"
-          },
-          {
-            "displayName": "James Myers"
-          },
-          {
-            "displayName": "Nelcia Fostin"
-          },
-          {
-            "displayName": "Abi"
-          },
-          {
-            "displayName": "Alicia Butler"
-          },
-          {
-            "displayName": "Allania Mitchell"
-          },
-          {
-            "displayName": "Alyssa Johnson"
-          },
-          {
-            "displayName": "Anaia Downer"
-          },
-          {
-            "displayName": "Andre Sartin"
-          },
-          {
-            "displayName": "Arielle Brown"
-          },
-          {
-            "displayName": "Ashley Pierre"
-          },
-          {
-            "displayName": "Aubrie Lewis"
-          },
-          {
-            "displayName": "Audrey Howell-McClenney"
-          },
-          {
-            "displayName": "Blaise"
-          },
-          {
-            "displayName": "Caleb Davilmar"
-          },
-          {
-            "displayName": "Caris Hunte"
-          },
-          {
-            "displayName": "Carmen Brown"
-          },
-          {
-            "displayName": "Cedrick Massey"
-          },
-          {
-            "displayName": "Charla-Yvonne Cornelius"
-          },
-          {
-            "displayName": "Chris Mcanuff"
-          },
-          {
-            "displayName": "Clifton MCclenney"
-          },
-          {
-            "displayName": "Dana Quamina"
-          },
-          {
-            "displayName": "DeAndra Gray"
-          },
-          {
-            "displayName": "Dorrien Jones"
-          },
-          {
-            "displayName": "Edison Browne"
-          },
-          {
-            "displayName": "Etta Wright"
-          },
-          {
-            "displayName": "Fredrick Custard"
-          },
-          {
-            "displayName": "Gabriela Sardinas"
-          },
-          {
-            "displayName": "Gabriella Fearon"
-          },
-          {
-            "displayName": "Jayden Harris"
-          },
-          {
-            "displayName": "Jordyn Starks"
-          },
-          {
-            "displayName": "Jéovanie André"
-          },
-          {
-            "displayName": "Kaela Moses"
-          },
-          {
-            "displayName": "Kennedy McCalla"
-          },
-          {
-            "displayName": "Kevin Hohn"
-          },
-          {
-            "displayName": "Kourtney—Ann Palmer"
-          },
-          {
-            "displayName": "Lauryn Butler"
-          },
-          {
-            "displayName": "Lounise Blaise"
-          },
-          {
-            "displayName": "Marcus Mainer"
-          },
-          {
-            "displayName": "Marissa Downie"
-          },
-          {
-            "displayName": "Michael Stover"
-          },
-          {
-            "displayName": "Moenike Custard"
-          },
-          {
-            "displayName": "Natasha Thomas"
-          },
-          {
-            "displayName": "Nigel Adaka"
-          },
-          {
-            "displayName": "Sanaa"
-          },
-          {
-            "displayName": "Shanice Palmer"
-          },
-          {
-            "displayName": "Shavonne Adaka"
-          },
-          {
-            "displayName": "Sheen Jospeh"
-          },
-          {
-            "displayName": "Tasha Simeon"
-          },
-          {
-            "displayName": "Tyfany Adaka"
-          },
-          {
-            "displayName": "Victorya Champagne"
-          }
-        ],
-        "calledPeopleIds": [
-          "P-alexandria-platt",
-          "P-annalise-mongeois",
-          "P-ariella-davidson",
-          "P-delvin-rogers-jr",
-          "P-gelvina-maxime",
-          "P-james-myers",
-          "P-nelcia-fosttin",
-          "P-abi",
-          "P-alicia-butler",
-          "P-allania-mitchell",
-          "P-alyssa-johnson",
-          "P-anaia-downer",
-          "P-andre-sartin",
-          "P-arielle-brown",
-          "P-ashley-pierre",
-          "P-aubrie-lewis",
-          "P-audrey-howell-mcclenney",
-          "P-blaise",
-          "P-caleb-davilmar",
-          "P-caris-hunte",
-          "P-carmen-brown",
-          "P-cedrick-massey",
-          "P-charla-yvonne-cornelius",
-          "P-chris-mcanuff",
-          "P-clifton-mcclenney",
-          "P-dana-quamina",
-          "P-deandra-gray",
-          "P-dorrien-jones",
-          "P-edison-browne",
-          "P-etta-wright",
-          "P-fredrick-custard",
-          "P-gabriela-sardinas",
-          "P-gabriella-fearon",
-          "P-jayden-harris",
-          "P-jordyn-starks",
-          "P-jeovanie-andre",
-          "P-kaela-moses",
-          "P-kennedy-mccalla",
-          "P-kevin-hohn",
-          "P-kourtney-ann-palmer",
-          "P-lauryn-butler",
-          "P-lounise-blaise",
-          "P-marcus-mainer",
-          "P-marissa-downie",
-          "P-michael-stover",
-          "P-moenike-custard",
-          "P-natasha-thomas",
-          "P-nigel-adaka",
-          "P-sanaa",
-          "P-shanice-palmer",
-          "P-shavonne-adaka",
-          "P-sheen-jospeh",
-          "P-tasha-simeon",
-          "P-tyfany-adaka",
-          "P-victorya-champagne"
-        ],
-        "personalCallTimes": {
-          "P-alexandria-platt": "6:30 PM",
-          "P-annalise-mongeois": "6:30 PM",
-          "P-ariella-davidson": "6:30 PM",
-          "P-delvin-rogers-jr": "6:30 PM",
-          "P-gelvina-maxime": "6:30 PM",
-          "P-james-myers": "6:30 PM",
-          "P-nelcia-fosttin": "6:30 PM",
-          "P-abi": "6:30 PM",
-          "P-alicia-butler": "6:30 PM",
-          "P-allania-mitchell": "6:30 PM",
-          "P-alyssa-johnson": "6:30 PM",
-          "P-anaia-downer": "6:30 PM",
-          "P-andre-sartin": "6:30 PM",
-          "P-arielle-brown": "6:30 PM",
-          "P-ashley-pierre": "6:30 PM",
-          "P-aubrie-lewis": "6:30 PM",
-          "P-audrey-howell-mcclenney": "6:30 PM",
-          "P-blaise": "6:30 PM",
-          "P-caleb-davilmar": "6:30 PM",
-          "P-caris-hunte": "6:30 PM",
-          "P-carmen-brown": "6:30 PM",
-          "P-cedrick-massey": "6:30 PM",
-          "P-charla-yvonne-cornelius": "6:30 PM",
-          "P-chris-mcanuff": "6:30 PM",
-          "P-clifton-mcclenney": "6:30 PM",
-          "P-dana-quamina": "6:30 PM",
-          "P-deandra-gray": "6:30 PM",
-          "P-dorrien-jones": "6:30 PM",
-          "P-edison-browne": "6:30 PM",
-          "P-etta-wright": "6:30 PM",
-          "P-fredrick-custard": "6:30 PM",
-          "P-gabriela-sardinas": "6:30 PM",
-          "P-gabriella-fearon": "6:30 PM",
-          "P-jayden-harris": "6:30 PM",
-          "P-jordyn-starks": "6:30 PM",
-          "P-jeovanie-andre": "6:30 PM",
-          "P-kaela-moses": "6:30 PM",
-          "P-kennedy-mccalla": "6:30 PM",
-          "P-kevin-hohn": "6:30 PM",
-          "P-kourtney-ann-palmer": "6:30 PM",
-          "P-lauryn-butler": "6:30 PM",
-          "P-lounise-blaise": "6:30 PM",
-          "P-marcus-mainer": "6:30 PM",
-          "P-marissa-downie": "6:30 PM",
-          "P-michael-stover": "6:30 PM",
-          "P-moenike-custard": "6:30 PM",
-          "P-natasha-thomas": "6:30 PM",
-          "P-nigel-adaka": "6:30 PM",
-          "P-sanaa": "6:30 PM",
-          "P-shanice-palmer": "6:30 PM",
-          "P-shavonne-adaka": "6:30 PM",
-          "P-sheen-jospeh": "6:30 PM",
-          "P-tasha-simeon": "6:30 PM",
-          "P-tyfany-adaka": "6:30 PM",
-          "P-victorya-champagne": "6:30 PM"
-        },
-        "personalCallEndTimes": {
-          "P-alexandria-platt": "8:30 PM",
-          "P-annalise-mongeois": "8:30 PM",
-          "P-ariella-davidson": "8:30 PM",
-          "P-delvin-rogers-jr": "9:30 PM",
-          "P-gelvina-maxime": "9:30 PM",
-          "P-james-myers": "9:30 PM",
-          "P-nelcia-fosttin": "8:30 PM",
-          "P-abi": "9:30 PM",
-          "P-alicia-butler": "9:30 PM",
-          "P-allania-mitchell": "9:30 PM",
-          "P-alyssa-johnson": "9:30 PM",
-          "P-anaia-downer": "9:30 PM",
-          "P-andre-sartin": "9:30 PM",
-          "P-arielle-brown": "9:30 PM",
-          "P-ashley-pierre": "9:30 PM",
-          "P-aubrie-lewis": "9:30 PM",
-          "P-audrey-howell-mcclenney": "9:30 PM",
-          "P-blaise": "9:30 PM",
-          "P-caleb-davilmar": "9:30 PM",
-          "P-caris-hunte": "9:30 PM",
-          "P-carmen-brown": "9:30 PM",
-          "P-cedrick-massey": "9:30 PM",
-          "P-charla-yvonne-cornelius": "9:30 PM",
-          "P-chris-mcanuff": "9:30 PM",
-          "P-clifton-mcclenney": "9:30 PM",
-          "P-dana-quamina": "9:30 PM",
-          "P-deandra-gray": "9:30 PM",
-          "P-dorrien-jones": "9:30 PM",
-          "P-edison-browne": "9:30 PM",
-          "P-etta-wright": "9:30 PM",
-          "P-fredrick-custard": "9:30 PM",
-          "P-gabriela-sardinas": "9:30 PM",
-          "P-gabriella-fearon": "9:30 PM",
-          "P-jayden-harris": "9:30 PM",
-          "P-jordyn-starks": "9:30 PM",
-          "P-jeovanie-andre": "9:30 PM",
-          "P-kaela-moses": "9:30 PM",
-          "P-kennedy-mccalla": "9:30 PM",
-          "P-kevin-hohn": "9:30 PM",
-          "P-kourtney-ann-palmer": "9:30 PM",
-          "P-lauryn-butler": "9:30 PM",
-          "P-lounise-blaise": "9:30 PM",
-          "P-marcus-mainer": "9:30 PM",
-          "P-marissa-downie": "9:30 PM",
-          "P-michael-stover": "9:30 PM",
-          "P-moenike-custard": "9:30 PM",
-          "P-natasha-thomas": "9:30 PM",
-          "P-nigel-adaka": "9:30 PM",
-          "P-sanaa": "9:30 PM",
-          "P-shanice-palmer": "9:30 PM",
-          "P-shavonne-adaka": "9:30 PM",
-          "P-sheen-jospeh": "9:30 PM",
-          "P-tasha-simeon": "9:30 PM",
-          "P-tyfany-adaka": "9:30 PM",
-          "P-victorya-champagne": "9:30 PM"
-        },
-        "calledGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
-        ],
-        "exactCallStatus": "READY",
-        "callDataVersion": 3,
-        "work": "Memory check; sequence cleanup; music/choreo refresh",
-        "focus": "",
-        "prep": "Full Company is called for this rehearsal.\n\nCHILDREN'S CALL: 8:30 PM release before tech week, except Delvin Rogers Jr., Gelvina Maxime, and James Myers, who have acting parts in Scenes 10–12 and remain until 9:30 PM.",
-        "notice": "",
-        "changeType": ""
-      },
-      {
         "id": "CHOSEN-20261203-REH",
         "eventKey": "CHOSEN-20261203-REH",
         "start": "2026-12-03T23:30:00.000Z",
@@ -9372,6 +8996,378 @@
         "work": "Official show-day call; performance day",
         "focus": "",
         "prep": "Focus: SHOW DAY. FOOD WILL BE PROVIDED.  Please check the live schedule for final room and call details.",
+        "notice": "",
+        "changeType": ""
+      },
+      {
+        "id": "CHOSEN-20261202-REH",
+        "eventKey": "CHOSEN-20261202-REH",
+        "start": "2026-12-02T23:30:00.000Z",
+        "end": "2026-12-03T02:30:00.000Z",
+        "date": "December 2, 2026",
+        "dateIso": "2026-12-02",
+        "day": "Wednesday",
+        "dateLabel": "December 2, 2026",
+        "dayLabel": "Wednesday",
+        "time": "6:30 PM–9:30 PM",
+        "title": "CHOSEN Rehearsal - Reassembly",
+        "status": "CONFIRMED",
+        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "6:30–9:30 PM — Full Company\nChildren without acting parts in Scenes 10, 11, or 12: released at 8:30 PM.\nDelvin Rogers Jr., Gelvina Maxime, and James Myers: remain until 9:30 PM for their acting parts in Scenes 10–12.",
+        "callGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "calledPeople": [
+          {
+            "displayName": "Alexandria Platt"
+          },
+          {
+            "displayName": "Annalise Mongeois"
+          },
+          {
+            "displayName": "Ariella Davidson"
+          },
+          {
+            "displayName": "Delvin Rogers Jr"
+          },
+          {
+            "displayName": "Gelvina Maxime"
+          },
+          {
+            "displayName": "James Myers"
+          },
+          {
+            "displayName": "Nelcia Fostin"
+          },
+          {
+            "displayName": "Abi"
+          },
+          {
+            "displayName": "Alicia Butler"
+          },
+          {
+            "displayName": "Allania Mitchell"
+          },
+          {
+            "displayName": "Alyssa Johnson"
+          },
+          {
+            "displayName": "Anaia Downer"
+          },
+          {
+            "displayName": "Andre Sartin"
+          },
+          {
+            "displayName": "Arielle Brown"
+          },
+          {
+            "displayName": "Ashley Pierre"
+          },
+          {
+            "displayName": "Aubrie Lewis"
+          },
+          {
+            "displayName": "Audrey Howell-McClenney"
+          },
+          {
+            "displayName": "Blaise"
+          },
+          {
+            "displayName": "Caleb Davilmar"
+          },
+          {
+            "displayName": "Caris Hunte"
+          },
+          {
+            "displayName": "Carmen Brown"
+          },
+          {
+            "displayName": "Cedrick Massey"
+          },
+          {
+            "displayName": "Charla-Yvonne Cornelius"
+          },
+          {
+            "displayName": "Chris Mcanuff"
+          },
+          {
+            "displayName": "Clifton MCclenney"
+          },
+          {
+            "displayName": "Dana Quamina"
+          },
+          {
+            "displayName": "DeAndra Gray"
+          },
+          {
+            "displayName": "Dorrien Jones"
+          },
+          {
+            "displayName": "Edison Browne"
+          },
+          {
+            "displayName": "Etta Wright"
+          },
+          {
+            "displayName": "Fredrick Custard"
+          },
+          {
+            "displayName": "Gabriela Sardinas"
+          },
+          {
+            "displayName": "Gabriella Fearon"
+          },
+          {
+            "displayName": "Jayden Harris"
+          },
+          {
+            "displayName": "Jordyn Starks"
+          },
+          {
+            "displayName": "Jéovanie André"
+          },
+          {
+            "displayName": "Kaela Moses"
+          },
+          {
+            "displayName": "Kennedy McCalla"
+          },
+          {
+            "displayName": "Kevin Hohn"
+          },
+          {
+            "displayName": "Kourtney—Ann Palmer"
+          },
+          {
+            "displayName": "Lauryn Butler"
+          },
+          {
+            "displayName": "Lounise Blaise"
+          },
+          {
+            "displayName": "Marcus Mainer"
+          },
+          {
+            "displayName": "Marissa Downie"
+          },
+          {
+            "displayName": "Michael Stover"
+          },
+          {
+            "displayName": "Moenike Custard"
+          },
+          {
+            "displayName": "Natasha Thomas"
+          },
+          {
+            "displayName": "Nigel Adaka"
+          },
+          {
+            "displayName": "Sanaa"
+          },
+          {
+            "displayName": "Shanice Palmer"
+          },
+          {
+            "displayName": "Shavonne Adaka"
+          },
+          {
+            "displayName": "Sheen Jospeh"
+          },
+          {
+            "displayName": "Tasha Simeon"
+          },
+          {
+            "displayName": "Tyfany Adaka"
+          },
+          {
+            "displayName": "Victorya Champagne"
+          }
+        ],
+        "calledPeopleIds": [
+          "P-alexandria-platt",
+          "P-annalise-mongeois",
+          "P-ariella-davidson",
+          "P-delvin-rogers-jr",
+          "P-gelvina-maxime",
+          "P-james-myers",
+          "P-nelcia-fosttin",
+          "P-abi",
+          "P-alicia-butler",
+          "P-allania-mitchell",
+          "P-alyssa-johnson",
+          "P-anaia-downer",
+          "P-andre-sartin",
+          "P-arielle-brown",
+          "P-ashley-pierre",
+          "P-aubrie-lewis",
+          "P-audrey-howell-mcclenney",
+          "P-blaise",
+          "P-caleb-davilmar",
+          "P-caris-hunte",
+          "P-carmen-brown",
+          "P-cedrick-massey",
+          "P-charla-yvonne-cornelius",
+          "P-chris-mcanuff",
+          "P-clifton-mcclenney",
+          "P-dana-quamina",
+          "P-deandra-gray",
+          "P-dorrien-jones",
+          "P-edison-browne",
+          "P-etta-wright",
+          "P-fredrick-custard",
+          "P-gabriela-sardinas",
+          "P-gabriella-fearon",
+          "P-jayden-harris",
+          "P-jordyn-starks",
+          "P-jeovanie-andre",
+          "P-kaela-moses",
+          "P-kennedy-mccalla",
+          "P-kevin-hohn",
+          "P-kourtney-ann-palmer",
+          "P-lauryn-butler",
+          "P-lounise-blaise",
+          "P-marcus-mainer",
+          "P-marissa-downie",
+          "P-michael-stover",
+          "P-moenike-custard",
+          "P-natasha-thomas",
+          "P-nigel-adaka",
+          "P-sanaa",
+          "P-shanice-palmer",
+          "P-shavonne-adaka",
+          "P-sheen-jospeh",
+          "P-tasha-simeon",
+          "P-tyfany-adaka",
+          "P-victorya-champagne"
+        ],
+        "personalCallTimes": {
+          "P-alexandria-platt": "6:30 PM",
+          "P-annalise-mongeois": "6:30 PM",
+          "P-ariella-davidson": "6:30 PM",
+          "P-delvin-rogers-jr": "6:30 PM",
+          "P-gelvina-maxime": "6:30 PM",
+          "P-james-myers": "6:30 PM",
+          "P-nelcia-fosttin": "6:30 PM",
+          "P-abi": "6:30 PM",
+          "P-alicia-butler": "6:30 PM",
+          "P-allania-mitchell": "6:30 PM",
+          "P-alyssa-johnson": "6:30 PM",
+          "P-anaia-downer": "6:30 PM",
+          "P-andre-sartin": "6:30 PM",
+          "P-arielle-brown": "6:30 PM",
+          "P-ashley-pierre": "6:30 PM",
+          "P-aubrie-lewis": "6:30 PM",
+          "P-audrey-howell-mcclenney": "6:30 PM",
+          "P-blaise": "6:30 PM",
+          "P-caleb-davilmar": "6:30 PM",
+          "P-caris-hunte": "6:30 PM",
+          "P-carmen-brown": "6:30 PM",
+          "P-cedrick-massey": "6:30 PM",
+          "P-charla-yvonne-cornelius": "6:30 PM",
+          "P-chris-mcanuff": "6:30 PM",
+          "P-clifton-mcclenney": "6:30 PM",
+          "P-dana-quamina": "6:30 PM",
+          "P-deandra-gray": "6:30 PM",
+          "P-dorrien-jones": "6:30 PM",
+          "P-edison-browne": "6:30 PM",
+          "P-etta-wright": "6:30 PM",
+          "P-fredrick-custard": "6:30 PM",
+          "P-gabriela-sardinas": "6:30 PM",
+          "P-gabriella-fearon": "6:30 PM",
+          "P-jayden-harris": "6:30 PM",
+          "P-jordyn-starks": "6:30 PM",
+          "P-jeovanie-andre": "6:30 PM",
+          "P-kaela-moses": "6:30 PM",
+          "P-kennedy-mccalla": "6:30 PM",
+          "P-kevin-hohn": "6:30 PM",
+          "P-kourtney-ann-palmer": "6:30 PM",
+          "P-lauryn-butler": "6:30 PM",
+          "P-lounise-blaise": "6:30 PM",
+          "P-marcus-mainer": "6:30 PM",
+          "P-marissa-downie": "6:30 PM",
+          "P-michael-stover": "6:30 PM",
+          "P-moenike-custard": "6:30 PM",
+          "P-natasha-thomas": "6:30 PM",
+          "P-nigel-adaka": "6:30 PM",
+          "P-sanaa": "6:30 PM",
+          "P-shanice-palmer": "6:30 PM",
+          "P-shavonne-adaka": "6:30 PM",
+          "P-sheen-jospeh": "6:30 PM",
+          "P-tasha-simeon": "6:30 PM",
+          "P-tyfany-adaka": "6:30 PM",
+          "P-victorya-champagne": "6:30 PM"
+        },
+        "personalCallEndTimes": {
+          "P-alexandria-platt": "8:30 PM",
+          "P-annalise-mongeois": "8:30 PM",
+          "P-ariella-davidson": "8:30 PM",
+          "P-delvin-rogers-jr": "9:30 PM",
+          "P-gelvina-maxime": "9:30 PM",
+          "P-james-myers": "9:30 PM",
+          "P-nelcia-fosttin": "8:30 PM",
+          "P-abi": "9:30 PM",
+          "P-alicia-butler": "9:30 PM",
+          "P-allania-mitchell": "9:30 PM",
+          "P-alyssa-johnson": "9:30 PM",
+          "P-anaia-downer": "9:30 PM",
+          "P-andre-sartin": "9:30 PM",
+          "P-arielle-brown": "9:30 PM",
+          "P-ashley-pierre": "9:30 PM",
+          "P-aubrie-lewis": "9:30 PM",
+          "P-audrey-howell-mcclenney": "9:30 PM",
+          "P-blaise": "9:30 PM",
+          "P-caleb-davilmar": "9:30 PM",
+          "P-caris-hunte": "9:30 PM",
+          "P-carmen-brown": "9:30 PM",
+          "P-cedrick-massey": "9:30 PM",
+          "P-charla-yvonne-cornelius": "9:30 PM",
+          "P-chris-mcanuff": "9:30 PM",
+          "P-clifton-mcclenney": "9:30 PM",
+          "P-dana-quamina": "9:30 PM",
+          "P-deandra-gray": "9:30 PM",
+          "P-dorrien-jones": "9:30 PM",
+          "P-edison-browne": "9:30 PM",
+          "P-etta-wright": "9:30 PM",
+          "P-fredrick-custard": "9:30 PM",
+          "P-gabriela-sardinas": "9:30 PM",
+          "P-gabriella-fearon": "9:30 PM",
+          "P-jayden-harris": "9:30 PM",
+          "P-jordyn-starks": "9:30 PM",
+          "P-jeovanie-andre": "9:30 PM",
+          "P-kaela-moses": "9:30 PM",
+          "P-kennedy-mccalla": "9:30 PM",
+          "P-kevin-hohn": "9:30 PM",
+          "P-kourtney-ann-palmer": "9:30 PM",
+          "P-lauryn-butler": "9:30 PM",
+          "P-lounise-blaise": "9:30 PM",
+          "P-marcus-mainer": "9:30 PM",
+          "P-marissa-downie": "9:30 PM",
+          "P-michael-stover": "9:30 PM",
+          "P-moenike-custard": "9:30 PM",
+          "P-natasha-thomas": "9:30 PM",
+          "P-nigel-adaka": "9:30 PM",
+          "P-sanaa": "9:30 PM",
+          "P-shanice-palmer": "9:30 PM",
+          "P-shavonne-adaka": "9:30 PM",
+          "P-sheen-jospeh": "9:30 PM",
+          "P-tasha-simeon": "9:30 PM",
+          "P-tyfany-adaka": "9:30 PM",
+          "P-victorya-champagne": "9:30 PM"
+        },
+        "calledGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "exactCallStatus": "READY",
+        "callDataVersion": 3,
+        "work": "Memory check; sequence cleanup; music/choreo refresh",
+        "focus": "",
+        "prep": "Full Company is called for this rehearsal.\n\nCHILDREN'S CALL: 8:30 PM release before tech week, except Delvin Rogers Jr., Gelvina Maxime, and James Myers, who have acting parts in Scenes 10–12 and remain until 9:30 PM.",
         "notice": "",
         "changeType": ""
       },
@@ -14185,11 +14181,6 @@
     ],
     "groups": [
       {
-        "id": "children-youth",
-        "name": "Children/Youth",
-        "count": 2
-      },
-      {
         "id": "crew-tech",
         "name": "Crew/Tech",
         "count": 6
@@ -14197,16 +14188,16 @@
       {
         "id": "dancers",
         "name": "Dancers",
-        "count": 18
+        "count": 16
       },
       {
         "id": "full-company",
         "name": "Full Company",
-        "count": 20
+        "count": 18
       }
     ],
-    "count": 10,
-    "pastCount": 37
+    "count": 9,
+    "pastCount": 38
   },
   "scripts": {
     "items": [
@@ -14222,7 +14213,7 @@
         "id": "welcome-to-nazareth",
         "name": "Welcome to Nazareth",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "2bf6130ead2ac4e445385804bdfc6689329e8b3b4f3b54178e6d873597770368"
       },
       {
@@ -14237,7 +14228,7 @@
         "id": "mary-and-joseph-my-beloved",
         "name": "Mary & Joseph / My Beloved",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "f2f6083bdca8ba6659d9f7a652010469db2cb54bc736d937da82452846c7a450"
       },
       {
@@ -14252,7 +14243,7 @@
         "id": "gabriel-chosen",
         "name": "Gabriel / Chosen",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "fa96c7db2b3651ba2c22c942b96238747e874b87079240ff0f1686ea3afca102"
       },
       {
@@ -14267,7 +14258,7 @@
         "id": "the-secret",
         "name": "The Secret",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "231433b64e503570bb1bb788dc2221232c66e1e736bd6041b66e61cc1a2776d8"
       },
       {
@@ -14282,7 +14273,7 @@
         "id": "brotherhood",
         "name": "Brotherhood",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "76387cabe01943567e86e9f23a25d95774df778a62209b53639d213d13023ca1"
       },
       {
@@ -14297,7 +14288,7 @@
         "id": "its-not-mine",
         "name": "It's Not Mine",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "121f2ac8d3793813fb534d7fc6f6ad76b9f72ecbe7ec78676611be65da473db0"
       },
       {
@@ -14312,7 +14303,7 @@
         "id": "two-roads-of-faith",
         "name": "Two Roads of Faith",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "aba8923b1c4e357368387da261adc46f467c6dbfcac1a55820d1e142ee0a075e"
       },
       {
@@ -14327,7 +14318,7 @@
         "id": "the-reunion",
         "name": "The Reunion",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "cb21e53e77f9cf1de25cae59565a6af8003a3ba16f843a2753f9cefb8a4df720"
       },
       {
@@ -14342,7 +14333,7 @@
         "id": "what-will-he-be-the-town-turns",
         "name": "What Will He Be? / The Town Turns",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "bb5f2e50c0d3d7e4253760a32521fa3545e1bab4216748bc438649ef74e66287"
       },
       {
@@ -14357,7 +14348,7 @@
         "id": "the-census-and-the-journey",
         "name": "The Census and the Journey",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "014b7339162c57c33a77a1a666d23302f198c83e0c7bcc21be93352dda521c2f"
       },
       {
@@ -14372,7 +14363,7 @@
         "id": "no-room",
         "name": "No Room",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "41fd9c8532e68cde052c9fec22509a240e6c132ced6e61632d07bd202e6f69eb"
       },
       {
@@ -14387,7 +14378,7 @@
         "id": "good-news-shepherds-finale",
         "name": "Good News / Shepherds / Finale",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "388410d337a8f752f896b093c7b6d2169cceeb7f3c5ead25ebc20f715c05a5c4"
       }
     ],
@@ -14404,7 +14395,7 @@
         "id": "welcome-to-nazareth",
         "name": "Welcome to Nazareth",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "2bf6130ead2ac4e445385804bdfc6689329e8b3b4f3b54178e6d873597770368"
       },
       {
@@ -14419,7 +14410,7 @@
         "id": "mary-and-joseph-my-beloved",
         "name": "Mary & Joseph / My Beloved",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "f2f6083bdca8ba6659d9f7a652010469db2cb54bc736d937da82452846c7a450"
       },
       {
@@ -14434,7 +14425,7 @@
         "id": "gabriel-chosen",
         "name": "Gabriel / Chosen",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "fa96c7db2b3651ba2c22c942b96238747e874b87079240ff0f1686ea3afca102"
       },
       {
@@ -14449,7 +14440,7 @@
         "id": "the-secret",
         "name": "The Secret",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "231433b64e503570bb1bb788dc2221232c66e1e736bd6041b66e61cc1a2776d8"
       },
       {
@@ -14464,7 +14455,7 @@
         "id": "brotherhood",
         "name": "Brotherhood",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "76387cabe01943567e86e9f23a25d95774df778a62209b53639d213d13023ca1"
       },
       {
@@ -14479,7 +14470,7 @@
         "id": "its-not-mine",
         "name": "It's Not Mine",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "121f2ac8d3793813fb534d7fc6f6ad76b9f72ecbe7ec78676611be65da473db0"
       },
       {
@@ -14494,7 +14485,7 @@
         "id": "two-roads-of-faith",
         "name": "Two Roads of Faith",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "aba8923b1c4e357368387da261adc46f467c6dbfcac1a55820d1e142ee0a075e"
       },
       {
@@ -14509,7 +14500,7 @@
         "id": "the-reunion",
         "name": "The Reunion",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "cb21e53e77f9cf1de25cae59565a6af8003a3ba16f843a2753f9cefb8a4df720"
       },
       {
@@ -14524,7 +14515,7 @@
         "id": "what-will-he-be-the-town-turns",
         "name": "What Will He Be? / The Town Turns",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "bb5f2e50c0d3d7e4253760a32521fa3545e1bab4216748bc438649ef74e66287"
       },
       {
@@ -14539,7 +14530,7 @@
         "id": "the-census-and-the-journey",
         "name": "The Census and the Journey",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "014b7339162c57c33a77a1a666d23302f198c83e0c7bcc21be93352dda521c2f"
       },
       {
@@ -14554,7 +14545,7 @@
         "id": "no-room",
         "name": "No Room",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "41fd9c8532e68cde052c9fec22509a240e6c132ced6e61632d07bd202e6f69eb"
       },
       {
@@ -14569,12 +14560,12 @@
         "id": "good-news-shepherds-finale",
         "name": "Good News / Shepherds / Finale",
         "current": true,
-        "updated": "2026-12-02T18:28:46.230Z",
+        "updated": "2026-12-03T18:37:45.114Z",
         "contentHash": "388410d337a8f752f896b093c7b6d2169cceeb7f3c5ead25ebc20f715c05a5c4"
       }
     ],
     "count": 12,
-    "updated": "2026-12-02T23:18:16.417Z",
+    "updated": "2026-12-03T18:37:56.041Z",
     "kind": "scripts"
   },
   "music": {
@@ -14943,7 +14934,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-02T23:18:16.418Z",
+    "updated": "2026-12-03T18:37:56.041Z",
     "kind": "music"
   }
 }
