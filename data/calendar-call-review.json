@@ -304,11 +304,10 @@
       "2026-12-03": "7:00–8:30 PM",
       "2026-12-08": "7:00–9:00 PM",
       "2026-12-10": "6:30–9:30 PM",
-      "2026-12-14": "7:00–9:30 PM"
+      "2026-12-14": "7:00–9:30 PM",
+      "2026-12-17": "6:30–9:30 PM"
     },
-    "requestedStageAccess": {
-      "2026-12-17": "6:30–9:30 PM, REQUESTED; approval pending. Existing rehearsal remains scheduled."
-    },
+    "requestedStageAccess": {},
     "historicalHandling": "December 3 confirmed stage window documented in Master Calendar, Google event description, Hub prep and scenic guide. Previously published company and personal-call history is retained.",
     "childPolicy": "December 8: report 7 PM; Alexandria, Annalise, Ariella and Nelcia release 8:30 PM; Delvin, Gelvina and James remain until 9 PM for acting parts in Scenes 10–12. Tech week now includes December 14; all children stay for full tech-week calls.",
     "sourceRanges": [
@@ -316,7 +315,12 @@
       "Personal Calls!A391:G397",
       "Facility Changes!A19:D23"
     ],
-    "scenicImpact": "Build Calendar / Build Guide and proposed December 17 final scenic check updated: stage access pending; no added rehearsal automatically books a build or inspection slot.",
-    "publicationScope": "Calendar-only activation; preserve scripts, regular rehearsal dates and show-day calls."
+    "scenicImpact": "Build Calendar, Build Guide and December 17 final scenic check note full 6:30–9:30 PM stage access as confirmed. Exact scenic/inspection slots still need SM coordination.",
+    "publicationScope": "Calendar-only activation; preserve scripts, regular rehearsal dates and show-day calls.",
+    "december17DirectorConfirmation": {
+      "date": "2026-12-04",
+      "source": "Director clarification in CHOSEN conversation: December 17 is confirmed.",
+      "decision": "Full Sanctuary stage access confirmed 6:30–9:30 PM; supersedes requested/pending notation in Tiffany's initial message."
+    }
   }
 }
