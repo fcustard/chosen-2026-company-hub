@@ -110,14 +110,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:CHOSEN-20261217-REH@chosen-2026-company-hub.fcustard.github.io
-DTSTAMP:20261204T214846Z
-LAST-MODIFIED:20261204T214846Z
-SEQUENCE:1
+DTSTAMP:20261204T215810Z
+LAST-MODIFIED:20261204T215810Z
+SEQUENCE:2
 DTSTART:20261217T233000Z
 DTEND:20261218T023000Z
 SUMMARY:CHOSEN Rehearsal - Final cue pickup
-LOCATION:The Faith Center — Sanctuary stage access pending | 5555 NW 95th
-  Ave\, Sunrise\, FL 33351
+LOCATION:The Faith Center — Sanctuary stage | 5555 NW 95th Ave\, Sunrise\
+ , FL 33351
 DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
  elease times. Changes may take time to appear in a subscribed calendar.
 URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:48:46.653Z",
+  "updated": "2026-12-04T21:58:10.658Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -2467,8 +2467,8 @@
         "time": "6:30 PM–9:30 PM",
         "title": "CHOSEN Rehearsal - Final cue pickup",
         "status": "CONFIRMED",
-        "location": "The Faith Center — Sanctuary stage access pending | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center — Sanctuary stage access pending | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "location": "The Faith Center — Sanctuary stage | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Sanctuary stage | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "6:30–9:30 PM — Full Company, including all children",
         "callGroups": [
           "Full Company",
@@ -2486,7 +2486,7 @@
         "callDataVersion": 3,
         "work": "Final room run / cue pickup; production crew check",
         "focus": "",
-        "prep": "SANCTUARY STAGE ACCESS REQUESTED: December 17, 6:30–9:30 PM. Tiffany's December 3 message does not confirm approval. The rehearsal remains scheduled; full-stage access and scenic inspection slots are pending.\n\nFinal cue pickup: 6:30–9:30 PM. Final scenic check is a proposed goal within this rehearsal; exact crew/inspection slots need SM approval. Dec 19 tech/dress is 10 AM–2 PM only.\n\nTECH WEEK: All children stay for the full 6:30–9:30 PM rehearsal.",
+        "prep": "SANCTUARY STAGE ACCESS CONFIRMED: Thursday, December 17, 6:30–9:30 PM. Director confirmed December 4, 2026.\n\nFinal cue pickup: 6:30–9:30 PM. Final scenic check is a proposed goal within this rehearsal; exact crew/inspection slots need SM approval. Dec 19 tech/dress is 10 AM–2 PM only.\n\nTECH WEEK: All children stay for the full 6:30–9:30 PM rehearsal.",
         "notice": "",
         "changeType": ""
       },
@@ -9382,8 +9382,8 @@
         "time": "6:30 PM–9:30 PM",
         "title": "CHOSEN Rehearsal - Final cue pickup",
         "status": "CONFIRMED",
-        "location": "The Faith Center — Sanctuary stage access pending | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center — Sanctuary stage access pending | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "location": "The Faith Center — Sanctuary stage | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Sanctuary stage | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "6:30–9:30 PM — Full Company, including all children",
         "callGroups": [
           "Full Company",
@@ -9401,7 +9401,7 @@
         "callDataVersion": 3,
         "work": "Final room run / cue pickup; production crew check",
         "focus": "",
-        "prep": "SANCTUARY STAGE ACCESS REQUESTED: December 17, 6:30–9:30 PM. Tiffany's December 3 message does not confirm approval. The rehearsal remains scheduled; full-stage access and scenic inspection slots are pending.\n\nFinal cue pickup: 6:30–9:30 PM. Final scenic check is a proposed goal within this rehearsal; exact crew/inspection slots need SM approval. Dec 19 tech/dress is 10 AM–2 PM only.\n\nTECH WEEK: All children stay for the full 6:30–9:30 PM rehearsal.",
+        "prep": "SANCTUARY STAGE ACCESS CONFIRMED: Thursday, December 17, 6:30–9:30 PM. Director confirmed December 4, 2026.\n\nFinal cue pickup: 6:30–9:30 PM. Final scenic check is a proposed goal within this rehearsal; exact crew/inspection slots need SM approval. Dec 19 tech/dress is 10 AM–2 PM only.\n\nTECH WEEK: All children stay for the full 6:30–9:30 PM rehearsal.",
         "notice": "",
         "changeType": ""
       },
@@ -15422,7 +15422,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-04T21:48:46.660Z",
+    "updated": "2026-12-04T21:58:10.663Z",
     "kind": "scripts"
   },
   "music": {
@@ -15791,7 +15791,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-04T21:48:46.660Z",
+    "updated": "2026-12-04T21:58:10.663Z",
     "kind": "music"
   }
 }
