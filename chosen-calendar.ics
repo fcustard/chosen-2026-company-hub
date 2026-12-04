@@ -22,6 +22,21 @@ URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:CHOSEN-20261208-REH@chosen-2026-company-hub.fcustard.github.io
+DTSTAMP:20261204T214846Z
+LAST-MODIFIED:20261204T214846Z
+SEQUENCE:0
+DTSTART:20261209T000000Z
+DTEND:20261209T020000Z
+SUMMARY:CHOSEN Rehearsal - On-stage production rehearsal
+LOCATION:The Faith Center — Sanctuary stage | 5555 NW 95th Ave\, Sunrise\
+ , FL 33351
+DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
+ elease times. Changes may take time to appear in a subscribed calendar.
+URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:CHOSEN-20261209-REH@chosen-2026-company-hub.fcustard.github.io
 DTSTAMP:20261022T153529Z
 LAST-MODIFIED:20261022T153529Z
@@ -37,13 +52,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:CHOSEN-20261210-REH@chosen-2026-company-hub.fcustard.github.io
-DTSTAMP:20261022T153529Z
-LAST-MODIFIED:20261022T153529Z
-SEQUENCE:0
+DTSTAMP:20261204T214846Z
+LAST-MODIFIED:20261204T214846Z
+SEQUENCE:1
 DTSTART:20261210T233000Z
 DTEND:20261211T023000Z
 SUMMARY:CHOSEN Rehearsal - Run notes
-LOCATION:The Faith Center | 5555 NW 95th Ave\, Sunrise\, FL 33351
+LOCATION:The Faith Center — Sanctuary stage | 5555 NW 95th Ave\, Sunrise\
+ , FL 33351
 DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
  elease times. Changes may take time to appear in a subscribed calendar.
 URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
@@ -58,6 +74,21 @@ DTSTART:20261212T150000Z
 DTEND:20261212T190000Z
 SUMMARY:CHOSEN Rehearsal - NO-STOP RUN #2
 LOCATION:The Faith Center | 5555 NW 95th Ave\, Sunrise\, FL 33351
+DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
+ elease times. Changes may take time to appear in a subscribed calendar.
+URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:CHOSEN-20261214-REH@chosen-2026-company-hub.fcustard.github.io
+DTSTAMP:20261204T214846Z
+LAST-MODIFIED:20261204T214846Z
+SEQUENCE:0
+DTSTART:20261215T000000Z
+DTEND:20261215T023000Z
+SUMMARY:CHOSEN Rehearsal - On-stage production rehearsal
+LOCATION:The Faith Center — Sanctuary stage | 5555 NW 95th Ave\, Sunrise\
+ , FL 33351
 DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
  elease times. Changes may take time to appear in a subscribed calendar.
 URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
@@ -79,13 +110,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:CHOSEN-20261217-REH@chosen-2026-company-hub.fcustard.github.io
-DTSTAMP:20261022T153529Z
-LAST-MODIFIED:20261022T153529Z
-SEQUENCE:0
+DTSTAMP:20261204T214846Z
+LAST-MODIFIED:20261204T214846Z
+SEQUENCE:1
 DTSTART:20261217T233000Z
 DTEND:20261218T023000Z
 SUMMARY:CHOSEN Rehearsal - Final cue pickup
-LOCATION:The Faith Center | 5555 NW 95th Ave\, Sunrise\, FL 33351
+LOCATION:The Faith Center — Sanctuary stage access pending | 5555 NW 95th
+  Ave\, Sunrise\, FL 33351
 DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
  elease times. Changes may take time to appear in a subscribed calendar.
 URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
@@ -122,13 +154,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:CHOSEN-20261203-REH@chosen-2026-company-hub.fcustard.github.io
-DTSTAMP:20261022T153529Z
-LAST-MODIFIED:20261022T153529Z
-SEQUENCE:0
+DTSTAMP:20261204T214846Z
+LAST-MODIFIED:20261204T214846Z
+SEQUENCE:1
 DTSTART:20261203T233000Z
 DTEND:20261204T023000Z
 SUMMARY:CHOSEN Rehearsal - Run / integration
-LOCATION:The Faith Center | 5555 NW 95th Ave\, Sunrise\, FL 33351
+LOCATION:The Faith Center — Sanctuary stage | 5555 NW 95th Ave\, Sunrise\
+ , FL 33351
 DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
  elease times. Changes may take time to appear in a subscribed calendar.
 URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
