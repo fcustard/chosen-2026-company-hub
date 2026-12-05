@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:22:01.145Z",
+  "updated": "2026-12-05T20:48:35.733Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -13,36 +13,368 @@
     "calendarFeed": "https://fcustard.github.io/chosen-2026-company-hub/chosen-calendar.ics"
   },
   "nextRehearsal": {
-    "id": "CHOSEN-20261205-REH",
-    "eventKey": "CHOSEN-20261205-REH",
-    "start": "2026-12-05T15:00:00.000Z",
-    "end": "2026-12-05T19:00:00.000Z",
-    "date": "December 5, 2026",
-    "dateIso": "2026-12-05",
-    "day": "Saturday",
-    "dateLabel": "December 5, 2026",
-    "dayLabel": "Saturday",
-    "time": "10:00 AM–2:00 PM",
-    "title": "CHOSEN Rehearsal - STRUCTURAL LOCK",
+    "id": "CHOSEN-20261208-REH",
+    "eventKey": "CHOSEN-20261208-REH",
+    "start": "2026-12-09T00:00:00.000Z",
+    "end": "2026-12-09T02:00:00.000Z",
+    "date": "December 8, 2026",
+    "dateIso": "2026-12-08",
+    "day": "Tuesday",
+    "dateLabel": "December 8, 2026",
+    "dayLabel": "Tuesday",
+    "time": "7:00 PM–9:00 PM",
+    "title": "CHOSEN Rehearsal - On-stage production rehearsal",
     "status": "CONFIRMED",
-    "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "called": "10:00 AM–2:00 PM — Full Company +Dancers",
+    "location": "The Faith Center — Sanctuary stage | 5555 NW 95th Ave, Sunrise, FL 33351",
+    "locationShort": "The Faith Center — Sanctuary stage | 5555 NW 95th Ave, Sunrise, FL 33351",
+    "called": "7:00–9:00 PM — Full Company\nChildren without acting parts in Scenes 10, 11, or 12: released at 8:30 PM.\nDelvin Rogers Jr., Gelvina Maxime, and James Myers: remain until 9:00 PM for their acting parts in Scenes 10–12.",
     "callGroups": [
       "Full Company",
-      "Dancers"
+      "Dancers",
+      "Children/Youth"
     ],
-    "calledPeople": [],
-    "calledPeopleIds": [],
+    "calledPeople": [
+      {
+        "displayName": "Alexandria Platt"
+      },
+      {
+        "displayName": "Annalise Mongeois"
+      },
+      {
+        "displayName": "Ariella Davidson"
+      },
+      {
+        "displayName": "Delvin Rogers Jr"
+      },
+      {
+        "displayName": "Gelvina Maxime"
+      },
+      {
+        "displayName": "James Myers"
+      },
+      {
+        "displayName": "Nelcia Fostin"
+      },
+      {
+        "displayName": "Abi"
+      },
+      {
+        "displayName": "Alicia Butler"
+      },
+      {
+        "displayName": "Allania Mitchell"
+      },
+      {
+        "displayName": "Alyssa Johnson"
+      },
+      {
+        "displayName": "Anaia Downer"
+      },
+      {
+        "displayName": "Andre Sartin"
+      },
+      {
+        "displayName": "Arielle Brown"
+      },
+      {
+        "displayName": "Ashley Pierre"
+      },
+      {
+        "displayName": "Aubrie Lewis"
+      },
+      {
+        "displayName": "Audrey Howell-McClenney"
+      },
+      {
+        "displayName": "Blaise"
+      },
+      {
+        "displayName": "Caleb Davilmar"
+      },
+      {
+        "displayName": "Caris Hunte"
+      },
+      {
+        "displayName": "Carmen Brown"
+      },
+      {
+        "displayName": "Cedrick Massey"
+      },
+      {
+        "displayName": "Charla-Yvonne Cornelius"
+      },
+      {
+        "displayName": "Chris Mcanuff"
+      },
+      {
+        "displayName": "Clifton MCclenney"
+      },
+      {
+        "displayName": "DeAndra Gray"
+      },
+      {
+        "displayName": "Dorrien Jones"
+      },
+      {
+        "displayName": "Edison Browne"
+      },
+      {
+        "displayName": "Etta Wright"
+      },
+      {
+        "displayName": "Fredrick Custard"
+      },
+      {
+        "displayName": "Gabriela Sardinas"
+      },
+      {
+        "displayName": "Gabriella Fearon"
+      },
+      {
+        "displayName": "Jayden Harris"
+      },
+      {
+        "displayName": "Jordyn Starks"
+      },
+      {
+        "displayName": "Jéovanie André"
+      },
+      {
+        "displayName": "Kaela Moses"
+      },
+      {
+        "displayName": "Kennedy McCalla"
+      },
+      {
+        "displayName": "Kevin Hohn"
+      },
+      {
+        "displayName": "Kourtney—Ann Palmer"
+      },
+      {
+        "displayName": "Lauryn Butler"
+      },
+      {
+        "displayName": "Lounise Blaise"
+      },
+      {
+        "displayName": "Marcus Mainer"
+      },
+      {
+        "displayName": "Marissa Downie"
+      },
+      {
+        "displayName": "Michael Stover"
+      },
+      {
+        "displayName": "Moenike Custard"
+      },
+      {
+        "displayName": "Natasha Thomas"
+      },
+      {
+        "displayName": "Nigel Adaka"
+      },
+      {
+        "displayName": "Sanaa"
+      },
+      {
+        "displayName": "Shanice Palmer"
+      },
+      {
+        "displayName": "Shavonne Adaka"
+      },
+      {
+        "displayName": "Sheen Jospeh"
+      },
+      {
+        "displayName": "Tasha Simeon"
+      },
+      {
+        "displayName": "Tyfany Adaka"
+      },
+      {
+        "displayName": "Victorya Champagne"
+      }
+    ],
+    "calledPeopleIds": [
+      "P-alexandria-platt",
+      "P-annalise-mongeois",
+      "P-ariella-davidson",
+      "P-delvin-rogers-jr",
+      "P-gelvina-maxime",
+      "P-james-myers",
+      "P-nelcia-fosttin",
+      "P-abi",
+      "P-alicia-butler",
+      "P-allania-mitchell",
+      "P-alyssa-johnson",
+      "P-anaia-downer",
+      "P-andre-sartin",
+      "P-arielle-brown",
+      "P-ashley-pierre",
+      "P-aubrie-lewis",
+      "P-audrey-howell-mcclenney",
+      "P-blaise",
+      "P-caleb-davilmar",
+      "P-caris-hunte",
+      "P-carmen-brown",
+      "P-cedrick-massey",
+      "P-charla-yvonne-cornelius",
+      "P-chris-mcanuff",
+      "P-clifton-mcclenney",
+      "P-deandra-gray",
+      "P-dorrien-jones",
+      "P-edison-browne",
+      "P-etta-wright",
+      "P-fredrick-custard",
+      "P-gabriela-sardinas",
+      "P-gabriella-fearon",
+      "P-jayden-harris",
+      "P-jordyn-starks",
+      "P-jeovanie-andre",
+      "P-kaela-moses",
+      "P-kennedy-mccalla",
+      "P-kevin-hohn",
+      "P-kourtney-ann-palmer",
+      "P-lauryn-butler",
+      "P-lounise-blaise",
+      "P-marcus-mainer",
+      "P-marissa-downie",
+      "P-michael-stover",
+      "P-moenike-custard",
+      "P-natasha-thomas",
+      "P-nigel-adaka",
+      "P-sanaa",
+      "P-shanice-palmer",
+      "P-shavonne-adaka",
+      "P-sheen-jospeh",
+      "P-tasha-simeon",
+      "P-tyfany-adaka",
+      "P-victorya-champagne"
+    ],
+    "personalCallTimes": {
+      "P-alexandria-platt": "7:00 PM",
+      "P-annalise-mongeois": "7:00 PM",
+      "P-ariella-davidson": "7:00 PM",
+      "P-delvin-rogers-jr": "7:00 PM",
+      "P-gelvina-maxime": "7:00 PM",
+      "P-james-myers": "7:00 PM",
+      "P-nelcia-fosttin": "7:00 PM",
+      "P-abi": "7:00 PM",
+      "P-alicia-butler": "7:00 PM",
+      "P-allania-mitchell": "7:00 PM",
+      "P-alyssa-johnson": "7:00 PM",
+      "P-anaia-downer": "7:00 PM",
+      "P-andre-sartin": "7:00 PM",
+      "P-arielle-brown": "7:00 PM",
+      "P-ashley-pierre": "7:00 PM",
+      "P-aubrie-lewis": "7:00 PM",
+      "P-audrey-howell-mcclenney": "7:00 PM",
+      "P-blaise": "7:00 PM",
+      "P-caleb-davilmar": "7:00 PM",
+      "P-caris-hunte": "7:00 PM",
+      "P-carmen-brown": "7:00 PM",
+      "P-cedrick-massey": "7:00 PM",
+      "P-charla-yvonne-cornelius": "7:00 PM",
+      "P-chris-mcanuff": "7:00 PM",
+      "P-clifton-mcclenney": "7:00 PM",
+      "P-deandra-gray": "7:00 PM",
+      "P-dorrien-jones": "7:00 PM",
+      "P-edison-browne": "7:00 PM",
+      "P-etta-wright": "7:00 PM",
+      "P-fredrick-custard": "7:00 PM",
+      "P-gabriela-sardinas": "7:00 PM",
+      "P-gabriella-fearon": "7:00 PM",
+      "P-jayden-harris": "7:00 PM",
+      "P-jordyn-starks": "7:00 PM",
+      "P-jeovanie-andre": "7:00 PM",
+      "P-kaela-moses": "7:00 PM",
+      "P-kennedy-mccalla": "7:00 PM",
+      "P-kevin-hohn": "7:00 PM",
+      "P-kourtney-ann-palmer": "7:00 PM",
+      "P-lauryn-butler": "7:00 PM",
+      "P-lounise-blaise": "7:00 PM",
+      "P-marcus-mainer": "7:00 PM",
+      "P-marissa-downie": "7:00 PM",
+      "P-michael-stover": "7:00 PM",
+      "P-moenike-custard": "7:00 PM",
+      "P-natasha-thomas": "7:00 PM",
+      "P-nigel-adaka": "7:00 PM",
+      "P-sanaa": "7:00 PM",
+      "P-shanice-palmer": "7:00 PM",
+      "P-shavonne-adaka": "7:00 PM",
+      "P-sheen-jospeh": "7:00 PM",
+      "P-tasha-simeon": "7:00 PM",
+      "P-tyfany-adaka": "7:00 PM",
+      "P-victorya-champagne": "7:00 PM"
+    },
+    "personalCallEndTimes": {
+      "P-alexandria-platt": "8:30 PM",
+      "P-annalise-mongeois": "8:30 PM",
+      "P-ariella-davidson": "8:30 PM",
+      "P-delvin-rogers-jr": "9:00 PM",
+      "P-gelvina-maxime": "9:00 PM",
+      "P-james-myers": "9:00 PM",
+      "P-nelcia-fosttin": "8:30 PM",
+      "P-abi": "9:00 PM",
+      "P-alicia-butler": "9:00 PM",
+      "P-allania-mitchell": "9:00 PM",
+      "P-alyssa-johnson": "9:00 PM",
+      "P-anaia-downer": "9:00 PM",
+      "P-andre-sartin": "9:00 PM",
+      "P-arielle-brown": "9:00 PM",
+      "P-ashley-pierre": "9:00 PM",
+      "P-aubrie-lewis": "9:00 PM",
+      "P-audrey-howell-mcclenney": "9:00 PM",
+      "P-blaise": "9:00 PM",
+      "P-caleb-davilmar": "9:00 PM",
+      "P-caris-hunte": "9:00 PM",
+      "P-carmen-brown": "9:00 PM",
+      "P-cedrick-massey": "9:00 PM",
+      "P-charla-yvonne-cornelius": "9:00 PM",
+      "P-chris-mcanuff": "9:00 PM",
+      "P-clifton-mcclenney": "9:00 PM",
+      "P-deandra-gray": "9:00 PM",
+      "P-dorrien-jones": "9:00 PM",
+      "P-edison-browne": "9:00 PM",
+      "P-etta-wright": "9:00 PM",
+      "P-fredrick-custard": "9:00 PM",
+      "P-gabriela-sardinas": "9:00 PM",
+      "P-gabriella-fearon": "9:00 PM",
+      "P-jayden-harris": "9:00 PM",
+      "P-jordyn-starks": "9:00 PM",
+      "P-jeovanie-andre": "9:00 PM",
+      "P-kaela-moses": "9:00 PM",
+      "P-kennedy-mccalla": "9:00 PM",
+      "P-kevin-hohn": "9:00 PM",
+      "P-kourtney-ann-palmer": "9:00 PM",
+      "P-lauryn-butler": "9:00 PM",
+      "P-lounise-blaise": "9:00 PM",
+      "P-marcus-mainer": "9:00 PM",
+      "P-marissa-downie": "9:00 PM",
+      "P-michael-stover": "9:00 PM",
+      "P-moenike-custard": "9:00 PM",
+      "P-natasha-thomas": "9:00 PM",
+      "P-nigel-adaka": "9:00 PM",
+      "P-sanaa": "9:00 PM",
+      "P-shanice-palmer": "9:00 PM",
+      "P-shavonne-adaka": "9:00 PM",
+      "P-sheen-jospeh": "9:00 PM",
+      "P-tasha-simeon": "9:00 PM",
+      "P-tyfany-adaka": "9:00 PM",
+      "P-victorya-champagne": "9:00 PM"
+    },
     "calledGroups": [
       "Full Company",
-      "Dancers"
+      "Dancers",
+      "Children/Youth"
     ],
     "exactCallStatus": "READY",
     "callDataVersion": 3,
-    "work": "Full run + structural lock",
+    "work": "On-stage production rehearsal",
     "focus": "",
-    "prep": "CHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+    "prep": "ADDED REHEARSAL: Full Company. Sanctuary stage confirmed 7:00–9:00 PM.\n\nCHILDREN'S CALL: 8:30 PM release before tech week, except Delvin Rogers Jr., Gelvina Maxime, and James Myers, who have acting parts in Scenes 10–12 and remain until 9:00 PM.\n\nArrive on time, OFF SCRIPT and prepared. Bring water. Follow the directing team's instructions and respect transition times.",
     "notice": "",
     "changeType": ""
   },
@@ -51,40 +383,6 @@
     "start": "2026-12-05T05:00:00.000Z",
     "end": "2026-12-12T04:59:59.000Z",
     "rehearsals": [
-      {
-        "id": "CHOSEN-20261205-REH",
-        "eventKey": "CHOSEN-20261205-REH",
-        "start": "2026-12-05T15:00:00.000Z",
-        "end": "2026-12-05T19:00:00.000Z",
-        "date": "December 5, 2026",
-        "dateIso": "2026-12-05",
-        "day": "Saturday",
-        "dateLabel": "December 5, 2026",
-        "dayLabel": "Saturday",
-        "time": "10:00 AM–2:00 PM",
-        "title": "CHOSEN Rehearsal - STRUCTURAL LOCK",
-        "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "10:00 AM–2:00 PM — Full Company +Dancers",
-        "callGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "calledPeople": [],
-        "calledPeopleIds": [],
-        "calledGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "exactCallStatus": "READY",
-        "callDataVersion": 3,
-        "work": "Full run + structural lock",
-        "focus": "",
-        "prep": "CHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
-        "notice": "",
-        "changeType": ""
-      },
       {
         "id": "CHOSEN-20261208-REH",
         "eventKey": "CHOSEN-20261208-REH",
@@ -1180,46 +1478,12 @@
         "changeType": ""
       }
     ],
-    "count": 4
+    "count": 3
   },
   "schedule": {
     "title": "Schedule",
     "timezone": "America/New_York",
     "rehearsals": [
-      {
-        "id": "CHOSEN-20261205-REH",
-        "eventKey": "CHOSEN-20261205-REH",
-        "start": "2026-12-05T15:00:00.000Z",
-        "end": "2026-12-05T19:00:00.000Z",
-        "date": "December 5, 2026",
-        "dateIso": "2026-12-05",
-        "day": "Saturday",
-        "dateLabel": "December 5, 2026",
-        "dayLabel": "Saturday",
-        "time": "10:00 AM–2:00 PM",
-        "title": "CHOSEN Rehearsal - STRUCTURAL LOCK",
-        "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "10:00 AM–2:00 PM — Full Company +Dancers",
-        "callGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "calledPeople": [],
-        "calledPeopleIds": [],
-        "calledGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "exactCallStatus": "READY",
-        "callDataVersion": 3,
-        "work": "Full run + structural lock",
-        "focus": "",
-        "prep": "CHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
-        "notice": "",
-        "changeType": ""
-      },
       {
         "id": "CHOSEN-20261208-REH",
         "eventKey": "CHOSEN-20261208-REH",
@@ -2532,6 +2796,40 @@
       }
     ],
     "pastRehearsals": [
+      {
+        "id": "CHOSEN-20261205-REH",
+        "eventKey": "CHOSEN-20261205-REH",
+        "start": "2026-12-05T15:00:00.000Z",
+        "end": "2026-12-05T19:00:00.000Z",
+        "date": "December 5, 2026",
+        "dateIso": "2026-12-05",
+        "day": "Saturday",
+        "dateLabel": "December 5, 2026",
+        "dayLabel": "Saturday",
+        "time": "10:00 AM–2:00 PM",
+        "title": "CHOSEN Rehearsal - STRUCTURAL LOCK",
+        "status": "CONFIRMED",
+        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "10:00 AM–2:00 PM — Full Company +Dancers",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "calledPeople": [],
+        "calledPeopleIds": [],
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
+        "callDataVersion": 3,
+        "work": "Full run + structural lock",
+        "focus": "",
+        "prep": "CHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+        "notice": "",
+        "changeType": ""
+      },
       {
         "id": "CHOSEN-20261203-REH",
         "eventKey": "CHOSEN-20261203-REH",
@@ -8084,40 +8382,6 @@
     ],
     "allRehearsals": [
       {
-        "id": "CHOSEN-20261205-REH",
-        "eventKey": "CHOSEN-20261205-REH",
-        "start": "2026-12-05T15:00:00.000Z",
-        "end": "2026-12-05T19:00:00.000Z",
-        "date": "December 5, 2026",
-        "dateIso": "2026-12-05",
-        "day": "Saturday",
-        "dateLabel": "December 5, 2026",
-        "dayLabel": "Saturday",
-        "time": "10:00 AM–2:00 PM",
-        "title": "CHOSEN Rehearsal - STRUCTURAL LOCK",
-        "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "10:00 AM–2:00 PM — Full Company +Dancers",
-        "callGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "calledPeople": [],
-        "calledPeopleIds": [],
-        "calledGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "exactCallStatus": "READY",
-        "callDataVersion": 3,
-        "work": "Full run + structural lock",
-        "focus": "",
-        "prep": "CHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
-        "notice": "",
-        "changeType": ""
-      },
-      {
         "id": "CHOSEN-20261208-REH",
         "eventKey": "CHOSEN-20261208-REH",
         "start": "2026-12-09T00:00:00.000Z",
@@ -9424,6 +9688,40 @@
         "work": "Official show-day call; performance day",
         "focus": "",
         "prep": "Focus: SHOW DAY. FOOD WILL BE PROVIDED.  Please check the live schedule for final room and call details.",
+        "notice": "",
+        "changeType": ""
+      },
+      {
+        "id": "CHOSEN-20261205-REH",
+        "eventKey": "CHOSEN-20261205-REH",
+        "start": "2026-12-05T15:00:00.000Z",
+        "end": "2026-12-05T19:00:00.000Z",
+        "date": "December 5, 2026",
+        "dateIso": "2026-12-05",
+        "day": "Saturday",
+        "dateLabel": "December 5, 2026",
+        "dayLabel": "Saturday",
+        "time": "10:00 AM–2:00 PM",
+        "title": "CHOSEN Rehearsal - STRUCTURAL LOCK",
+        "status": "CONFIRMED",
+        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "10:00 AM–2:00 PM — Full Company +Dancers",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "calledPeople": [],
+        "calledPeopleIds": [],
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
+        "callDataVersion": 3,
+        "work": "Full run + structural lock",
+        "focus": "",
+        "prep": "CHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
         "notice": "",
         "changeType": ""
       },
@@ -14991,16 +15289,16 @@
       {
         "id": "dancers",
         "name": "Dancers",
-        "count": 18
+        "count": 16
       },
       {
         "id": "full-company",
         "name": "Full Company",
-        "count": 20
+        "count": 18
       }
     ],
-    "count": 10,
-    "pastCount": 39
+    "count": 9,
+    "pastCount": 40
   },
   "scripts": {
     "items": [
@@ -15016,7 +15314,7 @@
         "id": "welcome-to-nazareth",
         "name": "Welcome to Nazareth",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "2bf6130ead2ac4e445385804bdfc6689329e8b3b4f3b54178e6d873597770368"
       },
       {
@@ -15031,7 +15329,7 @@
         "id": "mary-and-joseph-my-beloved",
         "name": "Mary & Joseph / My Beloved",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "f2f6083bdca8ba6659d9f7a652010469db2cb54bc736d937da82452846c7a450"
       },
       {
@@ -15046,7 +15344,7 @@
         "id": "gabriel-chosen",
         "name": "Gabriel / Chosen",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "fa96c7db2b3651ba2c22c942b96238747e874b87079240ff0f1686ea3afca102"
       },
       {
@@ -15061,7 +15359,7 @@
         "id": "the-secret",
         "name": "The Secret",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "231433b64e503570bb1bb788dc2221232c66e1e736bd6041b66e61cc1a2776d8"
       },
       {
@@ -15076,7 +15374,7 @@
         "id": "brotherhood",
         "name": "Brotherhood",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "76387cabe01943567e86e9f23a25d95774df778a62209b53639d213d13023ca1"
       },
       {
@@ -15091,7 +15389,7 @@
         "id": "its-not-mine",
         "name": "It's Not Mine",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "121f2ac8d3793813fb534d7fc6f6ad76b9f72ecbe7ec78676611be65da473db0"
       },
       {
@@ -15106,7 +15404,7 @@
         "id": "two-roads-of-faith",
         "name": "Two Roads of Faith",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "aba8923b1c4e357368387da261adc46f467c6dbfcac1a55820d1e142ee0a075e"
       },
       {
@@ -15121,7 +15419,7 @@
         "id": "the-reunion",
         "name": "The Reunion",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "cb21e53e77f9cf1de25cae59565a6af8003a3ba16f843a2753f9cefb8a4df720"
       },
       {
@@ -15136,7 +15434,7 @@
         "id": "what-will-he-be-the-town-turns",
         "name": "What Will He Be? / The Town Turns",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "bb5f2e50c0d3d7e4253760a32521fa3545e1bab4216748bc438649ef74e66287"
       },
       {
@@ -15151,7 +15449,7 @@
         "id": "the-census-and-the-journey",
         "name": "The Census and the Journey",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "014b7339162c57c33a77a1a666d23302f198c83e0c7bcc21be93352dda521c2f"
       },
       {
@@ -15166,7 +15464,7 @@
         "id": "no-room",
         "name": "No Room",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "41fd9c8532e68cde052c9fec22509a240e6c132ced6e61632d07bd202e6f69eb"
       },
       {
@@ -15181,7 +15479,7 @@
         "id": "good-news-shepherds-finale",
         "name": "Good News / Shepherds / Finale",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "388410d337a8f752f896b093c7b6d2169cceeb7f3c5ead25ebc20f715c05a5c4"
       }
     ],
@@ -15198,7 +15496,7 @@
         "id": "welcome-to-nazareth",
         "name": "Welcome to Nazareth",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "2bf6130ead2ac4e445385804bdfc6689329e8b3b4f3b54178e6d873597770368"
       },
       {
@@ -15213,7 +15511,7 @@
         "id": "mary-and-joseph-my-beloved",
         "name": "Mary & Joseph / My Beloved",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "f2f6083bdca8ba6659d9f7a652010469db2cb54bc736d937da82452846c7a450"
       },
       {
@@ -15228,7 +15526,7 @@
         "id": "gabriel-chosen",
         "name": "Gabriel / Chosen",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "fa96c7db2b3651ba2c22c942b96238747e874b87079240ff0f1686ea3afca102"
       },
       {
@@ -15243,7 +15541,7 @@
         "id": "the-secret",
         "name": "The Secret",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "231433b64e503570bb1bb788dc2221232c66e1e736bd6041b66e61cc1a2776d8"
       },
       {
@@ -15258,7 +15556,7 @@
         "id": "brotherhood",
         "name": "Brotherhood",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "76387cabe01943567e86e9f23a25d95774df778a62209b53639d213d13023ca1"
       },
       {
@@ -15273,7 +15571,7 @@
         "id": "its-not-mine",
         "name": "It's Not Mine",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "121f2ac8d3793813fb534d7fc6f6ad76b9f72ecbe7ec78676611be65da473db0"
       },
       {
@@ -15288,7 +15586,7 @@
         "id": "two-roads-of-faith",
         "name": "Two Roads of Faith",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "aba8923b1c4e357368387da261adc46f467c6dbfcac1a55820d1e142ee0a075e"
       },
       {
@@ -15303,7 +15601,7 @@
         "id": "the-reunion",
         "name": "The Reunion",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "cb21e53e77f9cf1de25cae59565a6af8003a3ba16f843a2753f9cefb8a4df720"
       },
       {
@@ -15318,7 +15616,7 @@
         "id": "what-will-he-be-the-town-turns",
         "name": "What Will He Be? / The Town Turns",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "bb5f2e50c0d3d7e4253760a32521fa3545e1bab4216748bc438649ef74e66287"
       },
       {
@@ -15333,7 +15631,7 @@
         "id": "the-census-and-the-journey",
         "name": "The Census and the Journey",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "014b7339162c57c33a77a1a666d23302f198c83e0c7bcc21be93352dda521c2f"
       },
       {
@@ -15348,7 +15646,7 @@
         "id": "no-room",
         "name": "No Room",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "41fd9c8532e68cde052c9fec22509a240e6c132ced6e61632d07bd202e6f69eb"
       },
       {
@@ -15363,12 +15661,12 @@
         "id": "good-news-shepherds-finale",
         "name": "Good News / Shepherds / Finale",
         "current": true,
-        "updated": "2026-12-05T18:21:52.052Z",
+        "updated": "2026-12-05T20:48:26.973Z",
         "contentHash": "388410d337a8f752f896b093c7b6d2169cceeb7f3c5ead25ebc20f715c05a5c4"
       }
     ],
     "count": 12,
-    "updated": "2026-12-05T18:22:01.153Z",
+    "updated": "2026-12-05T20:48:35.738Z",
     "kind": "scripts"
   },
   "music": {
@@ -15737,7 +16035,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-05T18:22:01.153Z",
+    "updated": "2026-12-05T20:48:35.738Z",
     "kind": "music"
   }
 }
