@@ -873,41 +873,6 @@
       ]
     },
     {
-      "id": "P-dana-quamina",
-      "name": "Dana Quamina",
-      "companyType": "Performer",
-      "primaryAssignment": "ENSEMBLE",
-      "departments": [
-        "Cast"
-      ],
-      "groups": [
-        "Ensemble"
-      ],
-      "roles": "ENSEMBLE",
-      "scenes": [
-        1,
-        9,
-        10,
-        11,
-        12
-      ],
-      "understudy": null,
-      "danceEnsemble": false,
-      "reviewStatus": "READY",
-      "assignments": [
-        {
-          "personId": "P-dana-quamina",
-          "type": "Cast Role",
-          "department": "Cast",
-          "assignment": "ENSEMBLE",
-          "scope": "1, 9, 10, 11,12",
-          "callGroups": [
-            "Ensemble"
-          ]
-        }
-      ]
-    },
-    {
       "id": "P-deandra-gray",
       "name": "DeAndra Gray",
       "companyType": "Performer",

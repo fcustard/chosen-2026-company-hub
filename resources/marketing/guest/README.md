@@ -100,4 +100,4 @@ Still without a named portrait in this folder: Allania Mitchell, Alyssa Johnson,
 
 ## November 19 photo and credit update
 
-Added the newly named Delvin Rogers Jr. portrait (Drive ID `1nBXzseBzBTRgkT5cuSK4_CH4OSKBAIlR`) to The Cast, with Post and Story flyers on the Hub. Gelvina's existing portrait is retained, her public credit is now Nia, and she appears under The Cast. Both of her flyer images and labels now read as Nia. Five named cast credits still lack photos: Allania Mitchell, Alyssa Johnson, Arielle Brown, Dana Quamina, and Michael Stover. Internal rehearsal call assignments are preserved.
+Added the newly named Delvin Rogers Jr. portrait (Drive ID `1nBXzseBzBTRgkT5cuSK4_CH4OSKBAIlR`) to The Cast, with Post and Story flyers on the Hub. Gelvina's existing portrait is retained, her public credit is now Nia, and she appears under The Cast. Both of her flyer images and labels now read as Nia. The active cast photo list was updated December 5 after Dana Quamina left the production. Four named cast credits still lack photos: Allania Mitchell, Alyssa Johnson, Arielle Brown, and Michael Stover. Internal rehearsal call assignments are preserved.

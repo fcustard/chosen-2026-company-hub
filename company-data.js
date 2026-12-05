@@ -99,12 +99,6 @@ window.CHOSEN_COMPANY_DATA = [
     "danceEnsemble": false
   },
   {
-    "name": "Dana Quamina",
-    "roles": "ENSEMBLE",
-    "scenes": "1, 9, 10, 11, 12",
-    "danceEnsemble": false
-  },
-  {
     "name": "DeAndra Gray",
     "roles": "DANCER / ENSEMBLE",
     "scenes": "1, 9, 10, 11, 12",

@@ -339,23 +339,6 @@
       ]
     },
     {
-      "id": "dana-quamina",
-      "name": "Dana Quamina",
-      "roles": "ENSEMBLE",
-      "scenes": [
-        1,
-        9,
-        10,
-        11,
-        12
-      ],
-      "understudy": null,
-      "danceEnsemble": false,
-      "groups": [
-        "Ensemble"
-      ]
-    },
-    {
       "id": "deandra-gray",
       "name": "DeAndra Gray",
       "roles": "DANCER / ENSEMBLE",

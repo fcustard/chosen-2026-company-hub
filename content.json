@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:27:23.618Z",
+  "updated": "2026-12-05T05:09:19.424Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -48,8 +48,8 @@
   },
   "thisWeek": {
     "title": "This Week",
-    "start": "2026-12-04T05:00:00.000Z",
-    "end": "2026-12-11T04:59:59.000Z",
+    "start": "2026-12-05T05:00:00.000Z",
+    "end": "2026-12-12T04:59:59.000Z",
     "rehearsals": [
       {
         "id": "CHOSEN-20261205-REH",
@@ -183,9 +183,6 @@
             "displayName": "Clifton MCclenney"
           },
           {
-            "displayName": "Dana Quamina"
-          },
-          {
             "displayName": "DeAndra Gray"
           },
           {
@@ -299,7 +296,6 @@
           "P-charla-yvonne-cornelius",
           "P-chris-mcanuff",
           "P-clifton-mcclenney",
-          "P-dana-quamina",
           "P-deandra-gray",
           "P-dorrien-jones",
           "P-edison-browne",
@@ -356,7 +352,6 @@
           "P-charla-yvonne-cornelius": "7:00 PM",
           "P-chris-mcanuff": "7:00 PM",
           "P-clifton-mcclenney": "7:00 PM",
-          "P-dana-quamina": "7:00 PM",
           "P-deandra-gray": "7:00 PM",
           "P-dorrien-jones": "7:00 PM",
           "P-edison-browne": "7:00 PM",
@@ -413,7 +408,6 @@
           "P-charla-yvonne-cornelius": "9:00 PM",
           "P-chris-mcanuff": "9:00 PM",
           "P-clifton-mcclenney": "9:00 PM",
-          "P-dana-quamina": "9:00 PM",
           "P-deandra-gray": "9:00 PM",
           "P-dorrien-jones": "9:00 PM",
           "P-edison-browne": "9:00 PM",
@@ -554,9 +548,6 @@
             "displayName": "Clifton MCclenney"
           },
           {
-            "displayName": "Dana Quamina"
-          },
-          {
             "displayName": "DeAndra Gray"
           },
           {
@@ -670,7 +661,6 @@
           "P-charla-yvonne-cornelius",
           "P-chris-mcanuff",
           "P-clifton-mcclenney",
-          "P-dana-quamina",
           "P-deandra-gray",
           "P-dorrien-jones",
           "P-edison-browne",
@@ -727,7 +717,6 @@
           "P-charla-yvonne-cornelius": "6:30 PM",
           "P-chris-mcanuff": "6:30 PM",
           "P-clifton-mcclenney": "6:30 PM",
-          "P-dana-quamina": "6:30 PM",
           "P-deandra-gray": "6:30 PM",
           "P-dorrien-jones": "6:30 PM",
           "P-edison-browne": "6:30 PM",
@@ -784,7 +773,6 @@
           "P-charla-yvonne-cornelius": "9:30 PM",
           "P-chris-mcanuff": "9:30 PM",
           "P-clifton-mcclenney": "9:30 PM",
-          "P-dana-quamina": "9:30 PM",
           "P-deandra-gray": "9:30 PM",
           "P-dorrien-jones": "9:30 PM",
           "P-edison-browne": "9:30 PM",
@@ -924,9 +912,6 @@
             "displayName": "Clifton MCclenney"
           },
           {
-            "displayName": "Dana Quamina"
-          },
-          {
             "displayName": "DeAndra Gray"
           },
           {
@@ -1040,7 +1025,6 @@
           "P-charla-yvonne-cornelius",
           "P-chris-mcanuff",
           "P-clifton-mcclenney",
-          "P-dana-quamina",
           "P-deandra-gray",
           "P-dorrien-jones",
           "P-edison-browne",
@@ -1097,7 +1081,6 @@
           "P-charla-yvonne-cornelius": "6:30 PM",
           "P-chris-mcanuff": "6:30 PM",
           "P-clifton-mcclenney": "6:30 PM",
-          "P-dana-quamina": "6:30 PM",
           "P-deandra-gray": "6:30 PM",
           "P-dorrien-jones": "6:30 PM",
           "P-edison-browne": "6:30 PM",
@@ -1154,7 +1137,6 @@
           "P-charla-yvonne-cornelius": "9:30 PM",
           "P-chris-mcanuff": "9:30 PM",
           "P-clifton-mcclenney": "9:30 PM",
-          "P-dana-quamina": "9:30 PM",
           "P-deandra-gray": "9:30 PM",
           "P-dorrien-jones": "9:30 PM",
           "P-edison-browne": "9:30 PM",
@@ -1336,9 +1318,6 @@
             "displayName": "Clifton MCclenney"
           },
           {
-            "displayName": "Dana Quamina"
-          },
-          {
             "displayName": "DeAndra Gray"
           },
           {
@@ -1452,7 +1431,6 @@
           "P-charla-yvonne-cornelius",
           "P-chris-mcanuff",
           "P-clifton-mcclenney",
-          "P-dana-quamina",
           "P-deandra-gray",
           "P-dorrien-jones",
           "P-edison-browne",
@@ -1509,7 +1487,6 @@
           "P-charla-yvonne-cornelius": "7:00 PM",
           "P-chris-mcanuff": "7:00 PM",
           "P-clifton-mcclenney": "7:00 PM",
-          "P-dana-quamina": "7:00 PM",
           "P-deandra-gray": "7:00 PM",
           "P-dorrien-jones": "7:00 PM",
           "P-edison-browne": "7:00 PM",
@@ -1566,7 +1543,6 @@
           "P-charla-yvonne-cornelius": "9:00 PM",
           "P-chris-mcanuff": "9:00 PM",
           "P-clifton-mcclenney": "9:00 PM",
-          "P-dana-quamina": "9:00 PM",
           "P-deandra-gray": "9:00 PM",
           "P-dorrien-jones": "9:00 PM",
           "P-edison-browne": "9:00 PM",
@@ -1707,9 +1683,6 @@
             "displayName": "Clifton MCclenney"
           },
           {
-            "displayName": "Dana Quamina"
-          },
-          {
             "displayName": "DeAndra Gray"
           },
           {
@@ -1823,7 +1796,6 @@
           "P-charla-yvonne-cornelius",
           "P-chris-mcanuff",
           "P-clifton-mcclenney",
-          "P-dana-quamina",
           "P-deandra-gray",
           "P-dorrien-jones",
           "P-edison-browne",
@@ -1880,7 +1852,6 @@
           "P-charla-yvonne-cornelius": "6:30 PM",
           "P-chris-mcanuff": "6:30 PM",
           "P-clifton-mcclenney": "6:30 PM",
-          "P-dana-quamina": "6:30 PM",
           "P-deandra-gray": "6:30 PM",
           "P-dorrien-jones": "6:30 PM",
           "P-edison-browne": "6:30 PM",
@@ -1937,7 +1908,6 @@
           "P-charla-yvonne-cornelius": "9:30 PM",
           "P-chris-mcanuff": "9:30 PM",
           "P-clifton-mcclenney": "9:30 PM",
-          "P-dana-quamina": "9:30 PM",
           "P-deandra-gray": "9:30 PM",
           "P-dorrien-jones": "9:30 PM",
           "P-edison-browne": "9:30 PM",
@@ -2077,9 +2047,6 @@
             "displayName": "Clifton MCclenney"
           },
           {
-            "displayName": "Dana Quamina"
-          },
-          {
             "displayName": "DeAndra Gray"
           },
           {
@@ -2193,7 +2160,6 @@
           "P-charla-yvonne-cornelius",
           "P-chris-mcanuff",
           "P-clifton-mcclenney",
-          "P-dana-quamina",
           "P-deandra-gray",
           "P-dorrien-jones",
           "P-edison-browne",
@@ -2250,7 +2216,6 @@
           "P-charla-yvonne-cornelius": "6:30 PM",
           "P-chris-mcanuff": "6:30 PM",
           "P-clifton-mcclenney": "6:30 PM",
-          "P-dana-quamina": "6:30 PM",
           "P-deandra-gray": "6:30 PM",
           "P-dorrien-jones": "6:30 PM",
           "P-edison-browne": "6:30 PM",
@@ -2307,7 +2272,6 @@
           "P-charla-yvonne-cornelius": "9:30 PM",
           "P-chris-mcanuff": "9:30 PM",
           "P-clifton-mcclenney": "9:30 PM",
-          "P-dana-quamina": "9:30 PM",
           "P-deandra-gray": "9:30 PM",
           "P-dorrien-jones": "9:30 PM",
           "P-edison-browne": "9:30 PM",
@@ -8251,9 +8215,6 @@
             "displayName": "Clifton MCclenney"
           },
           {
-            "displayName": "Dana Quamina"
-          },
-          {
             "displayName": "DeAndra Gray"
           },
           {
@@ -8367,7 +8328,6 @@
           "P-charla-yvonne-cornelius",
           "P-chris-mcanuff",
           "P-clifton-mcclenney",
-          "P-dana-quamina",
           "P-deandra-gray",
           "P-dorrien-jones",
           "P-edison-browne",
@@ -8424,7 +8384,6 @@
           "P-charla-yvonne-cornelius": "7:00 PM",
           "P-chris-mcanuff": "7:00 PM",
           "P-clifton-mcclenney": "7:00 PM",
-          "P-dana-quamina": "7:00 PM",
           "P-deandra-gray": "7:00 PM",
           "P-dorrien-jones": "7:00 PM",
           "P-edison-browne": "7:00 PM",
@@ -8481,7 +8440,6 @@
           "P-charla-yvonne-cornelius": "9:00 PM",
           "P-chris-mcanuff": "9:00 PM",
           "P-clifton-mcclenney": "9:00 PM",
-          "P-dana-quamina": "9:00 PM",
           "P-deandra-gray": "9:00 PM",
           "P-dorrien-jones": "9:00 PM",
           "P-edison-browne": "9:00 PM",
@@ -8622,9 +8580,6 @@
             "displayName": "Clifton MCclenney"
           },
           {
-            "displayName": "Dana Quamina"
-          },
-          {
             "displayName": "DeAndra Gray"
           },
           {
@@ -8738,7 +8693,6 @@
           "P-charla-yvonne-cornelius",
           "P-chris-mcanuff",
           "P-clifton-mcclenney",
-          "P-dana-quamina",
           "P-deandra-gray",
           "P-dorrien-jones",
           "P-edison-browne",
@@ -8795,7 +8749,6 @@
           "P-charla-yvonne-cornelius": "6:30 PM",
           "P-chris-mcanuff": "6:30 PM",
           "P-clifton-mcclenney": "6:30 PM",
-          "P-dana-quamina": "6:30 PM",
           "P-deandra-gray": "6:30 PM",
           "P-dorrien-jones": "6:30 PM",
           "P-edison-browne": "6:30 PM",
@@ -8852,7 +8805,6 @@
           "P-charla-yvonne-cornelius": "9:30 PM",
           "P-chris-mcanuff": "9:30 PM",
           "P-clifton-mcclenney": "9:30 PM",
-          "P-dana-quamina": "9:30 PM",
           "P-deandra-gray": "9:30 PM",
           "P-dorrien-jones": "9:30 PM",
           "P-edison-browne": "9:30 PM",
@@ -8992,9 +8944,6 @@
             "displayName": "Clifton MCclenney"
           },
           {
-            "displayName": "Dana Quamina"
-          },
-          {
             "displayName": "DeAndra Gray"
           },
           {
@@ -9108,7 +9057,6 @@
           "P-charla-yvonne-cornelius",
           "P-chris-mcanuff",
           "P-clifton-mcclenney",
-          "P-dana-quamina",
           "P-deandra-gray",
           "P-dorrien-jones",
           "P-edison-browne",
@@ -9165,7 +9113,6 @@
           "P-charla-yvonne-cornelius": "6:30 PM",
           "P-chris-mcanuff": "6:30 PM",
           "P-clifton-mcclenney": "6:30 PM",
-          "P-dana-quamina": "6:30 PM",
           "P-deandra-gray": "6:30 PM",
           "P-dorrien-jones": "6:30 PM",
           "P-edison-browne": "6:30 PM",
@@ -9222,7 +9169,6 @@
           "P-charla-yvonne-cornelius": "9:30 PM",
           "P-chris-mcanuff": "9:30 PM",
           "P-clifton-mcclenney": "9:30 PM",
-          "P-dana-quamina": "9:30 PM",
           "P-deandra-gray": "9:30 PM",
           "P-dorrien-jones": "9:30 PM",
           "P-edison-browne": "9:30 PM",
@@ -15422,7 +15368,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-05T01:27:23.624Z",
+    "updated": "2026-12-05T05:09:19.428Z",
     "kind": "scripts"
   },
   "music": {
@@ -15791,7 +15737,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-05T01:27:23.624Z",
+    "updated": "2026-12-05T05:09:19.428Z",
     "kind": "music"
   }
 }
