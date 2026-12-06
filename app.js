@@ -126,6 +126,10 @@ function resourceScopeControls(list, person, noun) {
     mine = button.dataset.scope === 'mine'; render();
   }));
   render();
+  return () => {
+    mine = false;
+    render();
+  };
 }
 
 
@@ -757,12 +761,33 @@ document.addEventListener('DOMContentLoaded', async () => {
             'Music coming soon',
             'No current rehearsal tracks are published to the company Hub yet.'
           );
-      resourceScopeControls(list, person, 'tracks');
-      if (location.hash.startsWith('#track-')) {
-        requestAnimationFrame(() =>
-          document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView()
-        );
-      }
+      const showAllTracks = resourceScopeControls(list, person, 'tracks');
+      const revealTrack = hash => {
+        if (hash === '#rehearsal-tracks') {
+          showAllTracks?.();
+          return;
+        }
+        if (!hash.startsWith('#track-')) return;
+        let id;
+        try {
+          id = decodeURIComponent(hash.slice(1));
+        } catch {
+          return;
+        }
+        const track = document.getElementById(id);
+        if (!track || !list.contains(track)) return;
+        if (track.hidden) showAllTracks?.();
+        requestAnimationFrame(() => track.scrollIntoView());
+      };
+      window.addEventListener('hashchange', () => revealTrack(location.hash));
+      document.querySelector('.singer-song-links')?.addEventListener('click', event => {
+        const link = event.target.closest('a');
+        if (link?.hash === location.hash) revealTrack(link.hash);
+      });
+      document.querySelector('a[href="#rehearsal-tracks"]')?.addEventListener('click', () => {
+        showAllTracks?.();
+      });
+      revealTrack(location.hash);
     }
   }
 

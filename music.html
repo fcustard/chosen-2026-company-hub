@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#0d1726">
   <title>Music & Rehearsal Tracks | CHOSEN 2026</title>
   <link rel="stylesheet" href="styles.css?v=20261023-lyrics">
-  <script defer src="app.js?v=20261119-weather1"></script>
+  <script defer src="app.js?v=20261206-singer-tracks"></script>
   <link rel="stylesheet" href="site-flow.css?v=20261030-flow1">
   <style>
-    #singer-practice, #rehearsal-tracks {
+    #singer-practice, #rehearsal-tracks, #musicList [id^="track-"] {
       scroll-margin-top: 6rem;
     }
     .singer-practice-card {
@@ -30,8 +30,35 @@
     .singer-practice-start {
       border-top: 4px solid var(--gold);
     }
-    #first-note {
+    #first-note, .singer-practice-songs, .singer-practice-check {
       margin-top: .75rem;
+    }
+    .singer-practice-songs h3 {
+      margin: 0 0 .5rem;
+    }
+    .singer-song-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+      gap: .75rem;
+    }
+    .singer-song-links li {
+      padding: .75rem;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--p);
+    }
+    .singer-song-links .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem;
+      margin-top: .35rem;
+    }
+    .singer-song-links .btn {
+      max-width: 100%;
+      text-align: center;
     }
     .singer-practice-options {
       display: grid;
@@ -63,13 +90,14 @@
       <h1>Music & Rehearsal Tracks</h1>
       <p>Start with tracks for your assigned scenes, or switch to all published tracks. Use the current versions when you practice.</p>
       <a class="btn primary" href="#singer-practice">Singer Practice</a>
+      <a class="btn" href="#rehearsal-tracks">All Rehearsal Tracks</a>
       <a class="btn" href="#sound-effects">Jump to sound effects</a>
     </section>
 
     <section id="singer-practice" aria-labelledby="singer-practice-title">
       <div class="head">
         <h2 id="singer-practice-title">Singer Practice</h2>
-        <p>Warm up before rehearsal, then practice your first line or entrance.</p>
+        <p>Find your first note and come in on cue at your next rehearsal.</p>
       </div>
       <article class="singer-practice-card singer-practice-start">
         <h3>Start Here: A 5-Minute Warm-Up</h3>
@@ -91,6 +119,57 @@
         <a class="btn" href="https://www.youtube.com/watch?v=1XHXezdnL0A&amp;t=106s">Play the pitch drill at 1:46</a>
       </article>
 
+      <div class="singer-practice-songs">
+        <h3>Practice your CHOSEN song</h3>
+        <ul class="singer-song-links">
+          <li>
+            <strong>Welcome to Nazareth</strong>
+            <div class="actions">
+              <a class="btn" href="#track-Welcome-to-Nazareth" aria-label="Welcome to Nazareth: Rehearsal track">Rehearsal track</a>
+            </div>
+          </li>
+          <li>
+            <strong>Chosen (Mary)</strong>
+            <div class="actions">
+              <a class="btn" href="#track-Chosen" aria-label="Chosen (Mary): Learn with vocals">Learn with vocals</a>
+              <a class="btn" href="#track-Chosen--Instrumental-" aria-label="Chosen (Mary): Try with the instrumental">Try with the instrumental</a>
+            </div>
+          </li>
+          <li>
+            <strong>Brotherhood</strong>
+            <div class="actions">
+              <a class="btn" href="#track-Brotherhood" aria-label="Brotherhood: Rehearsal track">Rehearsal track</a>
+            </div>
+          </li>
+          <li>
+            <strong>Still Yours</strong>
+            <div class="actions">
+              <a class="btn" href="#track-Still-Yours" aria-label="Still Yours: Learn with vocals">Learn with vocals</a>
+              <a class="btn" href="#track-Still-Yours--Instrumental-" aria-label="Still Yours: Try with the instrumental">Try with the instrumental</a>
+            </div>
+          </li>
+          <li>
+            <strong>What Will He Be?</strong>
+            <div class="actions">
+              <a class="btn" href="#track-What-Will-He-Be---With-Vocals-" aria-label="What Will He Be?: Learn with vocals">Learn with vocals</a>
+              <a class="btn" href="#track-What-Will-He-Be-" aria-label="What Will He Be?: Original rehearsal track">Original rehearsal track</a>
+            </div>
+          </li>
+          <li>
+            <strong>Chosen Finale</strong>
+            <div class="actions">
+              <a class="btn" href="#track-Chosen-Finale" aria-label="Chosen Finale: Learn with vocals">Learn with vocals</a>
+              <a class="btn" href="#track-Chosen-Finale--Without-Lead-Vocal-" aria-label="Chosen Finale: Try without the lead vocal">Try without the lead vocal</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <article class="singer-practice-card singer-practice-check">
+        <h3>Check your entrance</h3>
+        <p>Play the track from just before your entrance. Can you come in on cue and sing your first line twice?</p>
+      </article>
+
       <h3>Need a little more practice?</h3>
       <div class="singer-practice-options">
         <article class="singer-practice-card">
@@ -108,14 +187,13 @@
           <a class="btn" href="https://www.youtube.com/watch?v=9dVW9E40-Gw&amp;t=395s">Play Catch the Beat at 6:35</a>
         </article>
       </div>
-      <a class="btn primary" href="#rehearsal-tracks">Practice with the CHOSEN tracks</a>
     </section>
 
-    <section id="rehearsal-tracks">
+    <section aria-labelledby="finale-sheet-music">
       <article class="row">
         <div class="badge" aria-hidden="true">12</div>
         <div>
-          <h2>Chosen Finale Sheet Music</h2>
+          <h2 id="finale-sheet-music">Chosen Finale Sheet Music</h2>
           <p>Scene 12 · SATB rehearsal score with chord symbols and lyrics · Version 2</p>
         </div>
         <div class="actions">
@@ -123,6 +201,12 @@
           <a class="btn" href="assets/music/chosen-finale-v2-sheet-music.pdf" download>Download PDF</a>
         </div>
       </article>
+    </section>
+
+    <section id="rehearsal-tracks" aria-labelledby="rehearsal-tracks-title">
+      <div class="head">
+        <h2 id="rehearsal-tracks-title">Rehearsal Tracks</h2>
+      </div>
       <div id="personPath" class="personPath" hidden></div>
       <div id="musicList" class="list">
         <article class="row">
