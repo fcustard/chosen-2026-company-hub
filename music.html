@@ -8,6 +8,35 @@
   <link rel="stylesheet" href="styles.css?v=20261023-lyrics">
   <script defer src="app.js?v=20261119-weather1"></script>
   <link rel="stylesheet" href="site-flow.css?v=20261030-flow1">
+  <style>
+    #singer-practice, #rehearsal-tracks {
+      scroll-margin-top: 6rem;
+    }
+    .singer-practice-card {
+      padding: clamp(1rem, 3vw, 1.5rem);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--p);
+    }
+    .singer-practice-card h3 {
+      margin: 0 0 .5rem;
+    }
+    .singer-practice-card p {
+      margin: .5rem 0;
+    }
+    .singer-practice-card .btn {
+      margin-top: .6rem;
+    }
+    .singer-practice-start {
+      border-top: 4px solid var(--gold);
+    }
+    .singer-practice-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+      gap: .75rem;
+      margin-bottom: 1rem;
+    }
+  </style>
 </head>
 
 <body data-page="music">
@@ -30,10 +59,48 @@
       <p class="ey">REHEARSAL</p>
       <h1>Music & Rehearsal Tracks</h1>
       <p>Start with tracks for your assigned scenes, or switch to all published tracks. Use the current versions when you practice.</p>
+      <a class="btn primary" href="#singer-practice">Singer Practice</a>
       <a class="btn" href="#sound-effects">Jump to sound effects</a>
     </section>
 
-    <section>
+    <section id="singer-practice" aria-labelledby="singer-practice-title">
+      <div class="head">
+        <h2 id="singer-practice-title">Singer Practice</h2>
+        <p>Warm up before rehearsal, then practice your first line or entrance.</p>
+      </div>
+      <article class="singer-practice-card singer-practice-start">
+        <h3>Start Here: A 5-Minute Warm-Up</h3>
+        <p>Begin with easy sounds at a comfortable volume.</p>
+        <ol>
+          <li>Hum softly for about a minute, taking breaks to breathe.</li>
+          <li>Follow Cheryl’s gentle lip buzz from 0:19 to 1:46. Replay that part once if it feels easy.</li>
+          <li>Spend the last minute humming the first line of your CHOSEN song.</li>
+        </ol>
+        <p class="note">Cheryl Porter · 10 Minute Daily VOCAL WORKOUT! Vocal Exercise (subtitles)</p>
+        <a class="btn primary" href="https://www.youtube.com/watch?v=1XHXezdnL0A&amp;t=19s">Play the lip warm-up at 0:19</a>
+      </article>
+
+      <h3>Need a little more practice?</h3>
+      <div class="singer-practice-options">
+        <article class="singer-practice-card">
+          <h3>Get through a long line</h3>
+          <p>Practice steady breath through a group of notes.</p>
+          <p>Try the first pattern. In your song, pick one place to take a breath before the long line.</p>
+          <p class="note">Cheryl Porter · Vocal Exercise for Breathing and Agility</p>
+          <a class="btn" href="https://www.youtube.com/watch?v=nBQH1c20xbs&amp;t=51s">Play the breathing drill at 0:51</a>
+        </article>
+        <article class="singer-practice-card">
+          <h3>Come in on time</h3>
+          <p>Practice feeling the beat before you sing.</p>
+          <p>Tap the beat as you listen, then try one repeat. Keep tapping as you practice your entrance.</p>
+          <p class="note">Cheryl Porter’s 10 Minute Daily VOCAL WORKOUT (For Singing All Levels!)</p>
+          <a class="btn" href="https://www.youtube.com/watch?v=9dVW9E40-Gw&amp;t=395s">Play Catch the Beat at 6:35</a>
+        </article>
+      </div>
+      <a class="btn primary" href="#rehearsal-tracks">Practice with the CHOSEN tracks</a>
+    </section>
+
+    <section id="rehearsal-tracks">
       <article class="row">
         <div class="badge" aria-hidden="true">12</div>
         <div>
