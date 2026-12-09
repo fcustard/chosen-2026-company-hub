@@ -160,7 +160,7 @@
     {
       "name": "Anaia Downer",
       "slug": "anaia-downer",
-      "role": "Gossiper 1",
+      "role": "Gossiper 1 & Innkeeper 1",
       "group": "cast",
       "preview": false,
       "image": "company/anaia-downer.webp",
@@ -281,7 +281,7 @@
     {
       "name": "Gabriela Sardinas",
       "slug": "gabriela-sardinas",
-      "role": "Gossiper 4",
+      "role": "Gossiper 4 & Innkeeper 2",
       "group": "cast",
       "preview": false,
       "image": "company/gabriela-sardinas.webp",

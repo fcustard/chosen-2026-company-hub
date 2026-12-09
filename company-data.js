@@ -19,7 +19,7 @@ window.CHOSEN_COMPANY_DATA = [
   },
   {
     "name": "Anaia Downer",
-    "roles": "GOSSIPER 1 / DANCER / ENSEMBLE",
+    "roles": "GOSSIPER 1 / DANCER / ENSEMBLE / INNKEEPER 1",
     "scenes": "1, 9, 10, 11, 12",
     "understudy": "Understudy for Dafna",
     "danceEnsemble": true
@@ -132,13 +132,13 @@ window.CHOSEN_COMPANY_DATA = [
   },
   {
     "name": "Fredrick Custard",
-    "roles": "VILLAGER MAN / INNKEEPER 1",
+    "roles": "VILLAGER MAN",
     "scenes": "1, 9, 10, 11, 12",
     "danceEnsemble": false
   },
   {
     "name": "Gabriela Sardinas",
-    "roles": "GOSSIPER 4 / ENSEMBLE",
+    "roles": "GOSSIPER 4 / ENSEMBLE / INNKEEPER 2",
     "scenes": "1, 4, 9, 10, 11, 12",
     "danceEnsemble": false
   },
@@ -223,7 +223,7 @@ window.CHOSEN_COMPANY_DATA = [
   },
   {
     "name": "Moenike Custard",
-    "roles": "DANCER / ENSEMBLE / INNKEEPER 2",
+    "roles": "DANCER / ENSEMBLE",
     "scenes": "1, 10, 11, 12",
     "danceEnsemble": true
   },

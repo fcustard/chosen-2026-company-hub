@@ -209,7 +209,7 @@
       "id": "P-anaia-downer",
       "name": "Anaia Downer",
       "companyType": "Performer",
-      "primaryAssignment": "GOSSIPER 1/ DANCER/ ENSEMBLE/Understudy for Dafna",
+      "primaryAssignment": "GOSSIPER 1/ DANCER/ ENSEMBLE / INNKEEPER 1 / Understudy for Dafna",
       "departments": [
         "Cast"
       ],
@@ -218,7 +218,7 @@
         "Ensemble",
         "Principals/Featured"
       ],
-      "roles": "GOSSIPER 1/ DANCER/ ENSEMBLE/Understudy for Dafna",
+      "roles": "GOSSIPER 1/ DANCER/ ENSEMBLE / INNKEEPER 1 / Understudy for Dafna",
       "scenes": [
         1,
         9,
@@ -234,7 +234,7 @@
           "personId": "P-anaia-downer",
           "type": "Cast Role",
           "department": "Cast",
-          "assignment": "GOSSIPER 1/ DANCER/ ENSEMBLE/Understudy for Dafna",
+          "assignment": "GOSSIPER 1/ DANCER/ ENSEMBLE / INNKEEPER 1 / Understudy for Dafna",
           "scope": "1,9,10, 11,12",
           "callGroups": [
             "Dancers",
@@ -1090,7 +1090,7 @@
       "id": "P-fredrick-custard",
       "name": "Fredrick Custard",
       "companyType": "Performer",
-      "primaryAssignment": "VILLAGER MAN/INNKEEPER 1",
+      "primaryAssignment": "VILLAGER MAN",
       "departments": [
         "Cast"
       ],
@@ -1098,7 +1098,7 @@
         "Ensemble",
         "Principals/Featured"
       ],
-      "roles": "VILLAGER MAN/INNKEEPER 1",
+      "roles": "VILLAGER MAN",
       "scenes": [
         1,
         9,
@@ -1114,7 +1114,7 @@
           "personId": "P-fredrick-custard",
           "type": "Cast Role",
           "department": "Cast",
-          "assignment": "VILLAGER MAN/INNKEEPER 1",
+          "assignment": "VILLAGER MAN",
           "scope": "1, 9,10, 11, 12",
           "callGroups": [
             "Ensemble",
@@ -1127,7 +1127,7 @@
       "id": "P-gabriela-sardinas",
       "name": "Gabriela Sardinas",
       "companyType": "Performer",
-      "primaryAssignment": "GOSSIPER 4/ ENSEMBLE",
+      "primaryAssignment": "GOSSIPER 4/ ENSEMBLE / INNKEEPER 2",
       "departments": [
         "Cast"
       ],
@@ -1135,7 +1135,7 @@
         "Ensemble",
         "Principals/Featured"
       ],
-      "roles": "GOSSIPER 4/ ENSEMBLE",
+      "roles": "GOSSIPER 4/ ENSEMBLE / INNKEEPER 2",
       "scenes": [
         1,
         4,
@@ -1152,7 +1152,7 @@
           "personId": "P-gabriela-sardinas",
           "type": "Cast Role",
           "department": "Cast",
-          "assignment": "GOSSIPER 4/ ENSEMBLE",
+          "assignment": "GOSSIPER 4/ ENSEMBLE / INNKEEPER 2",
           "scope": "1,4,9,10,11,12",
           "callGroups": [
             "Ensemble",
@@ -1771,7 +1771,7 @@
       "id": "P-moenike-custard",
       "name": "Moenike Custard",
       "companyType": "Performer",
-      "primaryAssignment": "DANCER/ ENSEMBLE/ INNKEEPER 2",
+      "primaryAssignment": "DANCER/ ENSEMBLE",
       "departments": [
         "Cast"
       ],
@@ -1780,7 +1780,7 @@
         "Ensemble",
         "Principals/Featured"
       ],
-      "roles": "DANCER/ ENSEMBLE/ INNKEEPER 2",
+      "roles": "DANCER/ ENSEMBLE",
       "scenes": [
         1,
         10,
@@ -1795,7 +1795,7 @@
           "personId": "P-moenike-custard",
           "type": "Cast Role",
           "department": "Cast",
-          "assignment": "DANCER/ ENSEMBLE/ INNKEEPER 2",
+          "assignment": "DANCER/ ENSEMBLE",
           "scope": "1, 10,11, 12",
           "callGroups": [
             "Dancers",
