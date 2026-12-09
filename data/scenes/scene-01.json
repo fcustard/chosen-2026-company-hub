@@ -6,8 +6,8 @@
   "companyPublish": true,
   "source": "Master script Google Doc",
   "sourceDocTitle": "CHOSEN: THE STORY BEFORE THE MANGER-SCRIPT",
-  "sourceUpdated": "2026-12-08T14:55:57.766Z",
-  "contentHash": "2bf6130ead2ac4e445385804bdfc6689329e8b3b4f3b54178e6d873597770368",
+  "sourceUpdated": "2026-12-09T01:06:33.254Z",
+  "contentHash": "e7f20362bb8bafdf32bb10424b4f754e8ae860879c632756d16e682f9aa2846e",
   "publicationNote": "This scene was auto-published from the CHOSEN master script.",
   "blocks": [
     {
@@ -56,7 +56,7 @@
     },
     {
       "type": "stage",
-      "text": "Villagers may already be preset in place behind the darkness.",
+      "text": "Villagers may start in their spots while the stage is dark.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -314,7 +314,7 @@
     },
     {
       "type": "stage",
-      "text": "merchants arranging goods;",
+      "text": "Merchants set out their goods.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -324,7 +324,7 @@
     },
     {
       "type": "stage",
-      "text": "fabric opening across stalls;",
+      "text": "Spread cloth across the stalls.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -334,12 +334,12 @@
     },
     {
       "type": "stage",
-      "text": "bread being displayed;",
+      "text": "Set out the bread.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "children weaving through adults;",
+      "text": "Children wind their way past the adults.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -364,17 +364,17 @@
     },
     {
       "type": "stage",
-      "text": "jewelry being arranged;",
+      "text": "Set out the jewelry.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "clothing and cloth being displayed;",
+      "text": "Show the clothes and cloth.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "water being carried;",
+      "text": "Carry water.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -384,7 +384,7 @@
     },
     {
       "type": "stage",
-      "text": "The audience should feel as though Nia and Simon have suddenly opened a window into a world that was already alive.",
+      "text": "Play the scene as if the town was busy before the lights came on.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -463,12 +463,12 @@
     },
     {
       "type": "stage",
-      "text": "The marketplace expands into full choreography.",
+      "text": "The whole market breaks into dance.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Nia and Simon are absorbed naturally into the village.",
+      "text": "Nia and Simon move with the rest of the town.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -496,7 +496,7 @@
     },
     {
       "type": "stage",
-      "text": "The marketplace is moving rapidly. A MERCHANT sees a MAN approaching.",
+      "text": "The market is busy. A merchant sees a man walk up.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -610,7 +610,7 @@
     },
     {
       "type": "stage",
-      "text": "A WOMAN examines an item at a merchant's stall.",
+      "text": "A woman looks closely at something at the merchant’s stall.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -739,37 +739,37 @@
     },
     {
       "type": "stage",
-      "text": "The marketplace opens wider.",
+      "text": "The market opens up more for the dance.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The choreography celebrates the life of the village",
+      "text": "Show the life of the town in the dance",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "music",
-      "text": "basket exchanges becoming partner turns;",
+      "text": "Trade baskets, then turn with a partner.",
       "namedStyleType": "HEADING_4"
     },
     {
       "type": "stage",
-      "text": "fabric moving overhead;",
+      "text": "Move the cloth above your heads.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "children weaving through formations;",
+      "text": "Children wind their way through the groups.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "merchants shifting stalls;",
+      "text": "Merchants move their stalls.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "couples turning through the marketplace;",
+      "text": "Pairs turn as they move through the market.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -779,22 +779,22 @@
     },
     {
       "type": "stage",
-      "text": "sweeping diagonals;",
+      "text": "Move across the stage on a slant.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "groups forming and reforming;",
+      "text": "Make groups, split up, and form new groups.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "everyday work becoming dance.",
+      "text": "Turn your daily work into dance.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The movement should feel as though Nazareth itself creates the rhythm.",
+      "text": "Let the work of the town set the beat.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -813,7 +813,7 @@
     },
     {
       "type": "stage",
-      "text": "They are working among fabrics, garments, jewelry and marketplace goods.",
+      "text": "They work with cloth, clothes, jewelry, and things for sale.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -943,7 +943,7 @@
     },
     {
       "type": "stage",
-      "text": "Talia catches Mary glancing across the marketplace.",
+      "text": "Talia sees Mary look across the market.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1037,7 +1037,7 @@
     },
     {
       "type": "stage",
-      "text": "The women laugh and are swept back into the choreography.",
+      "text": "The women laugh and join the dance again.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1086,7 +1086,7 @@
     },
     {
       "type": "stage",
-      "text": "A carpentry rhythm emerges: HAMMER. HAMMER. WOOD. CLAP. STEP. JOSEPH enters with LEVI, MALACHI, CALEB and EZRA.",
+      "text": "The work beat starts: HAMMER. HAMMER. WOOD. CLAP. STEP. JOSEPH comes in with LEVI, MALACHI, CALEB, and EZRA.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1346,7 +1346,7 @@
     },
     {
       "type": "stage",
-      "text": "The men pull Joseph back into the musical rhythm.",
+      "text": "The men pull Joseph back into the work beat.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1375,7 +1375,7 @@
     },
     {
       "type": "stage",
-      "text": "The stage divides into three simultaneous worlds.",
+      "text": "Three groups move at the same time.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1414,12 +1414,12 @@
     },
     {
       "type": "stage",
-      "text": "They continue working with carpentry materials.",
+      "text": "They keep working with wood and tools.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Their work stays connected rhythmically to the music",
+      "text": "They do their work to the beat",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1444,7 +1444,7 @@
     },
     {
       "type": "stage",
-      "text": "checking angles;",
+      "text": "check corners and angles;",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1454,17 +1454,17 @@
     },
     {
       "type": "stage",
-      "text": "repositioning benches or work pieces.",
+      "text": "move benches or pieces of wood.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Joseph remains visibly skilled.",
+      "text": "Show how well Joseph works.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "His friends interact physically and comedically without speaking.",
+      "text": "The friends joke with their moves. They do not speak.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1543,7 +1543,7 @@
     },
     {
       "type": "stage",
-      "text": "Their work may become choreographed through",
+      "text": "Turn these jobs into dance moves",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1563,12 +1563,12 @@
     },
     {
       "type": "stage",
-      "text": "fastening jewelry;",
+      "text": "put on jewelry;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "displaying garments;",
+      "text": "hold up clothes;",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1583,7 +1583,7 @@
     },
     {
       "type": "stage",
-      "text": "carrying goods through formations.",
+      "text": "carry goods through the groups.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1593,12 +1593,12 @@
     },
     {
       "type": "stage",
-      "text": "The village dancers own the center of the stage.",
+      "text": "Village dancers take the middle of the stage.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The featured choreography becomes the visual focus.",
+      "text": "The village dancers lead the dance here.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1608,7 +1608,7 @@
     },
     {
       "type": "stage",
-      "text": "traveling movement;",
+      "text": "steps that move across the stage;",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1623,17 +1623,17 @@
     },
     {
       "type": "stage",
-      "text": "marketplace-inspired choreography;",
+      "text": "dance moves based on work in the market;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "rhythmic prop work;",
+      "text": "prop moves on the beat;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "villagers crossing through moving dance formations.",
+      "text": "villagers walking through the groups as the groups move.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1647,12 +1647,12 @@
     },
     {
       "type": "stage",
-      "text": "The chorus reaches a musical punctuation. The orchestration reduces rather than implying anything supernatural. Ordinary village life shifts into extreme slow motion. Mary and Joseph remain at normal speed. Villagers continue bargaining, working, carrying, reaching and crossing around them. For a moment, the audience experiences the town through Mary and Joseph.",
+      "text": "The music eases back at the end of the chorus. The town moves very slowly. Mary and Joseph move at their usual speed. Around them, people keep shopping, working, carrying things, reaching, and walking. Keep it part of town life.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Mary crosses with a handmade TOOL SATCHEL.",
+      "text": "Mary walks across with the TOOL SATCHEL she made.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1717,12 +1717,12 @@
     },
     {
       "type": "stage",
-      "text": "Mary smiles. Their hands may briefly meet naturally during the exchange, but the touch is not treated as a magical cue. Joseph puts the satchel over his shoulder. They remain together one beat longer than necessary.",
+      "text": "Mary smiles. Their hands may touch for a moment as she gives him the bag. If they touch, keep it casual. Joseph puts the bag over his shoulder. They stay together for one extra beat.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Mary begins walking away. Joseph watches her one beat too long.",
+      "text": "Mary starts to walk away. Joseph watches her for one extra beat.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1732,7 +1732,7 @@
     },
     {
       "type": "music",
-      "text": "BANG. Full tempo, sound and marketplace movement return at once. Joseph is a fraction late returning to the world; a passing villager or carried object may nearly catch him unaware.",
+      "text": "BANG. The sound, beat, and market moves snap back at once. Joseph is a little late to move. A villager or a prop may pass close enough to catch him off guard.",
       "namedStyleType": "HEADING_4"
     },
     {
@@ -1796,27 +1796,27 @@
     },
     {
       "type": "stage",
-      "text": "The village explodes out of the freeze.",
+      "text": "The town snaps back into motion.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Mary rejoins her friends downstage right.",
+      "text": "Mary goes back to her friends at the front of the stage on stage right.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Joseph rejoins his friends downstage left.",
+      "text": "Joseph goes back to his friends at the front of the stage on stage left.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Joseph now visibly carries the satchel Mary made for him.",
+      "text": "Keep the bag Mary made where the crowd can see it.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The choreography becomes increasingly energetic.",
+      "text": "Build to bigger, faster dance moves.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1830,7 +1830,7 @@
     },
     {
       "type": "stage",
-      "text": "The marketplace starts transforming into larger dance vocabulary.",
+      "text": "The market moves turn into bigger dance steps.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1875,37 +1875,37 @@
     },
     {
       "type": "stage",
-      "text": "Props should create",
+      "text": "Use the props to",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "levels;",
+      "text": "show high and low spots;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "pathways;",
+      "text": "make paths to move along;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "rotations;",
+      "text": "turn;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "exchanges;",
+      "text": "trade items;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "visual reveals;",
+      "text": "show what was hidden;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "rhythmic accents.",
+      "text": "mark the beat.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1979,7 +1979,7 @@
     },
     {
       "type": "stage",
-      "text": "But Gossiper 2 is already moving away.",
+      "text": "Gossiper 2 is already walking away.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2029,7 +2029,7 @@
     },
     {
       "type": "stage",
-      "text": "Gossiper 3 crosses immediately.",
+      "text": "Gossiper 3 walks across right away.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2079,7 +2079,7 @@
     },
     {
       "type": "stage",
-      "text": "She immediately turns to another villager.",
+      "text": "She turns to another villager right away.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2124,7 +2124,7 @@
     },
     {
       "type": "stage",
-      "text": "The gossipers hurry away. The dancers reclaim center stage. The number builds through its dance climax into the final company chorus and button.",
+      "text": "The gossipers hurry off. The dancers take the middle of the stage again. Build to the biggest dance section, then the last chorus and hit.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2148,12 +2148,12 @@
     },
     {
       "type": "stage",
-      "text": "This is the major dance feature of the opening number.",
+      "text": "This is the big dance break in the opening song.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The dance vocabulary can include",
+      "text": "The dance can use",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2163,7 +2163,7 @@
     },
     {
       "type": "stage",
-      "text": "traveling turns;",
+      "text": "turns that move across the stage;",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2173,7 +2173,7 @@
     },
     {
       "type": "stage",
-      "text": "controlled flips by trained performers;",
+      "text": "flips done with control by trained dancers;",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2183,77 +2183,77 @@
     },
     {
       "type": "stage",
-      "text": "appropriate lifts;",
+      "text": "safe lifts the dancers know;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "floor-to-standing transitions;",
+      "text": "moves from the floor to standing;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "rhythmic footwork;",
+      "text": "steps on the beat;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "fabric work;",
+      "text": "moves with cloth;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "music",
-      "text": "basket choreography;",
+      "text": "moves with baskets;",
       "namedStyleType": "HEADING_4"
     },
     {
       "type": "stage",
-      "text": "prop exchanges;",
+      "text": "passing props;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "rotating circles;",
+      "text": "circles that turn;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "intersecting diagonals;",
+      "text": "slanted paths that cross;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "athletic men's movement;",
+      "text": "strong moves for the men;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "traveling turns;",
+      "text": "turns that move across the stage;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "children's choreographed pathways.",
+      "text": "marked dance paths for the children.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The choreography should build in layers.",
+      "text": "Build the dance one group at a time.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "One group gets a featured moment.",
+      "text": "One group takes the lead.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Another group answers.",
+      "text": "The next group dances back.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Another section builds.",
+      "text": "Then a new part builds.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2282,7 +2282,7 @@
     },
     {
       "type": "stage",
-      "text": "The dancers pull the full community back into the number.",
+      "text": "The dancers bring the whole town back in.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2430,27 +2430,27 @@
     },
     {
       "type": "stage",
-      "text": "The company lands in multiple levels and varied positions.",
+      "text": "Some people end high and some end low. Spread out on the stage.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Suggested visual composition",
+      "text": "For the final pose, try this",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "featured dancers extended;",
+      "text": "lead dancers stretch out;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "children lower;",
+      "text": "children stay low;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "vendors framing the stage;",
+      "text": "sellers stand around the edges;",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2460,27 +2460,27 @@
     },
     {
       "type": "stage",
-      "text": "fabric creating height;",
+      "text": "hold some cloth up high;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Mary's group downstage right;",
+      "text": "Mary’s group is at the front on stage right;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Joseph's group downstage left;",
+      "text": "Joseph’s group is at the front on stage left;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Nia and Simon clearly visible;",
+      "text": "keep Nia and Simon in view;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Mary and Joseph visible within their separate worlds.",
+      "text": "keep Mary and Joseph in view with their own groups.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2509,22 +2509,22 @@
     },
     {
       "type": "stage",
-      "text": "The tableau releases into closing time, not a scene change.",
+      "text": "Come out of the pose as the market closes. Stay in the same place.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Every exit has a reason. Bread is covered. Fabric is folded. Tools are gathered. Children are collected. Merchants count or pack. Families head home.",
+      "text": "Everyone has a job as they leave. Cover the bread. Fold the cloth. Pick up the tools. Gather the children. Sellers count or pack. Families go home.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The town gradually empties around Mary and Joseph.",
+      "text": "People leave a few at a time. Mary and Joseph stay.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Nia sees Mary lingering, then Joseph. She knows exactly what is happening.",
+      "text": "Nia sees Mary stay behind. Then she sees Joseph. She knows why they stayed.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2589,12 +2589,12 @@
     },
     {
       "type": "stage",
-      "text": "Shira smiles. She gathers the others and they head home.",
+      "text": "Shira smiles. She calls the others over, and they go home.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Joseph's friends gather the last work materials.",
+      "text": "Joseph’s friends pick up the last of their work things.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2624,7 +2624,7 @@
     },
     {
       "type": "stage",
-      "text": "Caleb follows Joseph's eyes toward Mary.",
+      "text": "Caleb sees Joseph looking at Mary.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2669,12 +2669,12 @@
     },
     {
       "type": "stage",
-      "text": "They laugh and exit with the remaining materials.",
+      "text": "They laugh and leave with the last of their work things.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The village continues disappearing.",
+      "text": "The last people in the market leave.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2704,7 +2704,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary and Joseph find themselves on opposite sides of the now-empty marketplace.",
+      "text": "Mary and Joseph stand on opposite sides of the empty market.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2714,7 +2714,7 @@
     },
     {
       "type": "stage",
-      "text": "Joseph still wears the satchel Mary made for him.",
+      "text": "Joseph still wears the tool bag Mary made for him.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2734,17 +2734,17 @@
     },
     {
       "type": "stage",
-      "text": "Mary moves toward Joseph.",
+      "text": "Mary walks toward Joseph.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Joseph moves toward Mary.",
+      "text": "Joseph walks toward Mary.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The distance between them disappears.",
+      "text": "They close the space between them.",
       "namedStyleType": "HEADING_6"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:56:07.690Z",
+  "updated": "2026-12-09T01:06:43.292Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -15384,8 +15384,8 @@
         "id": "welcome-to-nazareth",
         "name": "Welcome to Nazareth",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "2bf6130ead2ac4e445385804bdfc6689329e8b3b4f3b54178e6d873597770368"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "e7f20362bb8bafdf32bb10424b4f754e8ae860879c632756d16e682f9aa2846e"
       },
       {
         "scene": "02",
@@ -15399,8 +15399,8 @@
         "id": "mary-and-joseph-my-beloved",
         "name": "Mary & Joseph / My Beloved",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "f2f6083bdca8ba6659d9f7a652010469db2cb54bc736d937da82452846c7a450"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "8c962088a7d2f61d599c279b5751999d84164f74dc709215af5281a571c238f3"
       },
       {
         "scene": "03",
@@ -15414,8 +15414,8 @@
         "id": "gabriel-chosen",
         "name": "Gabriel / Chosen",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "fa96c7db2b3651ba2c22c942b96238747e874b87079240ff0f1686ea3afca102"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "a1176fe6d86c510cbaafc46962f1453ad29e901f153cfa458e3bcfd444cd7423"
       },
       {
         "scene": "04",
@@ -15429,8 +15429,8 @@
         "id": "the-secret",
         "name": "The Secret",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "231433b64e503570bb1bb788dc2221232c66e1e736bd6041b66e61cc1a2776d8"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "bb5d821aa7416b732a965480fa5678efb6b8ccebef837b4d83b640a46c6952f9"
       },
       {
         "scene": "05",
@@ -15444,8 +15444,8 @@
         "id": "brotherhood",
         "name": "Brotherhood",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "76387cabe01943567e86e9f23a25d95774df778a62209b53639d213d13023ca1"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "cd8b0d770075431da9e861d961a04bfc8c6b18f4c3a07726a1434f2a3c0fb18f"
       },
       {
         "scene": "06",
@@ -15459,8 +15459,8 @@
         "id": "its-not-mine",
         "name": "It's Not Mine",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "121f2ac8d3793813fb534d7fc6f6ad76b9f72ecbe7ec78676611be65da473db0"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "2800b2e37d732dd991a127b5925dedeacc70fb39d4770b5c1d188d6db6bbfe31"
       },
       {
         "scene": "07",
@@ -15474,8 +15474,8 @@
         "id": "two-roads-of-faith",
         "name": "Two Roads of Faith",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "aba8923b1c4e357368387da261adc46f467c6dbfcac1a55820d1e142ee0a075e"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "60f1d31fa9c8182df849ec66033b09398716b09e8fa2e256d5959c31cecd108d"
       },
       {
         "scene": "08",
@@ -15489,8 +15489,8 @@
         "id": "the-reunion",
         "name": "The Reunion",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "cb21e53e77f9cf1de25cae59565a6af8003a3ba16f843a2753f9cefb8a4df720"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "462e5431acdb0aedc371bbb1d9c1dc73c26d23111c6cb336e23ef20fd86e047d"
       },
       {
         "scene": "09",
@@ -15504,8 +15504,8 @@
         "id": "what-will-he-be-the-town-turns",
         "name": "What Will He Be? / The Town Turns",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "bb5f2e50c0d3d7e4253760a32521fa3545e1bab4216748bc438649ef74e66287"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "c4775f7bc84b0984502d704940643e5af6b3377e26ed2550e8b570636cf5e10b"
       },
       {
         "scene": "10",
@@ -15519,8 +15519,8 @@
         "id": "the-census-and-the-journey",
         "name": "The Census and the Journey",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "014b7339162c57c33a77a1a666d23302f198c83e0c7bcc21be93352dda521c2f"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "ff5d9d8862a7a341f580d8874788aea604561494ced040d21a6ff91c06ada111"
       },
       {
         "scene": "11",
@@ -15534,8 +15534,8 @@
         "id": "no-room",
         "name": "No Room",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "41fd9c8532e68cde052c9fec22509a240e6c132ced6e61632d07bd202e6f69eb"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "9f28f3db55825772e078e7c00ce0763090be9e95e87e6ebf2cbd3daa2de2489e"
       },
       {
         "scene": "12",
@@ -15549,8 +15549,8 @@
         "id": "good-news-shepherds-finale",
         "name": "Good News / Shepherds / Finale",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "388410d337a8f752f896b093c7b6d2169cceeb7f3c5ead25ebc20f715c05a5c4"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "5ec6a621d6e654c08086c7c5dc5821294ca18413913ecb65b46c4a6c931d2a69"
       }
     ],
     "current": [
@@ -15566,8 +15566,8 @@
         "id": "welcome-to-nazareth",
         "name": "Welcome to Nazareth",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "2bf6130ead2ac4e445385804bdfc6689329e8b3b4f3b54178e6d873597770368"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "e7f20362bb8bafdf32bb10424b4f754e8ae860879c632756d16e682f9aa2846e"
       },
       {
         "scene": "02",
@@ -15581,8 +15581,8 @@
         "id": "mary-and-joseph-my-beloved",
         "name": "Mary & Joseph / My Beloved",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "f2f6083bdca8ba6659d9f7a652010469db2cb54bc736d937da82452846c7a450"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "8c962088a7d2f61d599c279b5751999d84164f74dc709215af5281a571c238f3"
       },
       {
         "scene": "03",
@@ -15596,8 +15596,8 @@
         "id": "gabriel-chosen",
         "name": "Gabriel / Chosen",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "fa96c7db2b3651ba2c22c942b96238747e874b87079240ff0f1686ea3afca102"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "a1176fe6d86c510cbaafc46962f1453ad29e901f153cfa458e3bcfd444cd7423"
       },
       {
         "scene": "04",
@@ -15611,8 +15611,8 @@
         "id": "the-secret",
         "name": "The Secret",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "231433b64e503570bb1bb788dc2221232c66e1e736bd6041b66e61cc1a2776d8"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "bb5d821aa7416b732a965480fa5678efb6b8ccebef837b4d83b640a46c6952f9"
       },
       {
         "scene": "05",
@@ -15626,8 +15626,8 @@
         "id": "brotherhood",
         "name": "Brotherhood",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "76387cabe01943567e86e9f23a25d95774df778a62209b53639d213d13023ca1"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "cd8b0d770075431da9e861d961a04bfc8c6b18f4c3a07726a1434f2a3c0fb18f"
       },
       {
         "scene": "06",
@@ -15641,8 +15641,8 @@
         "id": "its-not-mine",
         "name": "It's Not Mine",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "121f2ac8d3793813fb534d7fc6f6ad76b9f72ecbe7ec78676611be65da473db0"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "2800b2e37d732dd991a127b5925dedeacc70fb39d4770b5c1d188d6db6bbfe31"
       },
       {
         "scene": "07",
@@ -15656,8 +15656,8 @@
         "id": "two-roads-of-faith",
         "name": "Two Roads of Faith",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "aba8923b1c4e357368387da261adc46f467c6dbfcac1a55820d1e142ee0a075e"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "60f1d31fa9c8182df849ec66033b09398716b09e8fa2e256d5959c31cecd108d"
       },
       {
         "scene": "08",
@@ -15671,8 +15671,8 @@
         "id": "the-reunion",
         "name": "The Reunion",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "cb21e53e77f9cf1de25cae59565a6af8003a3ba16f843a2753f9cefb8a4df720"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "462e5431acdb0aedc371bbb1d9c1dc73c26d23111c6cb336e23ef20fd86e047d"
       },
       {
         "scene": "09",
@@ -15686,8 +15686,8 @@
         "id": "what-will-he-be-the-town-turns",
         "name": "What Will He Be? / The Town Turns",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "bb5f2e50c0d3d7e4253760a32521fa3545e1bab4216748bc438649ef74e66287"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "c4775f7bc84b0984502d704940643e5af6b3377e26ed2550e8b570636cf5e10b"
       },
       {
         "scene": "10",
@@ -15701,8 +15701,8 @@
         "id": "the-census-and-the-journey",
         "name": "The Census and the Journey",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "014b7339162c57c33a77a1a666d23302f198c83e0c7bcc21be93352dda521c2f"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "ff5d9d8862a7a341f580d8874788aea604561494ced040d21a6ff91c06ada111"
       },
       {
         "scene": "11",
@@ -15716,8 +15716,8 @@
         "id": "no-room",
         "name": "No Room",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "41fd9c8532e68cde052c9fec22509a240e6c132ced6e61632d07bd202e6f69eb"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "9f28f3db55825772e078e7c00ce0763090be9e95e87e6ebf2cbd3daa2de2489e"
       },
       {
         "scene": "12",
@@ -15731,12 +15731,12 @@
         "id": "good-news-shepherds-finale",
         "name": "Good News / Shepherds / Finale",
         "current": true,
-        "updated": "2026-12-08T14:55:57.766Z",
-        "contentHash": "388410d337a8f752f896b093c7b6d2169cceeb7f3c5ead25ebc20f715c05a5c4"
+        "updated": "2026-12-09T01:06:33.254Z",
+        "contentHash": "5ec6a621d6e654c08086c7c5dc5821294ca18413913ecb65b46c4a6c931d2a69"
       }
     ],
     "count": 12,
-    "updated": "2026-12-08T14:56:07.695Z",
+    "updated": "2026-12-09T01:06:43.299Z",
     "kind": "scripts"
   },
   "music": {
@@ -16105,7 +16105,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-08T14:56:07.696Z",
+    "updated": "2026-12-09T01:06:43.299Z",
     "kind": "music"
   }
 }

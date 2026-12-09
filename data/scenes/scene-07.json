@@ -6,8 +6,8 @@
   "companyPublish": true,
   "source": "Master script Google Doc",
   "sourceDocTitle": "CHOSEN: THE STORY BEFORE THE MANGER-SCRIPT",
-  "sourceUpdated": "2026-12-08T14:55:57.766Z",
-  "contentHash": "aba8923b1c4e357368387da261adc46f467c6dbfcac1a55820d1e142ee0a075e",
+  "sourceUpdated": "2026-12-09T01:06:33.254Z",
+  "contentHash": "60f1d31fa9c8182df849ec66033b09398716b09e8fa2e256d5959c31cecd108d",
   "publicationNote": "This scene was auto-published from the CHOSEN master script.",
   "blocks": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary remains beside the unfinished table for one final breath after Joseph exits. No “Chosen” motif follows her. The silence carries the wound into the next moment.",
+      "text": "After Joseph leaves, Mary stays by the table for one more breath. Keep it quiet. Leave out the tune from “Chosen.”",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary moves toward Elizabeth. Joseph moves back toward the men. They never see one another.",
+      "text": "Mary walks toward Elizabeth. Joseph walks back toward his friends. Mary and Joseph never see each other.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "type": "stage",
-      "text": "Elizabeth is occupied with an ordinary household task. She works without knowing Mary is near.",
+      "text": "Elizabeth does a small job at home. She does not know Mary is near.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "type": "stage",
-      "text": "As she works, Elizabeth begins humming quietly to herself.",
+      "text": "Elizabeth hums softly as she works.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "type": "stage",
-      "text": "This is not a performance. Elizabeth is simply singing while she works.",
+      "text": "Sing like you would while working at home.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -158,7 +158,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary appears quietly at the edge of the space during the final phrase. Elizabeth does not see her yet.",
+      "text": "Mary comes into view at the edge of the room during the last line of the song. Elizabeth does not see her yet.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -167,7 +167,7 @@
     },
     {
       "type": "stage",
-      "text": "Before entering fully, Mary wipes her face and tries to make herself presentable. She has been holding herself together since Joseph left.",
+      "text": "Before she walks all the way in, Mary wipes her face. She tries to look as if she is fine.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -176,7 +176,7 @@
     },
     {
       "type": "stage",
-      "text": "Elizabeth finishes the phrase, returns to her task, then becomes aware that someone is there.",
+      "text": "Elizabeth finishes singing and goes back to work. Then she sees or senses someone nearby.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -196,7 +196,7 @@
     },
     {
       "type": "stage",
-      "text": "Something changes in Elizabeth before Mary explains anything. Elizabeth’s hand moves instinctively toward her own stomach.",
+      "text": "Before Mary speaks, Elizabeth’s hand goes to her belly.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -346,7 +346,7 @@
     },
     {
       "type": "stage",
-      "text": "That is what finally breaks through Mary’s composure. Not collapse—release.",
+      "text": "Mary starts to let her feelings show. She stays on her feet.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -365,12 +365,12 @@
     },
     {
       "type": "stage",
-      "text": "Mary remains with Elizabeth as Joseph’s side comes forward.",
+      "text": "Mary stays with Elizabeth as the focus moves to Joseph’s side.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Levi, Caleb, Ezra, and Malachi are with Joseph. The ease of Scene 5 is gone. Joseph has told them enough.",
+      "text": "Levi, Caleb, Ezra, and Malachi are with Joseph. They are tense now. Joseph has told them enough.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -455,7 +455,7 @@
     },
     {
       "type": "stage",
-      "text": "A tiny breath of recognition, not a joke.",
+      "text": "Take a tiny breath as the thought makes sense. Keep it serious.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1043,7 +1043,7 @@
     },
     {
       "type": "stage",
-      "text": "Joseph turns back, almost offended.",
+      "text": "Joseph turns back, looking a little hurt.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1405,7 +1405,7 @@
     },
     {
       "type": "stage",
-      "text": "Levi puts a hand briefly on Joseph’s shoulder.",
+      "text": "Levi puts a hand on Joseph’s shoulder for a moment.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1420,7 +1420,7 @@
     },
     {
       "type": "stage",
-      "text": "Joseph looks at him. The word lands after everything “tomorrow” has meant.",
+      "text": "Joseph looks at him. Give the word “tomorrow” a moment.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1465,7 +1465,7 @@
     },
     {
       "type": "stage",
-      "text": "Ezra notices a tool out of place. Instinctively he puts it where it belongs, then stops himself from trying to fix anything else.",
+      "text": "Ezra sees a tool out of place. He puts it back by habit. Then he stops himself from trying to fix more.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1589,7 +1589,7 @@
     },
     {
       "type": "stage",
-      "text": "Joseph stands in the same workshop that was alive with Brotherhood only hours ago.",
+      "text": "Joseph stands in the same shop where the men sang “Brotherhood.”",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1604,7 +1604,7 @@
     },
     {
       "type": "stage",
-      "text": "He waits unconsciously for the answer that used to come from the other men.",
+      "text": "Joseph waits as if one of his friends might answer him.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1728,7 +1728,7 @@
     },
     {
       "type": "stage",
-      "text": "No polished posture. No sudden eloquence. Joseph sits or leans against the workbench because he is exhausted.",
+      "text": "Joseph is worn out. He sits or leans on the workbench. Let his body relax.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1883,7 +1883,7 @@
     },
     {
       "type": "stage",
-      "text": "The exhaustion of the day finally overtakes him.",
+      "text": "Joseph gets too tired to stay awake.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2141,7 +2141,7 @@
     },
     {
       "type": "stage",
-      "text": "He notices the satchel Mary made for him. He takes it with him not as a sentimental prop, but because he is going back to her.",
+      "text": "Joseph sees the tool bag Mary made. He takes it with him as he goes back to her.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2180,12 +2180,12 @@
     },
     {
       "type": "stage",
-      "text": "Before the transition completes, Mary and Elizabeth return softly to view.",
+      "text": "Before the change ends, bring Mary and Elizabeth back into view softly.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Mary is sitting with Elizabeth. She does not know what has happened to Joseph.",
+      "text": "Mary sits with Elizabeth. She does not know what has happened to Joseph.",
       "namedStyleType": "HEADING_6"
     },
     {

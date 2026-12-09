@@ -6,8 +6,8 @@
   "companyPublish": true,
   "source": "Master script Google Doc",
   "sourceDocTitle": "CHOSEN: THE STORY BEFORE THE MANGER-SCRIPT",
-  "sourceUpdated": "2026-12-08T14:55:57.766Z",
-  "contentHash": "388410d337a8f752f896b093c7b6d2169cceeb7f3c5ead25ebc20f715c05a5c4",
+  "sourceUpdated": "2026-12-09T01:06:33.254Z",
+  "contentHash": "5ec6a621d6e654c08086c7c5dc5821294ca18413913ecb65b46c4a6c931d2a69",
   "publicationNote": "This scene was auto-published from the CHOSEN master script.",
   "blocks": [
     {
@@ -180,7 +180,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary has invited Joseph closer and placed the child into his arms.",
+      "text": "Mary has asked Joseph to come close. She has given him the baby to hold.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -265,7 +265,7 @@
     },
     {
       "type": "stage",
-      "text": "Joseph adjusts the cloth around the child with extraordinary care.",
+      "text": "Joseph fixes the cloth around the baby with great care.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -309,12 +309,12 @@
     },
     {
       "type": "stage",
-      "text": "Anna may remain just outside the family image.",
+      "text": "Anna may stay just to the side of the family.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "During “Silent Night,” Joseph and Mary lower the swaddled child into the lined manger together. Joseph supports the head as Mary steadies the wrap; both release only when the doll is stable. The child remains in the marked manger as the shepherd field comes alive.",
+      "text": "During “Silent Night,” Joseph and Mary set the wrapped baby in the lined manger together. Joseph holds the head. Mary keeps the wrap in place. Let go only when the doll rests safely. Leave the baby in the marked manger as the shepherds’ field comes to life.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -348,12 +348,12 @@
     },
     {
       "type": "stage",
-      "text": "Shepherd 1, Shepherd 2 and the Young Shepherd are working. They are not waiting reverently for a Bible story to happen.",
+      "text": "Shepherd 1, Shepherd 2, and the Young Shepherd are busy with their work.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The Young Shepherd tries to redirect a stubborn sheep.",
+      "text": "The Young Shepherd tries to get a stubborn sheep to go the other way.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -413,7 +413,7 @@
     },
     {
       "type": "stage",
-      "text": "Shepherd 1 redirects the animal.",
+      "text": "Shepherd 1 sends the sheep the right way.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -438,7 +438,7 @@
     },
     {
       "type": "stage",
-      "text": "The Young Shepherd pulls the cloak tighter.",
+      "text": "The Young Shepherd pulls the cloak tight.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -632,7 +632,7 @@
     },
     {
       "type": "stage",
-      "text": "A nervous breath of laughter may release, then disappears.",
+      "text": "A shepherd may let out a small, nervous laugh, then go quiet.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -732,7 +732,7 @@
     },
     {
       "type": "stage",
-      "text": "The three shepherds stare at the place where the impossible just happened.",
+      "text": "All three shepherds stare at the spot where it happened.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -826,7 +826,7 @@
     },
     {
       "type": "stage",
-      "text": "The supernatural light does not follow them. They must now walk through an ordinary city.",
+      "text": "The light stays behind. The shepherds walk through the city as it usually looks.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -896,7 +896,7 @@
     },
     {
       "type": "stage",
-      "text": "Eli opens the door, exhausted.",
+      "text": "Eli opens the door. He looks worn out.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1080,12 +1080,12 @@
     },
     {
       "type": "stage",
-      "text": "Eli leads them toward the animal shelter.",
+      "text": "Eli leads them to the animal shelter.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Their excitement becomes uncertainty as they realize they are approaching a sleeping family, not a palace.",
+      "text": "The shepherds go from glad to unsure. They see they’re walking up to a family at rest.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1180,7 +1180,7 @@
     },
     {
       "type": "stage",
-      "text": "The Young Shepherd sees the feeding trough.",
+      "text": "The Young Shepherd sees the manger.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1234,7 +1234,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary watches these strangers carefully.",
+      "text": "Mary keeps a close eye on the strangers.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1259,7 +1259,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary and Joseph exchange a look.",
+      "text": "Mary and Joseph look at each other.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1304,7 +1304,7 @@
     },
     {
       "type": "stage",
-      "text": "After the shepherds have seen the child in the manger, Mary lifts him with both hands and holds him close. Joseph remains beside her; no one else takes the doll.",
+      "text": "After the shepherds see the baby in the manger, Mary lifts him with both hands and holds him close. Joseph stays by her side. No one else takes the doll.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1427,7 +1427,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary offers the child to Joseph. He receives the swaddled baby from her arms and turns toward the shepherds.",
+      "text": "Mary offers Joseph the baby. He takes the wrapped baby from her arms. Then he turns to the shepherds.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1470,7 +1470,7 @@
     },
     {
       "type": "stage",
-      "text": "Joseph settles low beside the marked manger with the same swaddled child held securely in his arms. Mary stays close. He keeps the doll through the final image; there is no further handoff or second manger placement.",
+      "text": "Joseph gets down low next to the marked manger. He holds the same wrapped baby safely in his arms. Mary stays near. Joseph keeps the doll until the end. Leave it in his arms.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1504,17 +1504,17 @@
     },
     {
       "type": "stage",
-      "text": "A warm pool of light appears downstage.",
+      "text": "A warm light comes up near the front of the stage.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "NIA and SIMON step into it.",
+      "text": "NIA and SIMON step into the warm light.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Behind them, Mary, Joseph, Jesus, and the kneeling shepherds remain visible.",
+      "text": "Keep Mary, Joseph, Jesus, and the kneeling shepherds in view behind them.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1712,7 +1712,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary’s friends emerge: Shira, Talia, Adina, Dafna.",
+      "text": "Mary’s friends come into view: Shira, Talia, Adina, and Dafna.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1851,7 +1851,7 @@
     },
     {
       "type": "stage",
-      "text": "They begin a slow, dignified procession down the aisle towards the stage",
+      "text": "The Wise Men walk slowly and with care down the aisle toward the stage.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1915,12 +1915,12 @@
     },
     {
       "type": "stage",
-      "text": "Children and Nia/Simon begin with recognizable Scene 1 movement vocabulary: baskets, fabric, claps, and simple traveling patterns.",
+      "text": "The children, Nia, and Simon use moves from Scene 1. Use baskets, cloth, claps, and simple steps that move you across the stage.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Mary’s and Joseph’s friends layer into the architecture. Their presence carries their journeys; no dialogue explains who believed, doubted, or changed.",
+      "text": "Mary’s friends and Joseph’s friends join the groups onstage. Show how far they have come with their moves.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1930,7 +1930,7 @@
     },
     {
       "type": "stage",
-      "text": "The Wise Men continue their slow procession toward the stage.",
+      "text": "The Wise Men keep walking slowly toward the stage.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1945,7 +1945,7 @@
     },
     {
       "type": "stage",
-      "text": "A brief “My Beloved / Still Yours” instrumental color — Mary and Joseph see one another across the manger.",
+      "text": "Play a few notes from “My Beloved / Still Yours” with no singing. Mary and Joseph look at each other across the manger.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2010,22 +2010,22 @@
     },
     {
       "type": "stage",
-      "text": "The Wise Men reach the stage during the musical build.",
+      "text": "The Wise Men reach the stage as the music builds.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Their gifts may be presented ceremonially without dialogue.",
+      "text": "The Wise Men may offer their gifts slowly and with care. They do not speak.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Shepherds and Wise Men occupy different visual territories: different people, different journeys, same child.",
+      "text": "Give the shepherds and the Wise Men their own spots. Both groups face the same child.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Avoid allowing the procession to block Mary, Joseph, or Jesus.",
+      "text": "Keep Mary, Joseph, and Jesus in view as the Wise Men pass.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2040,12 +2040,12 @@
     },
     {
       "type": "stage",
-      "text": "Use the strongest Scene 1 movement DNA in transformed form: traveling diagonals, turns, layered levels, partner movement where appropriate, fabric, baskets, lanterns, rhythmic tool accents and age-appropriate children’s movement.",
+      "text": "Bring back the strong moves from Scene 1 in a new way. Walk or dance on slants. Add turns, high and low shapes, and partner moves that fit. Use cloth, baskets, lanterns, and tools on the beat. Give children steps they can do safely.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Mary and Joseph do not join the full-out choreography.",
+      "text": "Mary and Joseph stay quiet and still while the others dance.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2055,7 +2055,7 @@
     },
     {
       "type": "stage",
-      "text": "The world moves around them.",
+      "text": "The rest of the cast moves around the family.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2220,17 +2220,17 @@
     },
     {
       "type": "stage",
-      "text": "Do not freeze immediately into a crowded Christmas card.",
+      "text": "Let the last moves finish before you hold the final pose. Give the groups space.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Over the final sustained musical and lighting counts, simplify.",
+      "text": "As the last music and light hold, make the stage picture simpler.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Dancers finish their final traveling phrase and become still.",
+      "text": "Dancers finish their last moves across the stage. Then they hold still.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2240,7 +2240,7 @@
     },
     {
       "type": "stage",
-      "text": "The company’s eyelines begin returning toward the child.",
+      "text": "The cast starts to look back toward the child.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2265,37 +2265,37 @@
     },
     {
       "type": "stage",
-      "text": "Mary, Joseph and Jesus remain low and central.",
+      "text": "Mary, Joseph, and Jesus stay low at center stage.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "The Young Shepherd may kneel nearest the family.",
+      "text": "The Young Shepherd may kneel closest to the family.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Shepherds occupy one side.",
+      "text": "The shepherds stay on one side.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Wise Men occupy the opposite side, gifts visible.",
+      "text": "The Wise Men stay on the other side. Keep their gifts in view.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Nia and Simon remain offset and visible without competing for focus.",
+      "text": "Keep Nia and Simon to one side where we can see them. Keep the focus on the family.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Friends, children, villagers, praise team and company form layered heights farther out.",
+      "text": "Friends, children, villagers, the praise team, and the company spread out. Some stay high and some stay low.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Dancers frame the outer picture.",
+      "text": "Dancers stand or kneel around the outside of the group.",
       "namedStyleType": "HEADING_6"
     },
     {

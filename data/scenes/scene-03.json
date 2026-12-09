@@ -6,8 +6,8 @@
   "companyPublish": true,
   "source": "Master script Google Doc",
   "sourceDocTitle": "CHOSEN: THE STORY BEFORE THE MANGER-SCRIPT",
-  "sourceUpdated": "2026-12-08T14:55:57.766Z",
-  "contentHash": "fa96c7db2b3651ba2c22c942b96238747e874b87079240ff0f1686ea3afca102",
+  "sourceUpdated": "2026-12-09T01:06:33.254Z",
+  "contentHash": "a1176fe6d86c510cbaafc46962f1453ad29e901f153cfa458e3bcfd444cd7423",
   "publicationNote": "This scene was auto-published from the CHOSEN master script.",
   "blocks": [
     {
@@ -71,7 +71,7 @@
     },
     {
       "type": "stage",
-      "text": "Joseph disappears.",
+      "text": "Joseph goes out of sight.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary looks toward the place Joseph exited.",
+      "text": "Mary looks where Joseph went out.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -101,12 +101,12 @@
     },
     {
       "type": "stage",
-      "text": "She begins quietly putting things in order.",
+      "text": "Mary starts to tidy up.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Perhaps she",
+      "text": "She may do any of these things",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "type": "stage",
-      "text": "straightens the unfinished table piece Joseph showed her;",
+      "text": "straighten the part of the table Joseph showed her;",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -126,12 +126,12 @@
     },
     {
       "type": "stage",
-      "text": "touches the wood and imagines the future they were just discussing.",
+      "text": "touch the wood and think about the life they planned.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "She catches herself smiling.",
+      "text": "Mary finds herself smiling.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "type": "stage",
-      "text": "She resumes folding.",
+      "text": "Mary goes back to folding.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -305,7 +305,7 @@
     },
     {
       "type": "stage",
-      "text": "Gabriel does not rush toward her.",
+      "text": "Gabriel stays still. He gives Mary space.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary steps backward.",
+      "text": "Mary takes a step back.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary stops and backs away",
+      "text": "Mary stops speaking and backs away.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -395,7 +395,7 @@
     },
     {
       "type": "stage",
-      "text": "Gabriel walks towards Mary",
+      "text": "Gabriel walks toward Mary.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -410,7 +410,7 @@
     },
     {
       "type": "stage",
-      "text": "Still walks away from Gabriel slowly",
+      "text": "Mary keeps walking back slowly.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -425,7 +425,7 @@
     },
     {
       "type": "stage",
-      "text": "Continues walking towards Mary",
+      "text": "Gabriel keeps walking toward Mary.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -440,7 +440,7 @@
     },
     {
       "type": "stage",
-      "text": "Still walks backwards away from Gabriel",
+      "text": "Mary keeps walking back.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -455,7 +455,7 @@
     },
     {
       "type": "stage",
-      "text": "Continues walking towards Mary",
+      "text": "Gabriel keeps walking toward Mary.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -475,7 +475,7 @@
     },
     {
       "type": "stage",
-      "text": "Still walks backwards away from Gabriel",
+      "text": "Mary keeps walking back.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -495,7 +495,7 @@
     },
     {
       "type": "stage",
-      "text": "Stops walking and stands still",
+      "text": "Gabriel stops and stands still.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -510,12 +510,12 @@
     },
     {
       "type": "stage",
-      "text": "Mary stops, she absorbs that.",
+      "text": "Mary stops to think about what he said.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "She looks toward the doorway, as though part of her still expects someone else to walk in and make this ordinary again.",
+      "text": "Mary looks toward the door as if someone might come in.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -712,7 +712,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary looks at him carefully.",
+      "text": "Mary takes a good look at Gabriel.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -747,7 +747,7 @@
     },
     {
       "type": "stage",
-      "text": "Gabriel regards her.",
+      "text": "Gabriel looks at Mary.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -826,7 +826,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary studies him.",
+      "text": "Mary takes a good look at Gabriel.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -990,7 +990,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary looks toward the unfinished table.",
+      "text": "Mary looks at the table.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1020,7 +1020,7 @@
     },
     {
       "type": "stage",
-      "text": "Her breathing changes slightly.",
+      "text": "Mary’s breath changes a little.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1035,7 +1035,7 @@
     },
     {
       "type": "stage",
-      "text": "Gabriel does not answer immediately.",
+      "text": "Gabriel waits before he answers.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1175,7 +1175,7 @@
     },
     {
       "type": "stage",
-      "text": "Her eyes move back to the table.",
+      "text": "Mary looks back at the table.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1279,12 +1279,12 @@
     },
     {
       "type": "stage",
-      "text": "Gabriel does not suddenly disappear.",
+      "text": "Gabriel stays in view.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "He remains present, but the focus begins transferring to Mary.",
+      "text": "Gabriel stays where he is as the focus moves to Mary.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1333,7 +1333,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary stays where the dialogue leaves her, near the unfinished table. Do not move into a new “song position.”",
+      "text": "BLOCKING: Mary stays by the table where she ends the scene. She starts the song in that spot.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1366,7 +1366,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: On “the future,” touch or straighten the unfinished table. Let it represent the home, marriage, and life Mary expected. Gabriel stays grounded and mostly still.",
+      "text": "BLOCKING: On “the future,” Mary touches or straightens the table. Think of the home and life she planned with Joseph. Gabriel stays mostly still.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1399,7 +1399,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary looks back to Gabriel. The room she knows now feels unfamiliar. Gabriel does not chase or circle her.",
+      "text": "BLOCKING: Mary looks back at Gabriel. The room feels strange to her now. Gabriel stays put. He does not follow her or walk around her.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1427,7 +1427,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary takes one instinctive step toward the exit or away from Gabriel, then stops herself.",
+      "text": "BLOCKING: Mary starts to pull away. She takes one step toward the way out or away from Gabriel. Then she stops.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1450,7 +1450,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary turns back toward Gabriel. Keep the movement simple.",
+      "text": "BLOCKING: Mary turns back toward Gabriel. A simple turn is enough.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1488,7 +1488,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary moves only slightly downstage into open space. She is testing the word “chosen,” not celebrating it.",
+      "text": "BLOCKING: Mary moves a little toward the front of the stage, into open space. She is still asking if she is chosen.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1521,7 +1521,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: On “these hands of mine,” one brief look at her hands is enough.",
+      "text": "BLOCKING: On “these hands of mine,” Mary looks down at her hands for a moment.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1549,7 +1549,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Stop moving. Let the question hang.",
+      "text": "BLOCKING: Mary holds still. Pause after the question.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1587,7 +1587,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary moves toward the place Joseph exited, but does not leave.",
+      "text": "BLOCKING: Mary walks toward the spot where Joseph left. She stays onstage.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1620,7 +1620,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Become aware of the village outside the room. Do not mime people gossiping.",
+      "text": "BLOCKING: Mary thinks about the town outside the room. She does not act out the townspeople talking.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1653,7 +1653,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary shifts her weight forward and begins the idea of a step, but stops before fully taking it. She wants to move, but fear still holds her.",
+      "text": "BLOCKING: Mary leans forward as if to take a step. She stops before her foot lands. She is still scared to go.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1691,7 +1691,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Stay grounded. Let the questions work on Mary instead of adding more movement.",
+      "text": "BLOCKING: Mary keeps her feet still. Take time to think about each question.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1729,7 +1729,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: On “what this yes will cost,” look back at the unfinished table, but do not return to it.",
+      "text": "BLOCKING: On “what this yes will cost,” Mary looks back at the table. She stays where she is.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1781,7 +1781,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary is still frightened, but she no longer retreats.",
+      "text": "BLOCKING: Mary is still scared. She stops backing away.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1819,7 +1819,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary returns to the unfinished table. Place the cloth or simple object she has been holding onto the table.",
+      "text": "BLOCKING: Mary goes back to the table. She sets down the cloth or other small thing she is holding.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1852,7 +1852,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Remove her hand from the table. This is a quiet release, not a dramatic gesture.",
+      "text": "BLOCKING: Mary lifts her hand off the table. Keep the move small and quiet.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1885,7 +1885,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary now completes the step she could not take earlier. One deliberate step forward. She still cannot see the road, but now she chooses to move.",
+      "text": "BLOCKING: Mary takes the step she held back before. Take one clear step forward. She is still scared, but she chooses to go.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1923,7 +1923,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Mary becomes steady, not triumphant. Use very little movement.",
+      "text": "BLOCKING: Mary stands steady. Keep her moves small and calm.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1956,7 +1956,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: On “Let the world misunderstand me,” briefly acknowledge the village outside. On “Still my answer will be Yours,” return focus to Gabriel.",
+      "text": "BLOCKING: On “Let the world misunderstand me,” Mary looks toward the town for a moment. On “Still my answer will be Yours,” she looks back at Gabriel.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1989,7 +1989,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Hold still on “But I am willing.” This is the emotional peak. No heroic pose or giant finish.",
+      "text": "BLOCKING: On “But I am willing,” Mary holds still. Let the words carry this big moment.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2022,7 +2022,7 @@
     },
     {
       "type": "stage",
-      "text": "BLOCKING: Let the music settle. No victory pose. In the song, Mary makes the decision privately within herself. The spoken acceptance that follows is when she gives that decision to Gabriel — her final “yes.”",
+      "text": "BLOCKING: Mary stays calm as the music ends. She makes up her mind during the song. Then she says yes to Gabriel out loud. Keep the finish quiet.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2131,7 +2131,7 @@
     },
     {
       "type": "stage",
-      "text": "She gathers herself.",
+      "text": "Mary takes a moment to get ready to speak.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2181,12 +2181,12 @@
     },
     {
       "type": "stage",
-      "text": "Gabriel regards her.",
+      "text": "Gabriel looks at Mary.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "For the first time, there may be something almost tender in his expression.",
+      "text": "Gabriel may let his face soften for the first time.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2260,12 +2260,12 @@
     },
     {
       "type": "stage",
-      "text": "Gabriel moving into darkness;",
+      "text": "Gabriel walks into the dark;",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Mary's attention being pulled briefly elsewhere and finding him gone.",
+      "text": "Mary looks away for a moment. When she looks back, he is gone.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2364,7 +2364,7 @@
     },
     {
       "type": "stage",
-      "text": "She looks toward the direction Joseph left.",
+      "text": "Mary looks where Joseph went.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2379,7 +2379,7 @@
     },
     {
       "type": "transition",
-      "text": "NEAR-BLACK TRANSITION INTO SCENE 4: Hold a narrow special on Mary after “Joseph...” for one breath. Fade the surrounding stage and LED to deep blue near-black. Keep Mary's side exit path safely lit as she leaves. The unfinished table stays in place; the friends' small work props are preset. No furniture moves in darkness. Bring up ordinary daylight on the friends' work area.",
+      "text": "NEAR-BLACK TRANSITION INTO SCENE 4: After “Joseph...,” hold a small light on Mary for one breath. Dim the rest of the stage and the screen to deep blue, almost dark. Keep the side path lit as Mary leaves. Leave the table where it is. Set out the friends’ small work props ahead of time. Keep all furniture still in the dark. Then light the friends’ work area as if it were daytime.",
       "namedStyleType": "HEADING_5"
     },
     {

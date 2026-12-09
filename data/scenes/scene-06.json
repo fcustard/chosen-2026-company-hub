@@ -6,8 +6,8 @@
   "companyPublish": true,
   "source": "Master script Google Doc",
   "sourceDocTitle": "CHOSEN: THE STORY BEFORE THE MANGER-SCRIPT",
-  "sourceUpdated": "2026-12-08T14:55:57.766Z",
-  "contentHash": "121f2ac8d3793813fb534d7fc6f6ad76b9f72ecbe7ec78676611be65da473db0",
+  "sourceUpdated": "2026-12-09T01:06:33.254Z",
+  "contentHash": "2800b2e37d732dd991a127b5925dedeacc70fb39d4770b5c1d188d6db6bbfe31",
   "publicationNote": "This scene was auto-published from the CHOSEN master script.",
   "blocks": [
     {
@@ -47,7 +47,7 @@
     },
     {
       "type": "stage",
-      "text": "The unfinished table remains. Joseph still wears the satchel Mary made for him.",
+      "text": "The table stays. Joseph still wears the tool bag Mary made for him.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -197,7 +197,7 @@
     },
     {
       "type": "stage",
-      "text": "Joseph looks at her. For a moment the sentence does not fit anywhere in his understanding.",
+      "text": "Joseph looks at Mary. Give him a moment to make sense of what she said.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -546,7 +546,7 @@
     },
     {
       "type": "stage",
-      "text": "Joseph turns away. Not in disgust. He simply needs somewhere else to look.",
+      "text": "Joseph turns away. He needs a moment to look at something else.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -954,12 +954,12 @@
     },
     {
       "type": "stage",
-      "text": "Joseph turns away and finds the unfinished table in front of him.",
+      "text": "Joseph turns away and sees the table in front of him.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "His hand lands on it almost without thought.",
+      "text": "He puts a hand on it without thinking.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -994,7 +994,7 @@
     },
     {
       "type": "stage",
-      "text": "A small, broken breath that almost remembers the joke.",
+      "text": "Joseph takes a shaky breath. He almost thinks of the joke.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1303,7 +1303,7 @@
     },
     {
       "type": "stage",
-      "text": "His first true emotional break. Silence immediately after it.",
+      "text": "Let Joseph’s feelings show here. Then hold in silence.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1353,7 +1353,7 @@
     },
     {
       "type": "stage",
-      "text": "His eyes drop—not accusingly, but inevitably—to the reality of the child.",
+      "text": "Joseph’s eyes drop to Mary’s belly. He is thinking about the child.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1423,7 +1423,7 @@
     },
     {
       "type": "stage",
-      "text": "Silence. Joseph reaches toward the unfinished table, then stops. Mary waits for him to look at her. He cannot.",
+      "text": "Hold in silence. Joseph reaches for the table, then stops. Mary waits for him to look at her. He keeps his eyes away.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1437,7 +1437,7 @@
     },
     {
       "type": "stage",
-      "text": "Mary and Joseph are now farther apart than when the scene began.",
+      "text": "Mary and Joseph stand farther apart than they did at the start.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1850,7 +1850,7 @@
     },
     {
       "type": "stage",
-      "text": "He passes the unfinished table and stops. His hand rests on it once. He does not destroy it, overturn it, or remove anything from it.",
+      "text": "Joseph walks past the table and stops. He rests a hand on it once. Leave the table and all its things in place.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1920,12 +1920,12 @@
     },
     {
       "type": "stage",
-      "text": "Do not have her collapse. She is devastated, but her yes still exists.",
+      "text": "Mary stays on her feet. She is hurt, and she still means her yes.",
       "namedStyleType": "HEADING_6"
     },
     {
       "type": "stage",
-      "text": "Her eyes find the unfinished table. She touches the edge Joseph had been working on.",
+      "text": "Mary looks at the table. She touches the edge where Joseph worked.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -1959,7 +1959,7 @@
     },
     {
       "type": "stage",
-      "text": "The stage begins to divide without requiring a full reset: Mary’s road will lead toward Elizabeth; Joseph’s road will lead back toward the men.",
+      "text": "Split the stage without changing the whole set. Mary will go toward Elizabeth. Joseph will go back to his friends.",
       "namedStyleType": "HEADING_6"
     },
     {
@@ -2009,7 +2009,7 @@
     },
     {
       "type": "production-note",
-      "text": "Visually, keep the movement controlled: they begin close, drift apart as trust deteriorates, make small attempts to close the gap, and finish separated. The distance becomes part of the story.",
+      "text": "Keep the moves small and clear. Mary and Joseph start close. As they lose trust, they move apart. They try to come a little closer, then end apart.",
       "namedStyleType": "SUBTITLE"
     }
   ]
