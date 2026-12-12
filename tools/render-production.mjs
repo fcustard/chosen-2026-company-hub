@@ -24,7 +24,7 @@ export function renderProduction(plan, company, now = new Date()) {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d1726">
 <title>Production Team | CHOSEN 2026</title><link rel="stylesheet" href="styles.css?v=20261030-flow1"><link rel="stylesheet" href="production.css?v=20261030-flow1"><link rel="stylesheet" href="site-flow.css?v=20261030-flow1">
-<script defer src="app.js?v=20261030-flow1"></script><script defer src="production.js?v=20261030-flow1"></script></head>
+<script defer src="app.js?v=20261212-studio1"></script><script defer src="production.js?v=20261030-flow1"></script></head>
 <body data-page="production"><header class="sitebar"><div class="inner"><a class="brand" href="index.html"><small>THE FAITH CENTER PRESENTS</small><b>CHOSEN 2026</b><span>Company Hub</span></a><button id="menuBtn" class="menu" type="button" aria-controls="nav" aria-expanded="false">Menu</button>${primaryNavigation('production.html')}</div></header>
 <main><section class="sub productionIntro"><p class="ey">BEHIND THE SCENES</p><h1>Production Team</h1><p>Start with the next department work, then check released fitting appointments and your team assignments.</p><nav class="productionJump" aria-label="On this page"><a href="#wardrobe">Next work</a><a href="#fittings">Upcoming fittings</a><a href="#wardrobe-calendar">Planning calendar</a><a href="#departments">Departments</a></nav></section>
 <section id="wardrobe" class="productionSection"><p class="ey">NEXT SEVEN DAYS</p><h2>Upcoming production work</h2>

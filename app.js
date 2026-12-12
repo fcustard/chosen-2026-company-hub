@@ -385,6 +385,10 @@ function getNextPublishedRehearsal(rehearsals, now = new Date()) {
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
+  // Run independently of content loading so urgent company instructions appear first.
+  void import('./rehearsal-announcement.js?v=20261212-studio1')
+    .then(({ initRehearsalAnnouncement }) => initRehearsalAnnouncement())
+    .catch(error => console.error('Unable to load rehearsal announcement.', error));
   const m = document.querySelector('#menuBtn');
   const n = document.querySelector('#nav');
 

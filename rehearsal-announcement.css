@@ -1,0 +1,37 @@
+.rehearsalNotice {
+  box-sizing: border-box; width: min(39rem, calc(100% - 2rem));
+  max-height: calc(100vh - 2rem); max-height: calc(100dvh - 2rem);
+  padding: 0; overflow: hidden; border: 1px solid var(--line);
+  border-top: 5px solid var(--gold); border-radius: 18px;
+  background: var(--p); color: var(--ink); box-shadow: 0 24px 80px #0d172650;
+  font: 1rem/1.5 Arial, sans-serif;
+}
+.rehearsalNotice[open] { display: flex; flex-direction: column; }
+.rehearsalNotice::backdrop { background: #0d1726b8; }
+.rehearsalNoticeHeader { display: flex; align-items: start; gap: 1rem; padding: 1.25rem 1.25rem 1rem; background: var(--n); color: white; flex-shrink: 0; }
+.rehearsalNoticeEyebrow { margin: 0 0 .4rem; color: #f3ce81; font-weight: 700; font-size: .875rem; letter-spacing: .05em; }
+.rehearsalNotice h2 { margin: 0; color: #f3ce81; font: 700 clamp(1.55rem, 5vw, 2rem)/1.15 Georgia, serif; }
+.rehearsalNoticeClose { flex-shrink: 0; min-height: 44px; padding: .5rem .75rem; margin-left: auto; background: transparent; border: 1px solid #b5bdc8; border-radius: 10px; color: white; font: 700 1rem Arial, sans-serif; cursor: pointer; }
+.rehearsalNoticeBody { min-height: 0; padding: 1.25rem; overflow-y: auto; overscroll-behavior: contain; }
+.rehearsalNoticeBody p { margin: 0 0 1rem; }
+.rehearsalNoticeFacts { padding: 1rem; margin: 0 0 1rem; background: #fff3cf; border-left: 4px solid #9e711e; border-radius: 10px; }
+.rehearsalNoticeFacts p:last-child { margin-bottom: 0; }
+.rehearsalNoticeFacts strong { color: #49340c; }
+.rehearsalNoticeSchedule { margin: 0 0 1rem; }
+.rehearsalNoticeSchedule > div { display: grid; grid-template-columns: 11rem 1fr; gap: .4rem 1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.rehearsalNoticeSchedule dt { font-weight: 800; }
+.rehearsalNoticeSchedule dd { margin: 0; }
+.rehearsalNoticeSchedule .rehearsalNoticeDismissal { padding: .85rem; border: 0; background: #e9edf2; border-radius: 10px; }
+.rehearsalNoticeBody .rehearsalNoticeMotto { margin: 0; font-weight: 800; color: #76510e; }
+.rehearsalNoticeActions { display: flex; flex-wrap: wrap; gap: .65rem; padding: 1rem 1.25rem; border-top: 1px solid var(--line); background: var(--p); flex-shrink: 0; }
+.rehearsalNoticeActions .btn { font-size: 1rem; cursor: pointer; }
+.rehearsalNoticeBanner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; padding: 1rem max(18px, calc((100vw - 1080px)/2)); color: var(--ink); background: #fff3cf; border-bottom: 2px solid #d9ae57; font-size: 1rem; }
+.rehearsalNoticeBanner strong, .rehearsalNoticeBanner span { display: block; }
+.rehearsalNoticeBanner .btn { font-size: 1rem; cursor: pointer; }
+@media (max-width: 480px) {
+  .rehearsalNotice { width: calc(100% - 1rem); max-height: calc(100vh - 1rem); max-height: calc(100dvh - 1rem); }
+  .rehearsalNoticeHeader, .rehearsalNoticeBody, .rehearsalNoticeActions { padding: 1rem; }
+  .rehearsalNoticeHeader { gap: .5rem; }
+  .rehearsalNoticeSchedule > div { grid-template-columns: 1fr; }
+  .rehearsalNoticeActions .btn { flex: 1 1 100%; }
+}

@@ -6,41 +6,10 @@
   <meta name="theme-color" content="#0d1726">
   <title>Company Hub | CHOSEN 2026</title>
   <link rel="stylesheet" href="styles.css?v=20261014-homequest1">
-  <script defer src="app.js?v=20261119-weather1"></script>
+  <script defer src="app.js?v=20261212-studio1"></script>
   <link rel="stylesheet" href="home-dashboard.css?v=20261030-flow1">
   <link rel="stylesheet" href="search.css?v=20261005-hero">
   <link rel="stylesheet" href="site-flow.css?v=20261030-prep1">
-  <style>
-    #music-update-dialog {
-      box-sizing: border-box;
-      width: min(31rem, calc(100% - 2rem));
-      max-height: calc(100dvh - 2rem);
-      overflow: auto;
-      padding: clamp(1rem, 5vw, 1.75rem);
-      border: 1px solid var(--line);
-      border-top: 4px solid var(--gold);
-      border-radius: 16px;
-      background: var(--p);
-      color: var(--ink);
-      box-shadow: 0 20px 60px #0d172640;
-    }
-    #music-update-dialog::backdrop {
-      background: #0d1726a8;
-    }
-    #music-update-dialog h2 {
-      margin: 0 0 .75rem;
-      font: 700 clamp(1.5rem, 5vw, 2rem)/1.2 Georgia, serif;
-    }
-    #music-update-dialog p {
-      margin: 0 0 .75rem;
-    }
-    #music-update-dialog .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: .5rem;
-      margin: 1rem 0 0;
-    }
-  </style>
 </head>
 
 <body data-page="home">
@@ -159,41 +128,6 @@
     </section>
   </main>
 
-  <dialog id="music-update-dialog" aria-labelledby="music-update-title" aria-describedby="music-update-summary">
-    <h2 id="music-update-title">Music page update</h2>
-    <p id="music-update-summary">Singers, start with a 5-minute warm-up, find your first note, and jump straight to your CHOSEN rehearsal track.</p>
-    <p class="note">The Chosen Finale sheet music section has been removed from the Music page.</p>
-    <form class="actions" method="dialog">
-      <a class="btn primary" href="music.html#singer-practice">Open Singer Practice</a>
-      <button class="btn" type="submit" autofocus>Close</button>
-    </form>
-  </dialog>
-  <script>
-    (() => {
-      const dialog = document.getElementById('music-update-dialog');
-      const key = 'chosen2026-music-update-20261206';
-      if (typeof dialog.showModal !== 'function') return;
-      try {
-        if (localStorage.getItem(key)) return;
-      } catch {
-        // The dialog can still be dismissed when storage is unavailable.
-      }
-
-      const dismiss = () => {
-        try {
-          localStorage.setItem(key, 'seen');
-        } catch {
-          // Some browsers block storage.
-        }
-      };
-      dialog.addEventListener('close', dismiss);
-      dialog.querySelector('a').addEventListener('click', () => {
-        dismiss();
-        dialog.close();
-      });
-      dialog.showModal();
-    })();
-  </script>
 
   <footer>
     <b>CHOSEN 2026</b>

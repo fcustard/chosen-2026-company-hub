@@ -331,5 +331,25 @@
     "end": "2026-12-12T15:00:00-05:00",
     "decision": "Extend Full Company rehearsal, including children, from 2 PM to 3 PM; keep 10 AM start. No date-specific Personal Calls overrides exist. Update master, shared Google event, Hub/My Calls/subscription feed and scenic guide.",
     "publicationScope": "Calendar-only activation."
+  },
+  "december12StudioAnnouncement": {
+    "date": "2026-12-12",
+    "source": "Director-approved Hub pop-up announcement.",
+    "eventKey": "CHOSEN-20261212-REH",
+    "location": "The Faith Center studio; EAST SIDE parking",
+    "arrival": "Before 10:00 AM, dressed and ready to rehearse at 10 AM",
+    "rehearsal": "10:00 AM–2:30 PM",
+    "cleanup": "2:30–3:00 PM; everyone remains until cleanup is complete",
+    "dismissal": "3:00 PM",
+    "previewDate": "2026-12-17",
+    "verifiedRehearsalsBeforePreview": [
+      "2026-12-12",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "remainingStageRehearsalBeforePreview": "2026-12-14",
+    "popupExpires": "2026-12-12T15:00:00-05:00",
+    "behavior": "First visit per publication; close/Escape, persistent reopen banner, View My Calls; native modal; remove popup and banner at cutoff.",
+    "publicationScope": "Calendar-only activation plus Hub announcement; preserve scripts."
   }
 }
