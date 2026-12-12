@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:02:57.490Z",
+  "updated": "2026-12-12T05:51:27.524Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -25,8 +25,8 @@
     "time": "10:00 AM–3:00 PM",
     "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
     "status": "CONFIRMED",
-    "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+    "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
+    "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
     "called": "10:00 AM–3:00 PM — Full Company + Dancers",
     "callGroups": [
       "Full Company",
@@ -40,16 +40,16 @@
     ],
     "exactCallStatus": "READY",
     "callDataVersion": 3,
-    "work": "Main-stage run + props/costume + tech elements available",
+    "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
     "focus": "",
-    "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–3:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+    "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
     "notice": "",
     "changeType": ""
   },
   "thisWeek": {
     "title": "This Week",
-    "start": "2026-12-11T05:00:00.000Z",
-    "end": "2026-12-18T04:59:59.000Z",
+    "start": "2026-12-12T05:00:00.000Z",
+    "end": "2026-12-19T04:59:59.000Z",
     "rehearsals": [
       {
         "id": "CHOSEN-20261212-REH",
@@ -64,8 +64,8 @@
         "time": "10:00 AM–3:00 PM",
         "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
         "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "10:00 AM–3:00 PM — Full Company + Dancers",
         "callGroups": [
           "Full Company",
@@ -79,9 +79,9 @@
         ],
         "exactCallStatus": "READY",
         "callDataVersion": 3,
-        "work": "Main-stage run + props/costume + tech elements available",
+        "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
         "focus": "",
-        "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–3:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+        "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
         "notice": "",
         "changeType": ""
       },
@@ -211,8 +211,8 @@
         "time": "10:00 AM–3:00 PM",
         "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
         "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "10:00 AM–3:00 PM — Full Company + Dancers",
         "callGroups": [
           "Full Company",
@@ -226,9 +226,9 @@
         ],
         "exactCallStatus": "READY",
         "callDataVersion": 3,
-        "work": "Main-stage run + props/costume + tech elements available",
+        "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
         "focus": "",
-        "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–3:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+        "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
         "notice": "",
         "changeType": ""
       },
@@ -7108,8 +7108,8 @@
         "time": "10:00 AM–3:00 PM",
         "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
         "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "10:00 AM–3:00 PM — Full Company + Dancers",
         "callGroups": [
           "Full Company",
@@ -7123,9 +7123,9 @@
         ],
         "exactCallStatus": "READY",
         "callDataVersion": 3,
-        "work": "Main-stage run + props/costume + tech elements available",
+        "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
         "focus": "",
-        "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–3:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+        "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
         "notice": "",
         "changeType": ""
       },
@@ -14380,7 +14380,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-12T03:02:57.495Z",
+    "updated": "2026-12-12T05:51:27.531Z",
     "kind": "scripts"
   },
   "music": {
@@ -14749,7 +14749,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-12T03:02:57.495Z",
+    "updated": "2026-12-12T05:51:27.531Z",
     "kind": "music"
   }
 }

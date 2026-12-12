@@ -9,13 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:CHOSEN-20261212-REH@chosen-2026-company-hub.fcustard.github.io
-DTSTAMP:20261212T030257Z
-LAST-MODIFIED:20261212T030257Z
-SEQUENCE:1
+DTSTAMP:20261212T055127Z
+LAST-MODIFIED:20261212T055127Z
+SEQUENCE:2
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
 SUMMARY:CHOSEN Rehearsal - NO-STOP RUN #2
-LOCATION:The Faith Center | 5555 NW 95th Ave\, Sunrise\, FL 33351
+LOCATION:The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave
+ \, Sunrise\, FL 33351
 DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
  elease times. Changes may take time to appear in a subscribed calendar.
 URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
