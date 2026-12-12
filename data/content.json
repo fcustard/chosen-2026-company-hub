@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:44:04.734Z",
+  "updated": "2026-12-12T03:02:57.490Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -16,18 +16,18 @@
     "id": "CHOSEN-20261212-REH",
     "eventKey": "CHOSEN-20261212-REH",
     "start": "2026-12-12T15:00:00.000Z",
-    "end": "2026-12-12T19:00:00.000Z",
+    "end": "2026-12-12T20:00:00.000Z",
     "date": "December 12, 2026",
     "dateIso": "2026-12-12",
     "day": "Saturday",
     "dateLabel": "December 12, 2026",
     "dayLabel": "Saturday",
-    "time": "10:00 AM–2:00 PM",
+    "time": "10:00 AM–3:00 PM",
     "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
     "status": "CONFIRMED",
     "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
     "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "called": "10:00 AM–2:00 PM — Full Company + Dancers",
+    "called": "10:00 AM–3:00 PM — Full Company + Dancers",
     "callGroups": [
       "Full Company",
       "Dancers"
@@ -42,7 +42,7 @@
     "callDataVersion": 3,
     "work": "Main-stage run + props/costume + tech elements available",
     "focus": "",
-    "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+    "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–3:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
     "notice": "",
     "changeType": ""
   },
@@ -55,18 +55,18 @@
         "id": "CHOSEN-20261212-REH",
         "eventKey": "CHOSEN-20261212-REH",
         "start": "2026-12-12T15:00:00.000Z",
-        "end": "2026-12-12T19:00:00.000Z",
+        "end": "2026-12-12T20:00:00.000Z",
         "date": "December 12, 2026",
         "dateIso": "2026-12-12",
         "day": "Saturday",
         "dateLabel": "December 12, 2026",
         "dayLabel": "Saturday",
-        "time": "10:00 AM–2:00 PM",
+        "time": "10:00 AM–3:00 PM",
         "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "10:00 AM–2:00 PM — Full Company + Dancers",
+        "called": "10:00 AM–3:00 PM — Full Company + Dancers",
         "callGroups": [
           "Full Company",
           "Dancers"
@@ -81,7 +81,7 @@
         "callDataVersion": 3,
         "work": "Main-stage run + props/costume + tech elements available",
         "focus": "",
-        "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+        "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–3:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
         "notice": "",
         "changeType": ""
       },
@@ -202,18 +202,18 @@
         "id": "CHOSEN-20261212-REH",
         "eventKey": "CHOSEN-20261212-REH",
         "start": "2026-12-12T15:00:00.000Z",
-        "end": "2026-12-12T19:00:00.000Z",
+        "end": "2026-12-12T20:00:00.000Z",
         "date": "December 12, 2026",
         "dateIso": "2026-12-12",
         "day": "Saturday",
         "dateLabel": "December 12, 2026",
         "dayLabel": "Saturday",
-        "time": "10:00 AM–2:00 PM",
+        "time": "10:00 AM–3:00 PM",
         "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "10:00 AM–2:00 PM — Full Company + Dancers",
+        "called": "10:00 AM–3:00 PM — Full Company + Dancers",
         "callGroups": [
           "Full Company",
           "Dancers"
@@ -228,7 +228,7 @@
         "callDataVersion": 3,
         "work": "Main-stage run + props/costume + tech elements available",
         "focus": "",
-        "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+        "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–3:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
         "notice": "",
         "changeType": ""
       },
@@ -7099,18 +7099,18 @@
         "id": "CHOSEN-20261212-REH",
         "eventKey": "CHOSEN-20261212-REH",
         "start": "2026-12-12T15:00:00.000Z",
-        "end": "2026-12-12T19:00:00.000Z",
+        "end": "2026-12-12T20:00:00.000Z",
         "date": "December 12, 2026",
         "dateIso": "2026-12-12",
         "day": "Saturday",
         "dateLabel": "December 12, 2026",
         "dayLabel": "Saturday",
-        "time": "10:00 AM–2:00 PM",
+        "time": "10:00 AM–3:00 PM",
         "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
         "status": "CONFIRMED",
         "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "10:00 AM–2:00 PM — Full Company + Dancers",
+        "called": "10:00 AM–3:00 PM — Full Company + Dancers",
         "callGroups": [
           "Full Company",
           "Dancers"
@@ -7125,7 +7125,7 @@
         "callDataVersion": 3,
         "work": "Main-stage run + props/costume + tech elements available",
         "focus": "",
-        "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–2:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
+        "prep": "Emergency fixes only; no new creative material. Full Company is called.\n\nCHILDREN'S CALL: Saturday rehearsal is 10:00 AM–3:00 PM. The 8:30 PM release rule applies to evening rehearsals.",
         "notice": "",
         "changeType": ""
       },
@@ -14380,7 +14380,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-12T02:44:04.741Z",
+    "updated": "2026-12-12T03:02:57.495Z",
     "kind": "scripts"
   },
   "music": {
@@ -14749,7 +14749,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-12T02:44:04.742Z",
+    "updated": "2026-12-12T03:02:57.495Z",
     "kind": "music"
   }
 }
