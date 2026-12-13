@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:23:37.114Z",
+  "updated": "2026-12-13T01:42:35.570Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -13,36 +13,38 @@
     "calendarFeed": "https://fcustard.github.io/chosen-2026-company-hub/chosen-calendar.ics"
   },
   "nextRehearsal": {
-    "id": "CHOSEN-20261212-REH",
-    "eventKey": "CHOSEN-20261212-REH",
-    "start": "2026-12-12T15:00:00.000Z",
-    "end": "2026-12-12T20:00:00.000Z",
-    "date": "December 12, 2026",
-    "dateIso": "2026-12-12",
-    "day": "Saturday",
-    "dateLabel": "December 12, 2026",
-    "dayLabel": "Saturday",
-    "time": "10:00 AM–3:00 PM",
-    "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
+    "id": "CHOSEN-20261214-REH",
+    "eventKey": "CHOSEN-20261214-REH",
+    "start": "2026-12-15T00:00:00.000Z",
+    "end": "2026-12-15T02:30:00.000Z",
+    "date": "December 14, 2026",
+    "dateIso": "2026-12-14",
+    "day": "Monday",
+    "dateLabel": "December 14, 2026",
+    "dayLabel": "Monday",
+    "time": "7:00 PM–9:30 PM",
+    "title": "CHOSEN Rehearsal - Full On-Stage Production Rehearsal",
     "status": "CONFIRMED",
-    "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "called": "10:00 AM–3:00 PM — Full Company + Dancers",
+    "location": "The Faith Center — Sanctuary stage | 5555 NW 95th Ave, Sunrise, FL 33351",
+    "locationShort": "The Faith Center — Sanctuary stage | 5555 NW 95th Ave, Sunrise, FL 33351",
+    "called": "7:00–9:30 PM — Full Company, including all children",
     "callGroups": [
       "Full Company",
-      "Dancers"
+      "Dancers",
+      "Children/Youth"
     ],
     "calledPeople": [],
     "calledPeopleIds": [],
     "calledGroups": [
       "Full Company",
-      "Dancers"
+      "Dancers",
+      "Children/Youth"
     ],
     "exactCallStatus": "READY",
     "callDataVersion": 3,
-    "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
+    "work": "On-stage production rehearsal",
     "focus": "",
-    "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
+    "prep": "ADDED REHEARSAL: Full Company. Sanctuary stage confirmed 7:00–9:30 PM.\n\nTECH WEEK: All children stay for the full 7:00–9:30 PM rehearsal.\n\nArrive on time, OFF SCRIPT and prepared. Bring water. Follow the directing team's instructions and respect transition times.",
     "notice": "",
     "changeType": ""
   },
@@ -51,40 +53,6 @@
     "start": "2026-12-12T05:00:00.000Z",
     "end": "2026-12-19T04:59:59.000Z",
     "rehearsals": [
-      {
-        "id": "CHOSEN-20261212-REH",
-        "eventKey": "CHOSEN-20261212-REH",
-        "start": "2026-12-12T15:00:00.000Z",
-        "end": "2026-12-12T20:00:00.000Z",
-        "date": "December 12, 2026",
-        "dateIso": "2026-12-12",
-        "day": "Saturday",
-        "dateLabel": "December 12, 2026",
-        "dayLabel": "Saturday",
-        "time": "10:00 AM–3:00 PM",
-        "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
-        "status": "CONFIRMED",
-        "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "10:00 AM–3:00 PM — Full Company + Dancers",
-        "callGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "calledPeople": [],
-        "calledPeopleIds": [],
-        "calledGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "exactCallStatus": "READY",
-        "callDataVersion": 3,
-        "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
-        "focus": "",
-        "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
-        "notice": "",
-        "changeType": ""
-      },
       {
         "id": "CHOSEN-20261214-REH",
         "eventKey": "CHOSEN-20261214-REH",
@@ -134,8 +102,8 @@
         "time": "6:30 PM–9:30 PM",
         "title": "CHOSEN Rehearsal - Final Clean Up",
         "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "location": "The Faith Center — Studio | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Studio | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "6:30–9:30 PM — Full Company, including all children",
         "callGroups": [
           "Full Company",
@@ -192,46 +160,12 @@
         "changeType": ""
       }
     ],
-    "count": 4
+    "count": 3
   },
   "schedule": {
     "title": "Schedule",
     "timezone": "America/New_York",
     "rehearsals": [
-      {
-        "id": "CHOSEN-20261212-REH",
-        "eventKey": "CHOSEN-20261212-REH",
-        "start": "2026-12-12T15:00:00.000Z",
-        "end": "2026-12-12T20:00:00.000Z",
-        "date": "December 12, 2026",
-        "dateIso": "2026-12-12",
-        "day": "Saturday",
-        "dateLabel": "December 12, 2026",
-        "dayLabel": "Saturday",
-        "time": "10:00 AM–3:00 PM",
-        "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
-        "status": "CONFIRMED",
-        "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "10:00 AM–3:00 PM — Full Company + Dancers",
-        "callGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "calledPeople": [],
-        "calledPeopleIds": [],
-        "calledGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "exactCallStatus": "READY",
-        "callDataVersion": 3,
-        "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
-        "focus": "",
-        "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
-        "notice": "",
-        "changeType": ""
-      },
       {
         "id": "CHOSEN-20261214-REH",
         "eventKey": "CHOSEN-20261214-REH",
@@ -281,8 +215,8 @@
         "time": "6:30 PM–9:30 PM",
         "title": "CHOSEN Rehearsal - Final Clean Up",
         "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "location": "The Faith Center — Studio | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Studio | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "6:30–9:30 PM — Full Company, including all children",
         "callGroups": [
           "Full Company",
@@ -416,6 +350,40 @@
       }
     ],
     "pastRehearsals": [
+      {
+        "id": "CHOSEN-20261212-REH",
+        "eventKey": "CHOSEN-20261212-REH",
+        "start": "2026-12-12T15:00:00.000Z",
+        "end": "2026-12-12T20:00:00.000Z",
+        "date": "December 12, 2026",
+        "dateIso": "2026-12-12",
+        "day": "Saturday",
+        "dateLabel": "December 12, 2026",
+        "dayLabel": "Saturday",
+        "time": "10:00 AM–3:00 PM",
+        "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
+        "status": "CONFIRMED",
+        "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "10:00 AM–3:00 PM — Full Company + Dancers",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "calledPeople": [],
+        "calledPeopleIds": [],
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
+        "callDataVersion": 3,
+        "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
+        "focus": "",
+        "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
+        "notice": "",
+        "changeType": ""
+      },
       {
         "id": "CHOSEN-20261210-REH",
         "eventKey": "CHOSEN-20261210-REH",
@@ -7096,40 +7064,6 @@
     ],
     "allRehearsals": [
       {
-        "id": "CHOSEN-20261212-REH",
-        "eventKey": "CHOSEN-20261212-REH",
-        "start": "2026-12-12T15:00:00.000Z",
-        "end": "2026-12-12T20:00:00.000Z",
-        "date": "December 12, 2026",
-        "dateIso": "2026-12-12",
-        "day": "Saturday",
-        "dateLabel": "December 12, 2026",
-        "dayLabel": "Saturday",
-        "time": "10:00 AM–3:00 PM",
-        "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
-        "status": "CONFIRMED",
-        "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "10:00 AM–3:00 PM — Full Company + Dancers",
-        "callGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "calledPeople": [],
-        "calledPeopleIds": [],
-        "calledGroups": [
-          "Full Company",
-          "Dancers"
-        ],
-        "exactCallStatus": "READY",
-        "callDataVersion": 3,
-        "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
-        "focus": "",
-        "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
-        "notice": "",
-        "changeType": ""
-      },
-      {
         "id": "CHOSEN-20261214-REH",
         "eventKey": "CHOSEN-20261214-REH",
         "start": "2026-12-15T00:00:00.000Z",
@@ -7178,8 +7112,8 @@
         "time": "6:30 PM–9:30 PM",
         "title": "CHOSEN Rehearsal - Final Clean Up",
         "status": "CONFIRMED",
-        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "location": "The Faith Center — Studio | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Studio | 5555 NW 95th Ave, Sunrise, FL 33351",
         "called": "6:30–9:30 PM — Full Company, including all children",
         "callGroups": [
           "Full Company",
@@ -7308,6 +7242,40 @@
         "work": "Official show-day call; performance day",
         "focus": "",
         "prep": "Focus: SHOW DAY. FOOD WILL BE PROVIDED.  Please check the live schedule for final room and call details.",
+        "notice": "",
+        "changeType": ""
+      },
+      {
+        "id": "CHOSEN-20261212-REH",
+        "eventKey": "CHOSEN-20261212-REH",
+        "start": "2026-12-12T15:00:00.000Z",
+        "end": "2026-12-12T20:00:00.000Z",
+        "date": "December 12, 2026",
+        "dateIso": "2026-12-12",
+        "day": "Saturday",
+        "dateLabel": "December 12, 2026",
+        "dayLabel": "Saturday",
+        "time": "10:00 AM–3:00 PM",
+        "title": "CHOSEN Rehearsal - NO-STOP RUN #2",
+        "status": "CONFIRMED",
+        "location": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Studio (park on EAST SIDE) | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "10:00 AM–3:00 PM — Full Company + Dancers",
+        "callGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "calledPeople": [],
+        "calledPeopleIds": [],
+        "calledGroups": [
+          "Full Company",
+          "Dancers"
+        ],
+        "exactCallStatus": "READY",
+        "callDataVersion": 3,
+        "work": "Studio rehearsal, 10:00 AM–2:30 PM; costume change, prop organization and accountability, 2:30–3:00 PM; dismissal at 3:00 PM after cleanup.",
+        "focus": "",
+        "prep": "ARRIVAL: Arrive BEFORE 10:00 AM to get into costume and be ready to rehearse promptly at 10:00 AM.\n\nLOCATION: Studio. Park on the EAST SIDE of the building.\n\n10:00 AM–2:30 PM: Rehearsal.\n2:30–3:00 PM: Change out of costumes, organize props, and account for every costume and prop.\n3:00 PM: Dismissal. Everyone must remain until cleanup is complete.\n\nBishop's production preview is Thursday, December 17. The three rehearsals before the preview are December 12, 14 and 16; December 14 is the only remaining on-stage rehearsal before the preview.\n\nFull Company, including children, is called for the full 10:00 AM–3:00 PM window. Arrive on time, come prepared, stay focused, minimize distractions, and support one another. We practice how we perform!",
         "notice": "",
         "changeType": ""
       },
@@ -14003,16 +13971,16 @@
       {
         "id": "dancers",
         "name": "Dancers",
-        "count": 10
+        "count": 8
       },
       {
         "id": "full-company",
         "name": "Full Company",
-        "count": 12
+        "count": 10
       }
     ],
-    "count": 6,
-    "pastCount": 43
+    "count": 5,
+    "pastCount": 44
   },
   "scripts": {
     "items": [
@@ -14028,7 +13996,7 @@
         "id": "welcome-to-nazareth",
         "name": "Welcome to Nazareth",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "e7f20362bb8bafdf32bb10424b4f754e8ae860879c632756d16e682f9aa2846e"
       },
       {
@@ -14043,7 +14011,7 @@
         "id": "mary-and-joseph-my-beloved",
         "name": "Mary & Joseph / My Beloved",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "8c962088a7d2f61d599c279b5751999d84164f74dc709215af5281a571c238f3"
       },
       {
@@ -14058,7 +14026,7 @@
         "id": "gabriel-chosen",
         "name": "Gabriel / Chosen",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "a1176fe6d86c510cbaafc46962f1453ad29e901f153cfa458e3bcfd444cd7423"
       },
       {
@@ -14073,7 +14041,7 @@
         "id": "the-secret",
         "name": "The Secret",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "bb5d821aa7416b732a965480fa5678efb6b8ccebef837b4d83b640a46c6952f9"
       },
       {
@@ -14088,7 +14056,7 @@
         "id": "brotherhood",
         "name": "Brotherhood",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "cd8b0d770075431da9e861d961a04bfc8c6b18f4c3a07726a1434f2a3c0fb18f"
       },
       {
@@ -14103,7 +14071,7 @@
         "id": "its-not-mine",
         "name": "It's Not Mine",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "2800b2e37d732dd991a127b5925dedeacc70fb39d4770b5c1d188d6db6bbfe31"
       },
       {
@@ -14118,7 +14086,7 @@
         "id": "two-roads-of-faith",
         "name": "Two Roads of Faith",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "60f1d31fa9c8182df849ec66033b09398716b09e8fa2e256d5959c31cecd108d"
       },
       {
@@ -14133,7 +14101,7 @@
         "id": "the-reunion",
         "name": "The Reunion",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "462e5431acdb0aedc371bbb1d9c1dc73c26d23111c6cb336e23ef20fd86e047d"
       },
       {
@@ -14148,7 +14116,7 @@
         "id": "what-will-he-be-the-town-turns",
         "name": "What Will He Be? / The Town Turns",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "c4775f7bc84b0984502d704940643e5af6b3377e26ed2550e8b570636cf5e10b"
       },
       {
@@ -14163,7 +14131,7 @@
         "id": "the-census-and-the-journey",
         "name": "The Census and the Journey",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "ff5d9d8862a7a341f580d8874788aea604561494ced040d21a6ff91c06ada111"
       },
       {
@@ -14178,7 +14146,7 @@
         "id": "no-room",
         "name": "No Room",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "9f28f3db55825772e078e7c00ce0763090be9e95e87e6ebf2cbd3daa2de2489e"
       },
       {
@@ -14193,7 +14161,7 @@
         "id": "good-news-shepherds-finale",
         "name": "Good News / Shepherds / Finale",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "5ec6a621d6e654c08086c7c5dc5821294ca18413913ecb65b46c4a6c931d2a69"
       }
     ],
@@ -14210,7 +14178,7 @@
         "id": "welcome-to-nazareth",
         "name": "Welcome to Nazareth",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "e7f20362bb8bafdf32bb10424b4f754e8ae860879c632756d16e682f9aa2846e"
       },
       {
@@ -14225,7 +14193,7 @@
         "id": "mary-and-joseph-my-beloved",
         "name": "Mary & Joseph / My Beloved",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "8c962088a7d2f61d599c279b5751999d84164f74dc709215af5281a571c238f3"
       },
       {
@@ -14240,7 +14208,7 @@
         "id": "gabriel-chosen",
         "name": "Gabriel / Chosen",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "a1176fe6d86c510cbaafc46962f1453ad29e901f153cfa458e3bcfd444cd7423"
       },
       {
@@ -14255,7 +14223,7 @@
         "id": "the-secret",
         "name": "The Secret",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "bb5d821aa7416b732a965480fa5678efb6b8ccebef837b4d83b640a46c6952f9"
       },
       {
@@ -14270,7 +14238,7 @@
         "id": "brotherhood",
         "name": "Brotherhood",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "cd8b0d770075431da9e861d961a04bfc8c6b18f4c3a07726a1434f2a3c0fb18f"
       },
       {
@@ -14285,7 +14253,7 @@
         "id": "its-not-mine",
         "name": "It's Not Mine",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "2800b2e37d732dd991a127b5925dedeacc70fb39d4770b5c1d188d6db6bbfe31"
       },
       {
@@ -14300,7 +14268,7 @@
         "id": "two-roads-of-faith",
         "name": "Two Roads of Faith",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "60f1d31fa9c8182df849ec66033b09398716b09e8fa2e256d5959c31cecd108d"
       },
       {
@@ -14315,7 +14283,7 @@
         "id": "the-reunion",
         "name": "The Reunion",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "462e5431acdb0aedc371bbb1d9c1dc73c26d23111c6cb336e23ef20fd86e047d"
       },
       {
@@ -14330,7 +14298,7 @@
         "id": "what-will-he-be-the-town-turns",
         "name": "What Will He Be? / The Town Turns",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "c4775f7bc84b0984502d704940643e5af6b3377e26ed2550e8b570636cf5e10b"
       },
       {
@@ -14345,7 +14313,7 @@
         "id": "the-census-and-the-journey",
         "name": "The Census and the Journey",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "ff5d9d8862a7a341f580d8874788aea604561494ced040d21a6ff91c06ada111"
       },
       {
@@ -14360,7 +14328,7 @@
         "id": "no-room",
         "name": "No Room",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "9f28f3db55825772e078e7c00ce0763090be9e95e87e6ebf2cbd3daa2de2489e"
       },
       {
@@ -14375,12 +14343,12 @@
         "id": "good-news-shepherds-finale",
         "name": "Good News / Shepherds / Finale",
         "current": true,
-        "updated": "2026-12-12T17:23:27.467Z",
+        "updated": "2026-12-13T01:42:26.757Z",
         "contentHash": "5ec6a621d6e654c08086c7c5dc5821294ca18413913ecb65b46c4a6c931d2a69"
       }
     ],
     "count": 12,
-    "updated": "2026-12-12T17:23:37.119Z",
+    "updated": "2026-12-13T01:42:35.576Z",
     "kind": "scripts"
   },
   "music": {
@@ -14749,7 +14717,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-12T17:23:37.119Z",
+    "updated": "2026-12-13T01:42:35.576Z",
     "kind": "music"
   }
 }
