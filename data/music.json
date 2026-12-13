@@ -154,15 +154,28 @@
     "lyricsUrl": "#"
   },
   {
+    "id": "chosen-finale-all-parts-together",
+    "title": "Chosen Finale (All Parts Together)",
+    "scenes": [
+      12
+    ],
+    "type": "Combined harmony rehearsal mix",
+    "status": "Current rehearsal track",
+    "approved": true,
+    "companyPublish": true,
+    "playUrl": "assets/audio/12_Chosen_Finale_all-parts.m4a",
+    "lyricsUrl": "#"
+  },
+  {
     "id": "chosen-finale-without-lead-vocal",
     "title": "Chosen Finale (Without Lead Vocal)",
     "scenes": [
       12
     ],
     "type": "Rehearsal track — without lead vocal",
-    "status": "Current rehearsal track",
+    "status": "Archived rehearsal track",
     "approved": true,
-    "companyPublish": true,
+    "companyPublish": false,
     "playUrl": "assets/audio/12_Chosen_Finale_Without_Lead_Vocal_Rehearsal_v1.mp3",
     "lyricsUrl": "#"
   },

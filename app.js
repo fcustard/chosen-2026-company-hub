@@ -729,7 +729,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (list) {
       const trackName = track => track.title || track.name || 'Untitled track';
       const songGroups = new Map();
-      const suffix = / \((Instrumental|With Vocals|Without Lead Vocal)\)$/i;
+      const suffix = / \((Instrumental|With Vocals|Without Lead Vocal|All Parts Together)\)$/i;
       for (const track of music) {
         const title = trackName(track).replace(suffix, '');
         const scenes = [...new Set((track.scenes || []).map(Number).filter(Number.isFinite))].sort((a, b) => a - b);
@@ -790,6 +790,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         } catch {
           return;
         }
+        // Previously shared Finale links should still land on the current rehearsal mix.
+        if (id === 'track-Chosen-Finale--Without-Lead-Vocal-') id = 'track-Chosen-Finale--All-Parts-Together-';
         const track = document.getElementById(id);
         if (!track || !list.contains(track)) return;
         if (track.hidden) showAllTracks?.();
