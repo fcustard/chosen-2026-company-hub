@@ -101,7 +101,7 @@ async function selectedCompanyPerson() {
   }
 }
 
-function resourceScopeControls(list, person, noun) {
+function resourceScopeControls(list, person, noun, controlsBefore = list) {
   if (!list || !person) return;
   const items = [...list.querySelectorAll('[data-assigned]')];
   const assigned = items.filter(item => item.dataset.assigned === 'true');
@@ -109,7 +109,7 @@ function resourceScopeControls(list, person, noun) {
   const controls = document.createElement('div');
   controls.className = 'resourceScope';
   controls.innerHTML = `<div class="actions"><button class="btn" type="button" data-scope="mine"${assigned.length ? '' : ' disabled'}>My ${noun}</button><button class="btn" type="button" data-scope="all">All ${noun}</button></div><p class="note" role="status"></p>`;
-  list.before(controls);
+  controlsBefore.before(controls);
   const render = () => {
     items.forEach(item => { item.hidden = mine && item.dataset.assigned !== 'true'; });
     controls.querySelectorAll('[data-scope]').forEach(button => {
@@ -727,46 +727,58 @@ document.addEventListener('DOMContentLoaded', async () => {
       Number((a.scenes || []).some(scene => danceScenes.has(Number(scene)))));
 
     if (list) {
+      const trackName = track => track.title || track.name || 'Untitled track';
+      const songGroups = new Map();
+      const suffix = / \((Instrumental|With Vocals|Without Lead Vocal)\)$/i;
+      for (const track of music) {
+        const title = trackName(track).replace(suffix, '');
+        const scenes = [...new Set((track.scenes || []).map(Number).filter(Number.isFinite))].sort((a, b) => a - b);
+        const key = JSON.stringify([title, scenes]);
+        if (!songGroups.has(key)) songGroups.set(key, { title, scenes, tracks: [] });
+        songGroups.get(key).tracks.push(track);
+      }
       list.innerHTML = music.length
-        ? music
-            .map(
-              x => `
-                <article class="row" data-assigned="${(x.scenes || []).some(scene => danceScenes.has(Number(scene)))}" id="track-${String(x.title || x.name || '').replace(/[^a-zA-Z0-9_-]/g, '-')}">
-                  <div class="badge">♪</div>
-
-                  <div>
-                    <h3>${esc(x.title || x.name || 'Untitled track')}${(x.scenes || []).some(scene => danceScenes.has(Number(scene))) ? ' · Your assigned scene' : ''}</h3>
-                    <p>
-                      ${esc(x.type || 'Music')} · ${esc(x.status || 'Current')}
-                    </p>
-                    ${(x.playUrl || x.url) && (x.playUrl || x.url) !== '#' && !isDriveTrackUrl(x.playUrl || x.url)
-                      ? `<audio
-                           class="track-player"
-                           controls
-                           preload="metadata"
-                           src="${esc(x.playUrl || x.url)}"
-                           aria-label="Play ${esc(x.title || x.name || 'rehearsal track')}"
-                         >
-                           Your browser does not support audio playback.
-                         </audio>`
-                      : ''}
-                    ${renderTrackLyrics(x)}
-                  </div>
-
-                  <div class="actions">
-                    ${btn(isDriveTrackUrl(x.playUrl || x.url) ? `Play ${x.title || x.name} in Google Drive` : `Open ${x.title || x.name} audio`, x.playUrl || x.url, 'primary')}
-                    ${x.lyricsUrl && x.lyricsUrl !== '#' ? btn(`${x.title || x.name} lyrics`, x.lyricsUrl) : ''}
-                  </div>
-                </article>
-              `
-            )
-            .join('')
-        : emptyResourceCard(
-            'Music coming soon',
-            'No current rehearsal tracks are published to the company Hub yet.'
-          );
-      const showAllTracks = resourceScopeControls(list, person, 'tracks');
+        ? [...songGroups.values()].map(({ title, scenes, tracks }) => {
+            const sceneLabel = scenes.length ? `Scene${scenes.length > 1 ? 's' : ''} ${scenes.join(', ')}` : '';
+            const assigned = scenes.some(scene => danceScenes.has(scene));
+            const defaultVersion = tracks.some(track => / \(With Vocals\)$/i.test(trackName(track)))
+              ? 'Original Rehearsal Track' : 'With Vocals';
+            const metadata = [sceneLabel, tracks.length === 1 ? tracks[0].type : ''].filter(Boolean).map(esc).join(' · ');
+            return `
+              <section class="music-track-group">
+                <h3>${esc(title)}</h3>
+                ${metadata ? `<p class="note">${metadata}</p>` : ''}
+                ${tracks.map(track => {
+                  const name = trackName(track);
+                  const url = track.playUrl || track.url;
+                  const playable = url && url !== '#';
+                  const inDrive = isDriveTrackUrl(url);
+                  const version = name.match(suffix)?.[1] || defaultVersion;
+                  return `
+                    <div class="music-track-version" data-assigned="${assigned}" id="track-${name.replace(/[^a-zA-Z0-9_-]/g, '-')}">
+                      ${tracks.length > 1 ? `<h4>${esc(version)}</h4>` : ''}
+                      ${playable && !inDrive ? `<audio class="track-player" controls preload="metadata" src="${esc(url)}" aria-label="Play ${esc(name)}">
+                        Your browser does not support audio playback.
+                      </audio>` : ''}
+                      ${renderTrackLyrics(track)}
+                      <div class="music-track-links">
+                        ${playable && inDrive ? btn(`Play ${name} in Google Drive`, url, 'primary') : ''}
+                        ${playable && !inDrive ? `<a href="${esc(url)}" aria-label="Open ${esc(name)} audio" target="_blank" rel="noopener">Open audio</a>` : ''}
+                        ${track.lyricsUrl && track.lyricsUrl !== '#' ? btn(`${name} lyrics`, track.lyricsUrl) : ''}
+                      </div>
+                    </div>`;
+                }).join('')}
+              </section>`;
+          }).join('')
+        : emptyResourceCard('Music coming soon', 'No current rehearsal tracks are published to the company Hub yet.');
+      const showAllTracks = resourceScopeControls(list, person, 'tracks', document.querySelector('#personPath') || list);
+      const singerPractice = document.querySelector('#singer-practice');
       const revealTrack = hash => {
+        if (hash === '#singer-practice' && singerPractice) {
+          singerPractice.open = true;
+          requestAnimationFrame(() => singerPractice.scrollIntoView());
+          return;
+        }
         if (hash === '#rehearsal-tracks') {
           showAllTracks?.();
           return;
@@ -784,12 +796,12 @@ document.addEventListener('DOMContentLoaded', async () => {
         requestAnimationFrame(() => track.scrollIntoView());
       };
       window.addEventListener('hashchange', () => revealTrack(location.hash));
-      document.querySelector('.singer-song-links')?.addEventListener('click', event => {
+      singerPractice?.querySelector('.singer-song-links')?.addEventListener('click', event => {
         const link = event.target.closest('a');
         if (link?.hash === location.hash) revealTrack(link.hash);
       });
-      document.querySelector('a[href="#rehearsal-tracks"]')?.addEventListener('click', () => {
-        showAllTracks?.();
+      document.querySelector('a[href="#singer-practice"]')?.addEventListener('click', () => {
+        revealTrack('#singer-practice');
       });
       revealTrack(location.hash);
     }
