@@ -5,12 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:chosen-2026-1220@fcustard.github.io
-DTSTAMP:20261108T230000Z
+DTSTAMP:20261213T020000Z
+SEQUENCE:1
 DTSTART:20261220T230000Z
+DTEND:20261221T010000Z
 SUMMARY:CHOSEN: The Story Before the Manger
-LOCATION:The Faith Center\, 5555 NW 95th Avenue\, Sunrise FL 33351
-DESCRIPTION:Free admission. Show details: https://fcustard.github.io/chos
- en-2026-company-hub/chosen.html
+LOCATION:The Faith Center Auditorium\, 5555 NW 95th Avenue\, Sunrise FL 3
+ 3351
+DESCRIPTION:Free admission. Estimated end: 8:00 PM Eastern. Show details:
+  https://fcustard.github.io/chosen-2026-company-hub/chosen.html
 URL:https://fcustard.github.io/chosen-2026-company-hub/chosen.html
 STATUS:CONFIRMED
 END:VEVENT

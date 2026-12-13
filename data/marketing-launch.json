@@ -5,6 +5,9 @@
     "title": "CHOSEN: The Story Before the Manger",
     "date": "Sunday, December 20, 2026",
     "time": "6:00 PM",
+    "estimated_end": "8:00 PM",
+    "calendar_start": "20261220T230000Z",
+    "calendar_end": "20261221T010000Z",
     "timezone": "America/New_York",
     "venue": "The Faith Center",
     "address": "5555 NW 95th Avenue, Sunrise, FL 33351",
@@ -300,7 +303,7 @@
     "story_lead": "They could not see the whole journey. They chose to trust anyway.",
     "story": "Before the manger, Mary and Joseph faced a future they could not fully see. Follow their journey of courage, faith, and trust through music, dance, and drama in CHOSEN: The Story Before the Manger.",
     "share_text": "Make room for hope this Christmas. Join me for CHOSEN: The Story Before the Manger on December 20, 2026 at 6 PM at The Faith Center in Sunrise. Free admission. Bring someone you love.",
-    "google_calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CHOSEN%3A%20The%20Story%20Before%20the%20Manger&dates=20261220T230000Z%2F20261220T230000Z&ctz=America%2FNew_York&details=Free%20admission.%20Show%20details%3A%20https%3A%2F%2Ffcustard.github.io%2Fchosen-2026-company-hub%2Fchosen.html&location=The%20Faith%20Center%2C%205555%20NW%2095th%20Avenue%2C%20Sunrise%2C%20FL%2033351",
+    "google_calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CHOSEN%3A%20The%20Story%20Before%20the%20Manger&dates=20261220T230000Z%2F20261221T010000Z&ctz=America%2FNew_York&details=Free%20admission.%20Estimated%20end%3A%208%20PM%20Eastern.%20Show%20details%3A%20https%3A%2F%2Ffcustard.github.io%2Fchosen-2026-company-hub%2Fchosen.html&location=The%20Faith%20Center%20Auditorium%2C%205555%20NW%2095th%20Avenue%2C%20Sunrise%2C%20FL%2033351",
     "cast": [
       {
         "name": "Jordyn Starks",
@@ -338,6 +341,11 @@
       "duration_label": "1 min 18 sec",
       "captions_status": "available_auto_needs_correction"
     },
-    "confirmed_guest_information": []
+    "confirmed_guest_information": [
+      {
+        "question": "Is there a dedicated parking or pickup area?",
+        "answer": "There is no dedicated parking or pickup area for the show."
+      }
+    ]
   }
 }
