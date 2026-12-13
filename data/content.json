@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:04:31.499Z",
+  "updated": "2026-12-13T15:14:25.629Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -14384,7 +14384,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-13T15:04:31.503Z",
+    "updated": "2026-12-13T15:14:25.637Z",
     "kind": "scripts"
   },
   "music": {
@@ -14555,18 +14555,18 @@
         "current": false
       },
       {
-        "id": "chosen-finale-without-lead-vocal",
-        "title": "Chosen Finale (Without Lead Vocal)",
+        "id": "chosen-finale-all-parts-together",
+        "title": "Chosen Finale (All Parts Together)",
         "scenes": [
           12
         ],
-        "type": "Rehearsal track — without lead vocal",
+        "type": "Combined harmony rehearsal mix",
         "status": "Current rehearsal track",
         "approved": true,
         "companyPublish": true,
-        "playUrl": "assets/audio/12_Chosen_Finale_Without_Lead_Vocal_Rehearsal_v1.mp3",
+        "playUrl": "assets/audio/12_Chosen_Finale_all-parts.m4a",
         "lyricsUrl": "#",
-        "name": "Chosen Finale (Without Lead Vocal)",
+        "name": "Chosen Finale (All Parts Together)",
         "current": false
       }
     ],
@@ -14737,23 +14737,23 @@
         "current": false
       },
       {
-        "id": "chosen-finale-without-lead-vocal",
-        "title": "Chosen Finale (Without Lead Vocal)",
+        "id": "chosen-finale-all-parts-together",
+        "title": "Chosen Finale (All Parts Together)",
         "scenes": [
           12
         ],
-        "type": "Rehearsal track — without lead vocal",
+        "type": "Combined harmony rehearsal mix",
         "status": "Current rehearsal track",
         "approved": true,
         "companyPublish": true,
-        "playUrl": "assets/audio/12_Chosen_Finale_Without_Lead_Vocal_Rehearsal_v1.mp3",
+        "playUrl": "assets/audio/12_Chosen_Finale_all-parts.m4a",
         "lyricsUrl": "#",
-        "name": "Chosen Finale (Without Lead Vocal)",
+        "name": "Chosen Finale (All Parts Together)",
         "current": false
       }
     ],
     "count": 12,
-    "updated": "2026-12-13T15:04:31.503Z",
+    "updated": "2026-12-13T15:14:25.638Z",
     "kind": "music"
   }
 }
