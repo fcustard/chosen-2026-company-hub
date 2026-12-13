@@ -1,4 +1,4 @@
-import { findPerson, personMatchesCall, upcomingPublishedCalls, personalCallSummary, callAnchor, callPublicationStatus } from './personal-calls.js?v=20261030-flow1';
+import { findPerson, personMatchesCall, upcomingPublishedCalls, personalCallSummary, callAnchor, callPublicationStatus } from './personal-calls.js?v=20261213-tech1';
 import { preparationChecklist, createPreparationStore } from './preparation-checklist.js?v=20261030-prep1';
 
 const personKey = 'chosen2026-person';

@@ -58,6 +58,7 @@ function intentUrls(query) {
       /\b(call|called|arrive|arrival|report|leave|there|needed|rehearsal|time|through)\b/.test(q)) {
     urls.push('company.html#my-role');
   }
+  if (/\b(tech week|show day|final dress|parking|studio|pickup|pick up)\b/.test(q)) urls.push('tech-week.html');
   if (/\b(absent|absence|late|sick|miss|missing|cannot attend|cant attend|cannot come|cant come|can t come|wont make)\b/.test(q)) urls.push('absence');
   if (/\b(what.*wear|wardrobe|costume|clothing|outfit|fitting|dress code)\b/.test(q)) urls.push('production.html#wardrobe');
   if (/\b(my|which).*\b(scene|script)\b/.test(q)) urls.push('scripts.html');
@@ -72,6 +73,7 @@ function intentUrls(query) {
 export function buildSearchIndex({ content = {}, scripts = [], music = [], resources = [] } = {}) {
   const entries = [
     { category: 'Help', title: 'Find my role & calls', description: 'Choose your name for your personal report and scheduled-through times.', url: 'company.html#my-role', terms: 'call time my calls cast role personal schedule when do i arrive' },
+    { category: 'Help', title: 'Tech Week & Show Day', description: 'Confirmed calls, Studio location, parking, pickup, packing, and who to contact.', url: 'tech-week.html', terms: 'tech week show day studio rehearsal final dress parking pickup pick up packing release report children sign out December' },
     { category: 'Help', title: 'This week', description: 'The next rehearsal and this week’s plan.', url: 'this-week.html', terms: 'week today next rehearsal' },
     { category: 'Help', title: 'My scene scripts', description: 'Choose your name to find your current scenes in order.', url: 'scripts.html', terms: 'my scenes scripts which scene am i in' },
     { category: 'Help', title: 'Show Quest', description: 'Five-minute games for actors, singers, dancers, and crew, plus a rehearsal growth check.', url: 'practice.html', terms: 'acting character singing dance crew tech practice exercises game quest no lines rehearse growth coach improvement' },

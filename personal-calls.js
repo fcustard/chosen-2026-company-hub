@@ -73,7 +73,27 @@ export function personalCallSummary(person, call) {
     return { report: crew ? call.showDay.crewCall : call.showDay.companyCall,
       through: '', showtime: call.showDay.showtime, tentativeEnd: call.showDay.tentativeEnd };
   }
-  return { report: valueFor(call.personalCallTimes), through: valueFor(call.personalCallEndTimes) };
+  const report = valueFor(call.personalCallTimes);
+  const through = valueFor(call.personalCallEndTimes);
+  const hasPersonalWindows = Object.keys(call.personalCallTimes || {}).length ||
+    Object.keys(call.personalCallEndTimes || {}).length;
+  const isFullCompany = groupLabels(call.calledGroups).some(group => norm(group) === 'full company');
+  if (!hasPersonalWindows && call.status === 'CONFIRMED' && call.exactCallStatus === 'READY' && isFullCompany) {
+    const window = String(call.time || '').match(/^(\d{1,2}:\d{2}) (AM|PM)[–-](\d{1,2}:\d{2}) (AM|PM)$/);
+    const published = String(call.called || '').trim().match(
+      /^(.+?)\s+—\s+Full Company(?:, including all children|\s*\+\s*Dancers\s*\+\s*Full Crew\s*\+\s*Band\s*\+\s*All Departments)$/i
+    );
+    if (window && published) {
+      const [, start, startPeriod, end, endPeriod] = window;
+      const calledWindow = published[1].replace(/\s*[–-]\s*/g, '–');
+      const eventWindow = `${start} ${startPeriod}–${end} ${endPeriod}`;
+      const shortWindow = `${start}–${end} ${endPeriod}`;
+      if (calledWindow === eventWindow || (startPeriod === endPeriod && calledWindow === shortWindow)) {
+        return { report: `${start} ${startPeriod}`, through: `${end} ${endPeriod}` };
+      }
+    }
+  }
+  return { report, through };
 }
 
 export function callPublicationStatus(call) {

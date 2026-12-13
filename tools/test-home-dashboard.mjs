@@ -65,9 +65,33 @@ test('an earlier unresolved call remains visible beside a later confirmed person
   assert.equal(homeCallState(null, [call], now).call, null);
 });
 
-test('personal report and end times never inherit the overall rehearsal window', () => {
+test('unconfirmed individual times do not inherit a generic rehearsal window', () => {
   assert.deepEqual(personalCallSummary(person, call), { report: '11:00 AM', through: '1:00 PM' });
   assert.deepEqual(personalCallSummary(person, { ...call, personalCallTimes: {}, personalCallEndTimes: {} }), { report: '', through: '' });
+});
+
+test('confirmed full-company rehearsals display their explicitly shared report and release', async () => {
+  const full = {
+    ...call, calledPeopleIds: [], calledGroups: ['Full Company'],
+    personalCallTimes: {}, personalCallEndTimes: {},
+    time: '7:00 PM–9:30 PM', called: '7:00–9:30 PM — Full Company, including all children'
+  };
+  assert.deepEqual(personalCallSummary(person, full), { report: '7:00 PM', through: '9:30 PM' });
+  assert.deepEqual(personalCallSummary(person, {
+    ...full, time: '10:00 AM–2:00 PM',
+    called: '10:00 AM–2:00 PM — Full Company +Dancers + Full Crew + Band + All Departments'
+  }), { report: '10:00 AM', through: '2:00 PM' });
+  for (const override of [
+    { status: 'PENDING' }, { exactCallStatus: 'REVIEW' }, { calledGroups: ['Dancers'] },
+    { called: full.called + '\nChildren release at 8:30 PM.' },
+    { called: '6:30–9:30 PM — Full Company, including all children' },
+    { personalCallTimes: { other: '7:15 PM' } }
+  ]) assert.deepEqual(personalCallSummary(person, { ...full, ...override }), { report: '', through: '' });
+  const h = harness({ saved: 'mary', calls: [full] });
+  await h.init();
+  assert.match(h.elements['#my-next-call'].innerHTML, /Your report time<\/dt><dd>7:00 PM/);
+  assert.match(h.elements['#my-next-call'].innerHTML, /Scheduled through<\/dt><dd>9:30 PM/);
+  assert.doesNotMatch(h.elements['#my-next-call'].innerHTML, /times are not published/);
 });
 
 test('show day distinguishes crew calls, company calls, and tentative show end', () => {

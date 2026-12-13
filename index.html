@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#0d1726">
   <title>Company Hub | CHOSEN 2026</title>
   <link rel="stylesheet" href="styles.css?v=20261014-homequest1">
-  <script defer src="app.js?v=20261212-studio1"></script>
-  <link rel="stylesheet" href="home-dashboard.css?v=20261030-flow1">
+  <script defer src="app.js?v=20261213-tech1"></script>
+  <link rel="stylesheet" href="home-dashboard.css?v=20261213-tech1">
   <link rel="stylesheet" href="search.css?v=20261005-hero">
   <link rel="stylesheet" href="site-flow.css?v=20261030-prep1">
 </head>
@@ -36,6 +36,11 @@
           <h1 id="homeTitle">Chosen by God.<br>Ready to serve.</h1>
           <p class="homeDescription">Find when you’re needed, what to review, and what to bring—all in one place.</p>
           <p class="homeMission">God works through ordinary people. Through Mary and Joseph’s story, we invite people to trust Jesus and respond to His call. <a href="company-guide.html#purpose">Why we tell this story →</a></p>
+          <nav class="homeQuickActions" aria-label="Show week essentials">
+            <a class="btn gold" href="schedule.html">My Calls</a>
+            <a class="btn" href="tech-week.html">Tech Week &amp; Show Day</a>
+            <a class="btn" data-link="absence" href="company.html#help">Report Absence / Late</a>
+          </nav>
           <div class="homePersonPicker">
             <label for="homePerson">Choose your name</label>
             <select id="homePerson" aria-describedby="homePersonHelp" disabled>
@@ -58,14 +63,6 @@
           <a class="homeDetailLink" href="schedule.html">View the full company schedule →</a>
         </div>
       </div>
-    </section>
-
-    <section class="weekCallPrompt" aria-labelledby="techWeekGuideTitle">
-      <div>
-        <h2 id="techWeekGuideTitle">Tech Week &amp; Show Day</h2>
-        <p>Check what to bring, how to report an issue, and what families need to know.</p>
-      </div>
-      <a class="btn gold" href="tech-week.html">Read the tech week guide</a>
     </section>
 
     <section id="homeUpdates" class="homeUpdates" aria-label="Published updates" hidden></section>

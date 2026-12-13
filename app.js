@@ -457,7 +457,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (document.body.dataset.page === 'home') {
     document.addEventListener('chosen-person-change', () => void renderHomeQuest(d));
     try {
-      const { initHomeDashboard } = await import('./home-dashboard.js?v=20261030-chosen1');
+      const { initHomeDashboard } = await import('./home-dashboard.js?v=20261213-tech1');
       await initHomeDashboard(d);
     } catch (error) {
       console.error('Unable to load the personal rehearsal plan.', error);
@@ -863,7 +863,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      * These helpers keep My Calls exact without relying on broad
      * group fallbacks.
      */
-    const { samePersonId, personMatchesCall, callPublicationStatus } = await import('./personal-calls.js?v=20261030-flow1');
+    const { samePersonId, personMatchesCall, personalCallSummary, callPublicationStatus } = await import('./personal-calls.js?v=20261213-tech1');
 
     try {
       const personId =
@@ -1306,14 +1306,9 @@ document.addEventListener('DOMContentLoaded', async () => {
           ? `Your crew call: ${showDay.crewCall}`
           : `Your company call: ${showDay.companyCall}`
         : '';
-      const personalArrival = personalView && person
-        ? Object.entries(x.personalCallTimes || {})
-            .find(([id]) => samePersonId(id, person.id))?.[1]
-        : '';
-      const personalEnd = personalView && person
-        ? Object.entries(x.personalCallEndTimes || {})
-            .find(([id]) => samePersonId(id, person.id))?.[1]
-        : '';
+      const { report: personalArrival, through: personalEnd } = personalView && person && !showDay
+        ? personalCallSummary(person, x)
+        : {};
       const callBlocks = String(x.called || '').match(
         /\b\d{1,2}:\d{2}\s*(?:AM|PM)?\s*[–-]\s*\d{1,2}:\d{2}\s*(?:AM|PM)?/gi
       ) || [];

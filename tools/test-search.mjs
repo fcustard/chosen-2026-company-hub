@@ -67,7 +67,9 @@ assert.equal(searchIndex(entries, 'new to CHOSEN')[0].url, 'getting-started.html
 assert.equal(searchIndex(entries, 'Where do I start?')[0].url, 'getting-started.html');
 assert.equal(searchIndex(entries, 'How do I use the Hub?')[0].url, 'getting-started.html');
 assert.equal(searchIndex(entries, 'first rehearsal')[0].url, 'getting-started.html');
-assert.equal(searchIndex(entries, 'parent pickup')[0].url, 'getting-started.html#parents');
+for (const query of ['tech week', 'show day', 'Studio', 'parking', 'parent pickup']) {
+  assert.equal(searchIndex(entries, query)[0].url, 'tech-week.html');
+}
 assert.equal(searchIndex(entries, 'guardian')[0].url, 'getting-started.html#parents');
 assert.equal(searchIndex(entries, 'crew guide')[0].url, 'getting-started.html#crew');
 assert.equal(searchIndex(entries, 'Why are we producing CHOSEN?')[0].url, 'company-guide.html#purpose');
