@@ -791,7 +791,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           return;
         }
         // Previously shared Finale links should still land on the current rehearsal mix.
-        if (id === 'track-Chosen-Finale--Without-Lead-Vocal-') id = 'track-Chosen-Finale--All-Parts-Together-';
+        if (id === 'track-Chosen-Finale--All-Parts-Together-') id = 'track-Chosen-Finale--Without-Lead-Vocal-';
         const track = document.getElementById(id);
         if (!track || !list.contains(track)) return;
         if (track.hidden) showAllTracks?.();
