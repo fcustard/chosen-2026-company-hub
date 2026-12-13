@@ -6,8 +6,12 @@ body[data-page="home"] main>section:not(.homeHero){width:calc(100% - 36px);max-w
 .homeHero h1{font-size:clamp(2.3rem,4vw,3.2rem);line-height:1.08}
 .homeIntro>p{max-width:42ch}
 .homeHero .homeMission{font-size:.95rem;color:#e6d6b3}
-.homeQuickActions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:18px 0}
-.homeQuickActions .btn{min-height:44px}
+.homeQuickActions{grid-column:1/-1;grid-row:1;display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:-18px}
+.homeQuickActions .btn{min-height:44px;color:var(--ink)}
+@media(max-width:850px){
+  .hasPerson .homeHero .hero-grid > .homePersonalCall{grid-row:2}
+  .hasPerson .homeHero .hero-grid > .homeIntro{grid-row:3}
+}
 .homePersonPicker{margin-top:24px}
 .homePersonPicker label{display:block;font-weight:800;margin-bottom:8px}
 .homePersonPicker select{display:block;width:100%;max-width:470px;min-height:50px;padding:12px;border:1px solid #e4d8bd;border-radius:10px;background:#fffdf8;color:#111a28;font:inherit}
