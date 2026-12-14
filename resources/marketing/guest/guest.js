@@ -23,9 +23,11 @@ document.getElementById('share-show').addEventListener('click', async () => {
 });
 
 const promoButton = document.getElementById('play-promo');
-if (promoButton) promoButton.addEventListener('click', () => {
+if (promoButton) promoButton.addEventListener('click', event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   const videoId = promoButton.dataset.youtubeId;
   if (!/^[A-Za-z0-9_-]{11}$/.test(videoId)) return;
+  event.preventDefault();
   const player = document.createElement('iframe');
   player.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&playsinline=1&rel=0&cc_lang_pref=en`;
   player.title = 'CHOSEN: The Story Before the Manger — Official Promo';

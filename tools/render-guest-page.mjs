@@ -1,8 +1,10 @@
 // Public invitation renderer. Keep attendance facts in marketing-launch.json.
+import { readFileSync } from 'node:fs';
 import { generalFlyersStylesheet, renderGeneralFlyers } from './render-general-flyers.mjs';
 const esc = value => String(value ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const asset = 'resources/marketing/guest/';
+const guestScript = readFileSync(new URL('../resources/marketing/guest/guest.js', import.meta.url), 'utf8');
 export function renderGuestPage(data, company = [], creativeTeam = null) {
   const e = data.event;
   const g = data.guest_page;
@@ -56,10 +58,9 @@ export function renderGuestPage(data, company = [], creativeTeam = null) {
 <meta name="twitter:image:alt" content="CHOSEN: The Story Before the Manger. December 20, 2026, 6 PM, Sunrise, Florida. Free admission.">
 <link rel="preload" as="image" href="${asset}chosen-hero.webp" media="(min-width: 1051px)">
 <link rel="preload" as="image" href="${asset}chosen-hero-mobile.webp" media="(max-width: 1050px)">
-<link rel="stylesheet" href="${asset}guest.css?v=20261201-brand-stars">
+<link rel="stylesheet" href="${asset}guest.css?v=20261213-promo-link">
 ${generalFlyersStylesheet}
 <script type="application/ld+json">${json(schema)}</script>
-<script src="${asset}guest.js?v=20261111-3" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -87,7 +88,7 @@ ${generalFlyersStylesheet}
   <div><p class="eyebrow ink">The story before the manger</p><h2 id="story-title">A promise.<br>A journey.<br><em>A choice to trust.</em></h2></div>
   <div class="story-copy"><p class="lead">${esc(g.story_lead)}</p><p>${esc(g.story)}</p><p class="story-invite">Make room for hope this Christmas.</p><a class="inline-action" href="resources/marketing/chosen-2026.ics" download="chosen-2026.ics">Add to Calendar <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
 </section>
-${hasPreview ? `<section class="preview-section wrap" id="preview" aria-labelledby="preview-title"><p class="eyebrow ink">The official CHOSEN promo</p><h2 id="preview-title">Step inside the story.</h2>${youtubeId ? `<div class="promo-player" id="promo-player"><button class="promo-play" id="play-promo" type="button" data-youtube-id="${esc(youtubeId)}" aria-label="Play the CHOSEN promo"><img src="${esc(preview.poster || asset + 'chosen-hero.webp')}" alt="" width="1774" height="887" loading="lazy"><span class="promo-play-label"><span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="m8 5 11 7-11 7z"/></svg></span><span>Watch the Promo<small>${esc(preview.duration_label || '')}</small></span></span></button></div><p class="promo-description">${esc(preview.description)} <a href="${esc(preview.watch_url)}" target="_blank" rel="noopener">Watch on YouTube <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></p><noscript><p><a href="${esc(preview.watch_url)}">Watch the CHOSEN promo on YouTube</a></p></noscript>` : `<video controls playsinline preload="none" poster="${esc(preview.poster)}"><source src="${esc(preview.video)}" type="video/mp4"><track kind="captions" src="${esc(preview.captions)}" srclang="en" label="English" default>Your browser does not support this video.</video><p>${esc(preview.description || 'A look behind the scenes of CHOSEN.')}</p>`}<div class="preview-action">${calendar}<span>December 20, 2026 · 6 PM · Free admission</span></div></section>` : ''}
+${hasPreview ? `<section class="preview-section wrap" id="preview" aria-labelledby="preview-title"><p class="eyebrow ink">The official CHOSEN promo</p><h2 id="preview-title">Step inside the story.</h2>${youtubeId ? `<div class="promo-player" id="promo-player"><a class="promo-play" id="play-promo" href="${esc(preview.watch_url)}" data-youtube-id="${esc(youtubeId)}" aria-label="Play the CHOSEN promo"><img src="${esc(preview.poster || asset + 'chosen-hero.webp')}" alt="" width="1774" height="887" loading="lazy"><span class="promo-play-label"><span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="m8 5 11 7-11 7z"/></svg></span><span>Watch the Promo<small>${esc(preview.duration_label || '')}</small></span></span></a></div><p class="promo-description">${esc(preview.description)} <a href="${esc(preview.watch_url)}" target="_blank" rel="noopener">Watch on YouTube <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></p>` : `<video controls playsinline preload="none" poster="${esc(preview.poster)}"><source src="${esc(preview.video)}" type="video/mp4"><track kind="captions" src="${esc(preview.captions)}" srclang="en" label="English" default>Your browser does not support this video.</video><p>${esc(preview.description || 'A look behind the scenes of CHOSEN.')}</p>`}<div class="preview-action">${calendar}<span>December 20, 2026 · 6 PM · Free admission</span></div></section>` : ''}
 <section class="experience-section" aria-labelledby="experience-title"><div class="wrap">
   <div class="experience-heading"><p class="eyebrow">Experience CHOSEN</p><h2 id="experience-title">Feel the story.<br><em>Share the hope.</em></h2><p>An evening to experience together.</p></div>
   <div class="experience-grid"><article><span class="experience-number" aria-hidden="true">01</span><h3>Music</h3><p>A Christmas story carried through song.</p></article><article><span class="experience-number" aria-hidden="true">02</span><h3>Dance</h3><p>Movement that brings emotion to life.</p></article><article><span class="experience-number" aria-hidden="true">03</span><h3>Drama</h3><p>Mary and Joseph’s journey of faith and courage.</p></article></div>
@@ -106,5 +107,6 @@ ${creativeSection}
 </main>
 <footer><div class="wrap footer-inner"><a class="footer-brand" href="chosen.html" aria-label="CHOSEN: The Story Before the Manger">CH<span class="title-o">O</span>SEN<span class="brand-subtitle">The Story Before the Manger</span></a><p>The Faith Center · Sunrise, Florida<br>December 20, 2026 · 6:00 PM · Free admission</p><a href="https://thefaithcenterint.org/" target="_blank" rel="noopener">Visit The Faith Center <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></footer>
 <div class="mobile-attend"><p>DEC 20 <span>6 PM · FREE ADMISSION</span></p><a href="#details">Plan Your Visit <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+<script>${guestScript}</script>
 </body></html>`;
 }
