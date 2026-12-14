@@ -9,7 +9,7 @@
   <script defer src="app.js?v=20261213-finale-parts2"></script>
   <link rel="stylesheet" href="site-flow.css?v=20261030-flow1">
   <style>
-    #singer-practice, #finale-harmonies, #rehearsal-tracks, #musicList [id^="track-"] {
+    #singer-practice, #hark-parts, #finale-harmonies, #rehearsal-tracks, #musicList [id^="track-"] {
       scroll-margin-top: 6rem;
     }
     .music-shortcuts {
@@ -44,7 +44,7 @@
     .music-track-version h4 {
       margin: .25rem 0;
     }
-    .music-track-version .track-player, #finale-harmonies .track-player {
+    .music-track-version .track-player, #hark-parts .track-player, #finale-harmonies .track-player {
       display: block;
       width: 100%;
       max-width: 28rem;
@@ -147,6 +147,7 @@
       <h1>Music & Rehearsal Tracks</h1>
       <p>Start with tracks for your assigned scenes, or switch to all published tracks. Use the current versions when you practice.</p>
       <nav class="music-shortcuts" aria-label="Music shortcuts">
+        <a class="btn primary" href="#hark-parts">Hark! The Herald Angels Sing — Parts</a>
         <a class="btn primary" href="#finale-harmonies">Chosen ‘Finale’ Parts</a>
         <a class="btn" href="#singer-practice">Singer Practice</a>
       </nav>
@@ -166,6 +167,31 @@
           </div>
         </article>
       </div>
+    </section>
+
+    <section id="hark-parts" aria-labelledby="hark-parts-title">
+      <div class="head">
+        <h2 id="hark-parts-title">Hark! The Herald Angels Sing</h2>
+        <p>Play Hark — your assigned part, then sing along with Three-Part Harmony.</p>
+      </div>
+      <ul class="singer-song-links">
+        <li>
+          <strong>Soprano</strong>
+          <audio class="track-player" controls controlslist="nodownload" preload="none" aria-label="Play Hark — Soprano" src="assets/audio/Hark_soprano.m4a"></audio>
+        </li>
+        <li>
+          <strong>Alto</strong>
+          <audio class="track-player" controls controlslist="nodownload" preload="none" aria-label="Play Hark — Alto" src="assets/audio/Hark_alto.m4a"></audio>
+        </li>
+        <li>
+          <strong>Tenor</strong>
+          <audio class="track-player" controls controlslist="nodownload" preload="none" aria-label="Play Hark — Tenor" src="assets/audio/Hark_tenor.m4a"></audio>
+        </li>
+        <li>
+          <strong>Three-Part Harmony</strong>
+          <audio class="track-player" controls controlslist="nodownload" preload="none" aria-label="Play Hark — Three-Part Harmony" src="assets/audio/Hark_all-parts.m4a"></audio>
+        </li>
+      </ul>
     </section>
 
     <section id="finale-harmonies" aria-labelledby="finale-harmonies-title">
