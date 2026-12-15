@@ -361,20 +361,10 @@
     "location": "The Faith Center",
     "conductor": "Minister Mickey Platt",
     "reason": "Scheduling conflicts require an additional recording date.",
-    "scope": "Primary actors with spoken dialogue in the current Scene 1 script only. No broad Full Company or dancer/ensemble call.",
+    "scope": "Primary actors with dialogue WITHIN THE SONG only. Exclude introductory and closing narration; Nia and Simon are not called.",
     "scriptUpdated": "2026-12-14T22:55:56.264Z",
     "scriptHash": "e7f20362bb8bafdf32bb10424b4f754e8ae860879c632756d16e682f9aa2846e",
     "calledActors": [
-      {
-        "role": "Nia",
-        "name": "Gelvina Maxime",
-        "id": "P-gelvina-maxime"
-      },
-      {
-        "role": "Simon",
-        "name": "James Myers",
-        "id": "P-james-myers"
-      },
       {
         "role": "Merchant 1 / Merchant 2 / Gossiper 2",
         "name": "Shanice Palmer",
@@ -461,11 +451,13 @@
         "id": "P-marissa-downie"
       }
     ],
-    "deduplication": "Shanice Palmer records Merchant 1, Merchant 2 and Gossiper 2; included once. Gossiper 1 & 2 group line calls Anaia and Shanice. Nia and Simon have spoken opening/closing lines. Villager Woman 1 has dialogue; Villager Woman 2 and non-speaking ensemble are not called.",
-    "personalCallsRange": "Personal Calls!A398:G416",
+    "deduplication": "Shanice Palmer records Merchant 1, Merchant 2 and Gossiper 2; included once. The Gossiper 1 & 2 line calls Anaia and Shanice. Villager Woman 1 has song dialogue. Nia/Gelvina and Simon/James are explicitly excluded by the director's clarification; non-speaking ensemble and understudies are not called.",
+    "personalCallsRange": "Personal Calls!A400:G416",
     "sourceRange": "Master Calendar!A56:AA56",
-    "personalWindow": "All 19 called actors report 6:30 PM and release 7:30 PM.",
+    "personalWindow": "All 17 called actors report 6:30 PM and release 7:30 PM.",
     "room": "Specific recording room not supplied; check in with Minister Mickey Platt.",
-    "publicationScope": "Calendar-only activation; include Tech Week schedule; retain December 16 Full Company rehearsal."
+    "publicationScope": "Calendar-only activation; include Tech Week schedule; retain December 16 Full Company rehearsal.",
+    "directorClarification": "Nia and Simon do not have to be there; no lines during the song. Strictly those with lines IN THE SONG.",
+    "supersedes": "Initial 19-person interpretation including the child narrators. Their two newly created personal recording rows were cleared."
   }
 }
