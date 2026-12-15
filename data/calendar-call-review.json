@@ -351,5 +351,121 @@
     "popupExpires": "2026-12-12T15:00:00-05:00",
     "behavior": "First visit per publication; close/Escape, persistent reopen banner, View My Calls; native modal; remove popup and banner at cutoff.",
     "publicationScope": "Calendar-only activation plus Hub announcement; preserve scripts."
+  },
+  "scene1RecordingDecember15": {
+    "approvedAt": "2026-12-15",
+    "source": "Director instruction in CHOSEN conversation; corrected to today, December 15.",
+    "eventKey": "CHOSEN-20261215-REC",
+    "start": "2026-12-15T18:30:00-05:00",
+    "end": "2026-12-15T19:30:00-05:00",
+    "location": "The Faith Center",
+    "conductor": "Minister Mickey Platt",
+    "reason": "Scheduling conflicts require an additional recording date.",
+    "scope": "Primary actors with spoken dialogue in the current Scene 1 script only. No broad Full Company or dancer/ensemble call.",
+    "scriptUpdated": "2026-12-14T22:55:56.264Z",
+    "scriptHash": "e7f20362bb8bafdf32bb10424b4f754e8ae860879c632756d16e682f9aa2846e",
+    "calledActors": [
+      {
+        "role": "Nia",
+        "name": "Gelvina Maxime",
+        "id": "P-gelvina-maxime"
+      },
+      {
+        "role": "Simon",
+        "name": "James Myers",
+        "id": "P-james-myers"
+      },
+      {
+        "role": "Merchant 1 / Merchant 2 / Gossiper 2",
+        "name": "Shanice Palmer",
+        "id": "P-shanice-palmer"
+      },
+      {
+        "role": "Customer 1",
+        "name": "Kevin Hohn",
+        "id": "P-kevin-hohn"
+      },
+      {
+        "role": "Woman Customer 1",
+        "name": "Charla-Yvonne Cornelius",
+        "id": "P-charla-yvonne-cornelius"
+      },
+      {
+        "role": "Gossiper 1",
+        "name": "Anaia Downer",
+        "id": "P-anaia-downer"
+      },
+      {
+        "role": "Gossiper 3",
+        "name": "Victorya Champagne",
+        "id": "P-victorya-champagne"
+      },
+      {
+        "role": "Gossiper 4",
+        "name": "Gabriela Sardinas",
+        "id": "P-gabriela-sardinas"
+      },
+      {
+        "role": "Mary",
+        "name": "Jordyn Starks",
+        "id": "P-jordyn-starks"
+      },
+      {
+        "role": "Shira",
+        "name": "Tyfany Adaka",
+        "id": "P-tyfany-adaka"
+      },
+      {
+        "role": "Talia",
+        "name": "Tasha Simeon",
+        "id": "P-tasha-simeon"
+      },
+      {
+        "role": "Adina",
+        "name": "Jéovanie André",
+        "id": "P-jeovanie-andre"
+      },
+      {
+        "role": "Dafna",
+        "name": "Ashley Pierre",
+        "id": "P-ashley-pierre"
+      },
+      {
+        "role": "Joseph",
+        "name": "Caleb Davilmar",
+        "id": "P-caleb-davilmar"
+      },
+      {
+        "role": "Levi",
+        "name": "Marcus Mainer",
+        "id": "P-marcus-mainer"
+      },
+      {
+        "role": "Malachi",
+        "name": "Michael Stover",
+        "id": "P-michael-stover"
+      },
+      {
+        "role": "Caleb",
+        "name": "Dorrien Jones",
+        "id": "P-dorrien-jones"
+      },
+      {
+        "role": "Ezra",
+        "name": "Chris Mcanuff",
+        "id": "P-chris-mcanuff"
+      },
+      {
+        "role": "Villager Woman 1",
+        "name": "Marissa Downie",
+        "id": "P-marissa-downie"
+      }
+    ],
+    "deduplication": "Shanice Palmer records Merchant 1, Merchant 2 and Gossiper 2; included once. Gossiper 1 & 2 group line calls Anaia and Shanice. Nia and Simon have spoken opening/closing lines. Villager Woman 1 has dialogue; Villager Woman 2 and non-speaking ensemble are not called.",
+    "personalCallsRange": "Personal Calls!A398:G416",
+    "sourceRange": "Master Calendar!A56:AA56",
+    "personalWindow": "All 19 called actors report 6:30 PM and release 7:30 PM.",
+    "room": "Specific recording room not supplied; check in with Minister Mickey Platt.",
+    "publicationScope": "Calendar-only activation; include Tech Week schedule; retain December 16 Full Company rehearsal."
   }
 }
