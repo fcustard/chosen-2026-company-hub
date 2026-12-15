@@ -458,6 +458,13 @@
     "room": "Specific recording room not supplied; check in with Minister Mickey Platt.",
     "publicationScope": "Calendar-only activation; include Tech Week schedule; retain December 16 Full Company rehearsal.",
     "directorClarification": "Nia and Simon do not have to be there; no lines during the song. Strictly those with lines IN THE SONG.",
-    "supersedes": "Initial 19-person interpretation including the child narrators. Their two newly created personal recording rows were cleared."
+    "supersedes": "Initial 19-person interpretation including the child narrators. Their two newly created personal recording rows were cleared.",
+    "preparationNote": {
+      "approvedAt": "2026-12-15",
+      "text": "🎙️ BE READY TO RECORD AT 6:30 PM\n\nPlease arrive a few minutes early, with your dialogue within “Welcome to Nazareth” reviewed, so you’re checked in and ready to begin promptly.\n\nWe have 6:30–7:30 PM with Minister Mickey Platt. Starting together gives everyone the best chance to finish within our one-hour session.\n\n❓ For questions, click Production Help on the Hub. Submit questions early so the team has time to respond before recording.\n\nThank you for helping us keep this session focused, smooth, and productive! 🙏🏽",
+      "questionRoute": "Production Help on the Hub; replaces direct administrator/recording-room questions.",
+      "callWindow": "6:30–7:30 PM remains the report/release window; a few minutes early is preparation advice.",
+      "publicationScope": "Calendar-only sync; preserve the 17-actor roster, Nia/Simon exclusions, date, time and venue."
+    }
   }
 }
