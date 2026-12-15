@@ -773,6 +773,22 @@
       "calledPeopleIds": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "calledGroups": "391dc5853154fcd05222616149cf07c89edf62cf8672a006f9a98a8dda193c20",
       "exactCallStatus": "f4fc3d96f56f82a65da97fd194f0e0945dbb1fd03f6b8f50799ca6848acec865"
+    },
+    "CHOSEN-20261215-REC": {
+      "start": "b8ddac4e5d687bc2ee7a5fe58fb941021013f525b3f82c5ca07dcad7f08eca32",
+      "end": "5e1a683ccbf8cda7ee52813b842bbc553827eb11395491e5dac68571ebcffa67",
+      "title": "43ed728b7232be1cc3f90b7c548aa9fb00964347c04ab35b13a4fa06d0fbbe8a",
+      "location": "afe946be3559405f2c984b5c5aca80eb3e6916fef6f2d45b88e3506d8e4bc975",
+      "status": "b0b3cc7d8d5e6a36e8cea92075c569a35fd967faba5a4c7d8ce294f90f423150",
+      "called": "2000bd7e9da34c5db4bcfd0e04b507a914390f8f1b702721a4a1b5b316b3b8d2",
+      "work": "9fdfaf336dc77ca062d3e74223a90f13fe768f988cbf13a76319bca94ef51145",
+      "prep": "44912ab7c621a8acf50fb7054e5f42dc41baac311835f4a5de494e976d0baa77",
+      "calledPeople": "b5dd995494a1c2f321be3a922341532f7f70ab17b12ba53dddcfd9067ff4f736",
+      "calledPeopleIds": "aee67c2c7873ef30ffbaa5ad5a9d4e54a4752a98568655da89454885c82f380d",
+      "calledGroups": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "exactCallStatus": "f4fc3d96f56f82a65da97fd194f0e0945dbb1fd03f6b8f50799ca6848acec865",
+      "personalCallTimes": "26417d485fdeee02739b79595a21448298b0cb4e3fc4cbdf9c563a8dbadef243",
+      "personalCallEndTimes": "f621b1771896ac3c08fe5c9b53500a66ba0c1f5608a4c07529caa09c4847169a"
     }
   }
 }

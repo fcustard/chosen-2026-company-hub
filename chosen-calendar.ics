@@ -8,15 +8,14 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:CHOSEN-20261214-REH@chosen-2026-company-hub.fcustard.github.io
-DTSTAMP:20261213T021102Z
-LAST-MODIFIED:20261213T021102Z
-SEQUENCE:3
-DTSTART:20261214T233000Z
-DTEND:20261215T023000Z
-SUMMARY:CHOSEN Rehearsal - Full On-Stage Production Rehearsal
-LOCATION:The Faith Center — Auditorium | 5555 NW 95th Ave\, Sunrise\, FL 
- 33351
+UID:CHOSEN-20261215-REC@chosen-2026-company-hub.fcustard.github.io
+DTSTAMP:20261215T050909Z
+LAST-MODIFIED:20261215T050909Z
+SEQUENCE:0
+DTSTART:20261215T233000Z
+DTEND:20261216T003000Z
+SUMMARY:CHOSEN Recording - Scene 1: Welcome to Nazareth
+LOCATION:The Faith Center | 5555 NW 95th Ave\, Sunrise\, FL 33351
 DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
  elease times. Changes may take time to appear in a subscribed calendar.
 URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
@@ -79,6 +78,21 @@ LOCATION:The Faith Center — Auditorium | 5555 NW 95th Ave\, Sunrise\, FL
 DESCRIPTION:Show begins at 6:00 PM. Check My Calls on the CHOSEN Hub for yo
  ur personal report and release times. Changes may take time to appear in a
   subscribed calendar.
+URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:CHOSEN-20261214-REH@chosen-2026-company-hub.fcustard.github.io
+DTSTAMP:20261213T021102Z
+LAST-MODIFIED:20261213T021102Z
+SEQUENCE:3
+DTSTART:20261214T233000Z
+DTEND:20261215T023000Z
+SUMMARY:CHOSEN Rehearsal - Full On-Stage Production Rehearsal
+LOCATION:The Faith Center — Auditorium | 5555 NW 95th Ave\, Sunrise\, FL 
+ 33351
+DESCRIPTION:Check My Calls on the CHOSEN Hub for your personal report and r
+ elease times. Changes may take time to appear in a subscribed calendar.
 URL:https://fcustard.github.io/chosen-2026-company-hub/schedule.html
 STATUS:CONFIRMED
 END:VEVENT

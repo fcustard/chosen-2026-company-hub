@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:56:06.524Z",
+  "updated": "2026-12-15T05:09:09.096Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -13,79 +13,303 @@
     "calendarFeed": "https://fcustard.github.io/chosen-2026-company-hub/chosen-calendar.ics"
   },
   "nextRehearsal": {
-    "id": "CHOSEN-20261214-REH",
-    "eventKey": "CHOSEN-20261214-REH",
-    "start": "2026-12-14T23:30:00.000Z",
-    "end": "2026-12-15T02:30:00.000Z",
-    "date": "December 14, 2026",
-    "dateIso": "2026-12-14",
-    "day": "Monday",
-    "dateLabel": "December 14, 2026",
-    "dayLabel": "Monday",
-    "time": "6:30 PM–9:30 PM",
-    "title": "CHOSEN Rehearsal - Full On-Stage Production Rehearsal",
+    "id": "CHOSEN-20261215-REC",
+    "eventKey": "CHOSEN-20261215-REC",
+    "start": "2026-12-15T23:30:00.000Z",
+    "end": "2026-12-16T00:30:00.000Z",
+    "date": "December 15, 2026",
+    "dateIso": "2026-12-15",
+    "day": "Tuesday",
+    "dateLabel": "December 15, 2026",
+    "dayLabel": "Tuesday",
+    "time": "6:30 PM–7:30 PM",
+    "title": "CHOSEN Recording - Scene 1: Welcome to Nazareth",
     "status": "CONFIRMED",
-    "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "called": "6:30–9:30 PM — Full Company, including all children",
-    "callGroups": [
-      "Full Company",
-      "Dancers",
-      "Children/Youth"
+    "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+    "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+    "called": "6:30–7:30 PM — Scene 1 speaking actors only:\nGelvina Maxime — Nia\nJames Myers — Simon\nShanice Palmer — Merchant 1 / Merchant 2 / Gossiper 2\nKevin Hohn — Customer 1\nCharla-Yvonne Cornelius — Woman Customer 1\nAnaia Downer — Gossiper 1\nVictorya Champagne — Gossiper 3\nGabriela Sardinas — Gossiper 4\nJordyn Starks — Mary\nTyfany Adaka — Shira\nTasha Simeon — Talia\nJéovanie André — Adina\nAshley Pierre — Dafna\nCaleb Davilmar — Joseph\nMarcus Mainer — Levi\nMichael Stover — Malachi\nDorrien Jones — Caleb\nChris Mcanuff — Ezra\nMarissa Downie — Villager Woman 1",
+    "callGroups": [],
+    "calledPeople": [
+      {
+        "displayName": "Gelvina Maxime"
+      },
+      {
+        "displayName": "James Myers"
+      },
+      {
+        "displayName": "Shanice Palmer"
+      },
+      {
+        "displayName": "Kevin Hohn"
+      },
+      {
+        "displayName": "Charla-Yvonne Cornelius"
+      },
+      {
+        "displayName": "Anaia Downer"
+      },
+      {
+        "displayName": "Victorya Champagne"
+      },
+      {
+        "displayName": "Gabriela Sardinas"
+      },
+      {
+        "displayName": "Jordyn Starks"
+      },
+      {
+        "displayName": "Tyfany Adaka"
+      },
+      {
+        "displayName": "Tasha Simeon"
+      },
+      {
+        "displayName": "Jéovanie André"
+      },
+      {
+        "displayName": "Ashley Pierre"
+      },
+      {
+        "displayName": "Caleb Davilmar"
+      },
+      {
+        "displayName": "Marcus Mainer"
+      },
+      {
+        "displayName": "Michael Stover"
+      },
+      {
+        "displayName": "Dorrien Jones"
+      },
+      {
+        "displayName": "Chris Mcanuff"
+      },
+      {
+        "displayName": "Marissa Downie"
+      }
     ],
-    "calledPeople": [],
-    "calledPeopleIds": [],
-    "calledGroups": [
-      "Full Company",
-      "Dancers",
-      "Children/Youth"
+    "calledPeopleIds": [
+      "P-gelvina-maxime",
+      "P-james-myers",
+      "P-shanice-palmer",
+      "P-kevin-hohn",
+      "P-charla-yvonne-cornelius",
+      "P-anaia-downer",
+      "P-victorya-champagne",
+      "P-gabriela-sardinas",
+      "P-jordyn-starks",
+      "P-tyfany-adaka",
+      "P-tasha-simeon",
+      "P-jeovanie-andre",
+      "P-ashley-pierre",
+      "P-caleb-davilmar",
+      "P-marcus-mainer",
+      "P-michael-stover",
+      "P-dorrien-jones",
+      "P-chris-mcanuff",
+      "P-marissa-downie"
     ],
+    "personalCallTimes": {
+      "P-gelvina-maxime": "6:30 PM",
+      "P-james-myers": "6:30 PM",
+      "P-shanice-palmer": "6:30 PM",
+      "P-kevin-hohn": "6:30 PM",
+      "P-charla-yvonne-cornelius": "6:30 PM",
+      "P-anaia-downer": "6:30 PM",
+      "P-victorya-champagne": "6:30 PM",
+      "P-gabriela-sardinas": "6:30 PM",
+      "P-jordyn-starks": "6:30 PM",
+      "P-tyfany-adaka": "6:30 PM",
+      "P-tasha-simeon": "6:30 PM",
+      "P-jeovanie-andre": "6:30 PM",
+      "P-ashley-pierre": "6:30 PM",
+      "P-caleb-davilmar": "6:30 PM",
+      "P-marcus-mainer": "6:30 PM",
+      "P-michael-stover": "6:30 PM",
+      "P-dorrien-jones": "6:30 PM",
+      "P-chris-mcanuff": "6:30 PM",
+      "P-marissa-downie": "6:30 PM"
+    },
+    "personalCallEndTimes": {
+      "P-gelvina-maxime": "7:30 PM",
+      "P-james-myers": "7:30 PM",
+      "P-shanice-palmer": "7:30 PM",
+      "P-kevin-hohn": "7:30 PM",
+      "P-charla-yvonne-cornelius": "7:30 PM",
+      "P-anaia-downer": "7:30 PM",
+      "P-victorya-champagne": "7:30 PM",
+      "P-gabriela-sardinas": "7:30 PM",
+      "P-jordyn-starks": "7:30 PM",
+      "P-tyfany-adaka": "7:30 PM",
+      "P-tasha-simeon": "7:30 PM",
+      "P-jeovanie-andre": "7:30 PM",
+      "P-ashley-pierre": "7:30 PM",
+      "P-caleb-davilmar": "7:30 PM",
+      "P-marcus-mainer": "7:30 PM",
+      "P-michael-stover": "7:30 PM",
+      "P-dorrien-jones": "7:30 PM",
+      "P-chris-mcanuff": "7:30 PM",
+      "P-marissa-downie": "7:30 PM"
+    },
+    "calledGroups": [],
     "exactCallStatus": "READY",
     "callDataVersion": 3,
-    "work": "On-stage production rehearsal",
+    "work": "Record the spoken parts in Welcome to Nazareth (Scene 1) with Minister Mickey Platt.",
     "focus": "",
-    "prep": "Full Company, including all children, reports at 6:30 PM at the Auditorium. Auditorium stage access begins at 7:00 PM. Everyone is called through 9:30 PM. Arrive off script and ready. Bring water.",
+    "prep": "ADDED RECORDING CALL: Tuesday, December 15, 6:30–7:30 PM at The Faith Center, conducted by Minister Mickey Platt. Added due to scheduling conflicts.\n\nOnly the named actors with speaking parts in Scene 1, Welcome to Nazareth, are called. Review the current script and your spoken cues; arrive ready to record. Check in with Minister Mickey Platt for the recording room.\n\nThis is a separate recording call. Wednesday, December 16 remains the full-company Studio rehearsal, 6:30–9:30 PM.",
     "notice": "",
     "changeType": ""
   },
   "thisWeek": {
     "title": "This Week",
-    "start": "2026-12-14T05:00:00.000Z",
-    "end": "2026-12-21T04:59:59.000Z",
+    "start": "2026-12-15T05:00:00.000Z",
+    "end": "2026-12-22T04:59:59.000Z",
     "rehearsals": [
       {
-        "id": "CHOSEN-20261214-REH",
-        "eventKey": "CHOSEN-20261214-REH",
-        "start": "2026-12-14T23:30:00.000Z",
-        "end": "2026-12-15T02:30:00.000Z",
-        "date": "December 14, 2026",
-        "dateIso": "2026-12-14",
-        "day": "Monday",
-        "dateLabel": "December 14, 2026",
-        "dayLabel": "Monday",
-        "time": "6:30 PM–9:30 PM",
-        "title": "CHOSEN Rehearsal - Full On-Stage Production Rehearsal",
+        "id": "CHOSEN-20261215-REC",
+        "eventKey": "CHOSEN-20261215-REC",
+        "start": "2026-12-15T23:30:00.000Z",
+        "end": "2026-12-16T00:30:00.000Z",
+        "date": "December 15, 2026",
+        "dateIso": "2026-12-15",
+        "day": "Tuesday",
+        "dateLabel": "December 15, 2026",
+        "dayLabel": "Tuesday",
+        "time": "6:30 PM–7:30 PM",
+        "title": "CHOSEN Recording - Scene 1: Welcome to Nazareth",
         "status": "CONFIRMED",
-        "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Full Company, including all children",
-        "callGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
+        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "6:30–7:30 PM — Scene 1 speaking actors only:\nGelvina Maxime — Nia\nJames Myers — Simon\nShanice Palmer — Merchant 1 / Merchant 2 / Gossiper 2\nKevin Hohn — Customer 1\nCharla-Yvonne Cornelius — Woman Customer 1\nAnaia Downer — Gossiper 1\nVictorya Champagne — Gossiper 3\nGabriela Sardinas — Gossiper 4\nJordyn Starks — Mary\nTyfany Adaka — Shira\nTasha Simeon — Talia\nJéovanie André — Adina\nAshley Pierre — Dafna\nCaleb Davilmar — Joseph\nMarcus Mainer — Levi\nMichael Stover — Malachi\nDorrien Jones — Caleb\nChris Mcanuff — Ezra\nMarissa Downie — Villager Woman 1",
+        "callGroups": [],
+        "calledPeople": [
+          {
+            "displayName": "Gelvina Maxime"
+          },
+          {
+            "displayName": "James Myers"
+          },
+          {
+            "displayName": "Shanice Palmer"
+          },
+          {
+            "displayName": "Kevin Hohn"
+          },
+          {
+            "displayName": "Charla-Yvonne Cornelius"
+          },
+          {
+            "displayName": "Anaia Downer"
+          },
+          {
+            "displayName": "Victorya Champagne"
+          },
+          {
+            "displayName": "Gabriela Sardinas"
+          },
+          {
+            "displayName": "Jordyn Starks"
+          },
+          {
+            "displayName": "Tyfany Adaka"
+          },
+          {
+            "displayName": "Tasha Simeon"
+          },
+          {
+            "displayName": "Jéovanie André"
+          },
+          {
+            "displayName": "Ashley Pierre"
+          },
+          {
+            "displayName": "Caleb Davilmar"
+          },
+          {
+            "displayName": "Marcus Mainer"
+          },
+          {
+            "displayName": "Michael Stover"
+          },
+          {
+            "displayName": "Dorrien Jones"
+          },
+          {
+            "displayName": "Chris Mcanuff"
+          },
+          {
+            "displayName": "Marissa Downie"
+          }
         ],
-        "calledPeople": [],
-        "calledPeopleIds": [],
-        "calledGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
+        "calledPeopleIds": [
+          "P-gelvina-maxime",
+          "P-james-myers",
+          "P-shanice-palmer",
+          "P-kevin-hohn",
+          "P-charla-yvonne-cornelius",
+          "P-anaia-downer",
+          "P-victorya-champagne",
+          "P-gabriela-sardinas",
+          "P-jordyn-starks",
+          "P-tyfany-adaka",
+          "P-tasha-simeon",
+          "P-jeovanie-andre",
+          "P-ashley-pierre",
+          "P-caleb-davilmar",
+          "P-marcus-mainer",
+          "P-michael-stover",
+          "P-dorrien-jones",
+          "P-chris-mcanuff",
+          "P-marissa-downie"
         ],
+        "personalCallTimes": {
+          "P-gelvina-maxime": "6:30 PM",
+          "P-james-myers": "6:30 PM",
+          "P-shanice-palmer": "6:30 PM",
+          "P-kevin-hohn": "6:30 PM",
+          "P-charla-yvonne-cornelius": "6:30 PM",
+          "P-anaia-downer": "6:30 PM",
+          "P-victorya-champagne": "6:30 PM",
+          "P-gabriela-sardinas": "6:30 PM",
+          "P-jordyn-starks": "6:30 PM",
+          "P-tyfany-adaka": "6:30 PM",
+          "P-tasha-simeon": "6:30 PM",
+          "P-jeovanie-andre": "6:30 PM",
+          "P-ashley-pierre": "6:30 PM",
+          "P-caleb-davilmar": "6:30 PM",
+          "P-marcus-mainer": "6:30 PM",
+          "P-michael-stover": "6:30 PM",
+          "P-dorrien-jones": "6:30 PM",
+          "P-chris-mcanuff": "6:30 PM",
+          "P-marissa-downie": "6:30 PM"
+        },
+        "personalCallEndTimes": {
+          "P-gelvina-maxime": "7:30 PM",
+          "P-james-myers": "7:30 PM",
+          "P-shanice-palmer": "7:30 PM",
+          "P-kevin-hohn": "7:30 PM",
+          "P-charla-yvonne-cornelius": "7:30 PM",
+          "P-anaia-downer": "7:30 PM",
+          "P-victorya-champagne": "7:30 PM",
+          "P-gabriela-sardinas": "7:30 PM",
+          "P-jordyn-starks": "7:30 PM",
+          "P-tyfany-adaka": "7:30 PM",
+          "P-tasha-simeon": "7:30 PM",
+          "P-jeovanie-andre": "7:30 PM",
+          "P-ashley-pierre": "7:30 PM",
+          "P-caleb-davilmar": "7:30 PM",
+          "P-marcus-mainer": "7:30 PM",
+          "P-michael-stover": "7:30 PM",
+          "P-dorrien-jones": "7:30 PM",
+          "P-chris-mcanuff": "7:30 PM",
+          "P-marissa-downie": "7:30 PM"
+        },
+        "calledGroups": [],
         "exactCallStatus": "READY",
         "callDataVersion": 3,
-        "work": "On-stage production rehearsal",
+        "work": "Record the spoken parts in Welcome to Nazareth (Scene 1) with Minister Mickey Platt.",
         "focus": "",
-        "prep": "Full Company, including all children, reports at 6:30 PM at the Auditorium. Auditorium stage access begins at 7:00 PM. Everyone is called through 9:30 PM. Arrive off script and ready. Bring water.",
+        "prep": "ADDED RECORDING CALL: Tuesday, December 15, 6:30–7:30 PM at The Faith Center, conducted by Minister Mickey Platt. Added due to scheduling conflicts.\n\nOnly the named actors with speaking parts in Scene 1, Welcome to Nazareth, are called. Review the current script and your spoken cues; arrive ready to record. Check in with Minister Mickey Platt for the recording room.\n\nThis is a separate recording call. Wednesday, December 16 remains the full-company Studio rehearsal, 6:30–9:30 PM.",
         "notice": "",
         "changeType": ""
       },
@@ -243,38 +467,150 @@
     "timezone": "America/New_York",
     "rehearsals": [
       {
-        "id": "CHOSEN-20261214-REH",
-        "eventKey": "CHOSEN-20261214-REH",
-        "start": "2026-12-14T23:30:00.000Z",
-        "end": "2026-12-15T02:30:00.000Z",
-        "date": "December 14, 2026",
-        "dateIso": "2026-12-14",
-        "day": "Monday",
-        "dateLabel": "December 14, 2026",
-        "dayLabel": "Monday",
-        "time": "6:30 PM–9:30 PM",
-        "title": "CHOSEN Rehearsal - Full On-Stage Production Rehearsal",
+        "id": "CHOSEN-20261215-REC",
+        "eventKey": "CHOSEN-20261215-REC",
+        "start": "2026-12-15T23:30:00.000Z",
+        "end": "2026-12-16T00:30:00.000Z",
+        "date": "December 15, 2026",
+        "dateIso": "2026-12-15",
+        "day": "Tuesday",
+        "dateLabel": "December 15, 2026",
+        "dayLabel": "Tuesday",
+        "time": "6:30 PM–7:30 PM",
+        "title": "CHOSEN Recording - Scene 1: Welcome to Nazareth",
         "status": "CONFIRMED",
-        "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Full Company, including all children",
-        "callGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
+        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "6:30–7:30 PM — Scene 1 speaking actors only:\nGelvina Maxime — Nia\nJames Myers — Simon\nShanice Palmer — Merchant 1 / Merchant 2 / Gossiper 2\nKevin Hohn — Customer 1\nCharla-Yvonne Cornelius — Woman Customer 1\nAnaia Downer — Gossiper 1\nVictorya Champagne — Gossiper 3\nGabriela Sardinas — Gossiper 4\nJordyn Starks — Mary\nTyfany Adaka — Shira\nTasha Simeon — Talia\nJéovanie André — Adina\nAshley Pierre — Dafna\nCaleb Davilmar — Joseph\nMarcus Mainer — Levi\nMichael Stover — Malachi\nDorrien Jones — Caleb\nChris Mcanuff — Ezra\nMarissa Downie — Villager Woman 1",
+        "callGroups": [],
+        "calledPeople": [
+          {
+            "displayName": "Gelvina Maxime"
+          },
+          {
+            "displayName": "James Myers"
+          },
+          {
+            "displayName": "Shanice Palmer"
+          },
+          {
+            "displayName": "Kevin Hohn"
+          },
+          {
+            "displayName": "Charla-Yvonne Cornelius"
+          },
+          {
+            "displayName": "Anaia Downer"
+          },
+          {
+            "displayName": "Victorya Champagne"
+          },
+          {
+            "displayName": "Gabriela Sardinas"
+          },
+          {
+            "displayName": "Jordyn Starks"
+          },
+          {
+            "displayName": "Tyfany Adaka"
+          },
+          {
+            "displayName": "Tasha Simeon"
+          },
+          {
+            "displayName": "Jéovanie André"
+          },
+          {
+            "displayName": "Ashley Pierre"
+          },
+          {
+            "displayName": "Caleb Davilmar"
+          },
+          {
+            "displayName": "Marcus Mainer"
+          },
+          {
+            "displayName": "Michael Stover"
+          },
+          {
+            "displayName": "Dorrien Jones"
+          },
+          {
+            "displayName": "Chris Mcanuff"
+          },
+          {
+            "displayName": "Marissa Downie"
+          }
         ],
-        "calledPeople": [],
-        "calledPeopleIds": [],
-        "calledGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
+        "calledPeopleIds": [
+          "P-gelvina-maxime",
+          "P-james-myers",
+          "P-shanice-palmer",
+          "P-kevin-hohn",
+          "P-charla-yvonne-cornelius",
+          "P-anaia-downer",
+          "P-victorya-champagne",
+          "P-gabriela-sardinas",
+          "P-jordyn-starks",
+          "P-tyfany-adaka",
+          "P-tasha-simeon",
+          "P-jeovanie-andre",
+          "P-ashley-pierre",
+          "P-caleb-davilmar",
+          "P-marcus-mainer",
+          "P-michael-stover",
+          "P-dorrien-jones",
+          "P-chris-mcanuff",
+          "P-marissa-downie"
         ],
+        "personalCallTimes": {
+          "P-gelvina-maxime": "6:30 PM",
+          "P-james-myers": "6:30 PM",
+          "P-shanice-palmer": "6:30 PM",
+          "P-kevin-hohn": "6:30 PM",
+          "P-charla-yvonne-cornelius": "6:30 PM",
+          "P-anaia-downer": "6:30 PM",
+          "P-victorya-champagne": "6:30 PM",
+          "P-gabriela-sardinas": "6:30 PM",
+          "P-jordyn-starks": "6:30 PM",
+          "P-tyfany-adaka": "6:30 PM",
+          "P-tasha-simeon": "6:30 PM",
+          "P-jeovanie-andre": "6:30 PM",
+          "P-ashley-pierre": "6:30 PM",
+          "P-caleb-davilmar": "6:30 PM",
+          "P-marcus-mainer": "6:30 PM",
+          "P-michael-stover": "6:30 PM",
+          "P-dorrien-jones": "6:30 PM",
+          "P-chris-mcanuff": "6:30 PM",
+          "P-marissa-downie": "6:30 PM"
+        },
+        "personalCallEndTimes": {
+          "P-gelvina-maxime": "7:30 PM",
+          "P-james-myers": "7:30 PM",
+          "P-shanice-palmer": "7:30 PM",
+          "P-kevin-hohn": "7:30 PM",
+          "P-charla-yvonne-cornelius": "7:30 PM",
+          "P-anaia-downer": "7:30 PM",
+          "P-victorya-champagne": "7:30 PM",
+          "P-gabriela-sardinas": "7:30 PM",
+          "P-jordyn-starks": "7:30 PM",
+          "P-tyfany-adaka": "7:30 PM",
+          "P-tasha-simeon": "7:30 PM",
+          "P-jeovanie-andre": "7:30 PM",
+          "P-ashley-pierre": "7:30 PM",
+          "P-caleb-davilmar": "7:30 PM",
+          "P-marcus-mainer": "7:30 PM",
+          "P-michael-stover": "7:30 PM",
+          "P-dorrien-jones": "7:30 PM",
+          "P-chris-mcanuff": "7:30 PM",
+          "P-marissa-downie": "7:30 PM"
+        },
+        "calledGroups": [],
         "exactCallStatus": "READY",
         "callDataVersion": 3,
-        "work": "On-stage production rehearsal",
+        "work": "Record the spoken parts in Welcome to Nazareth (Scene 1) with Minister Mickey Platt.",
         "focus": "",
-        "prep": "Full Company, including all children, reports at 6:30 PM at the Auditorium. Auditorium stage access begins at 7:00 PM. Everyone is called through 9:30 PM. Arrive off script and ready. Bring water.",
+        "prep": "ADDED RECORDING CALL: Tuesday, December 15, 6:30–7:30 PM at The Faith Center, conducted by Minister Mickey Platt. Added due to scheduling conflicts.\n\nOnly the named actors with speaking parts in Scene 1, Welcome to Nazareth, are called. Review the current script and your spoken cues; arrive ready to record. Check in with Minister Mickey Platt for the recording room.\n\nThis is a separate recording call. Wednesday, December 16 remains the full-company Studio rehearsal, 6:30–9:30 PM.",
         "notice": "",
         "changeType": ""
       },
@@ -426,6 +762,42 @@
       }
     ],
     "pastRehearsals": [
+      {
+        "id": "CHOSEN-20261214-REH",
+        "eventKey": "CHOSEN-20261214-REH",
+        "start": "2026-12-14T23:30:00.000Z",
+        "end": "2026-12-15T02:30:00.000Z",
+        "date": "December 14, 2026",
+        "dateIso": "2026-12-14",
+        "day": "Monday",
+        "dateLabel": "December 14, 2026",
+        "dayLabel": "Monday",
+        "time": "6:30 PM–9:30 PM",
+        "title": "CHOSEN Rehearsal - Full On-Stage Production Rehearsal",
+        "status": "CONFIRMED",
+        "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "6:30–9:30 PM — Full Company, including all children",
+        "callGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "calledPeople": [],
+        "calledPeopleIds": [],
+        "calledGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "exactCallStatus": "READY",
+        "callDataVersion": 3,
+        "work": "On-stage production rehearsal",
+        "focus": "",
+        "prep": "Full Company, including all children, reports at 6:30 PM at the Auditorium. Auditorium stage access begins at 7:00 PM. Everyone is called through 9:30 PM. Arrive off script and ready. Bring water.",
+        "notice": "",
+        "changeType": ""
+      },
       {
         "id": "CHOSEN-20261212-REH",
         "eventKey": "CHOSEN-20261212-REH",
@@ -7140,38 +7512,150 @@
     ],
     "allRehearsals": [
       {
-        "id": "CHOSEN-20261214-REH",
-        "eventKey": "CHOSEN-20261214-REH",
-        "start": "2026-12-14T23:30:00.000Z",
-        "end": "2026-12-15T02:30:00.000Z",
-        "date": "December 14, 2026",
-        "dateIso": "2026-12-14",
-        "day": "Monday",
-        "dateLabel": "December 14, 2026",
-        "dayLabel": "Monday",
-        "time": "6:30 PM–9:30 PM",
-        "title": "CHOSEN Rehearsal - Full On-Stage Production Rehearsal",
+        "id": "CHOSEN-20261215-REC",
+        "eventKey": "CHOSEN-20261215-REC",
+        "start": "2026-12-15T23:30:00.000Z",
+        "end": "2026-12-16T00:30:00.000Z",
+        "date": "December 15, 2026",
+        "dateIso": "2026-12-15",
+        "day": "Tuesday",
+        "dateLabel": "December 15, 2026",
+        "dayLabel": "Tuesday",
+        "time": "6:30 PM–7:30 PM",
+        "title": "CHOSEN Recording - Scene 1: Welcome to Nazareth",
         "status": "CONFIRMED",
-        "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Full Company, including all children",
-        "callGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
+        "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "6:30–7:30 PM — Scene 1 speaking actors only:\nGelvina Maxime — Nia\nJames Myers — Simon\nShanice Palmer — Merchant 1 / Merchant 2 / Gossiper 2\nKevin Hohn — Customer 1\nCharla-Yvonne Cornelius — Woman Customer 1\nAnaia Downer — Gossiper 1\nVictorya Champagne — Gossiper 3\nGabriela Sardinas — Gossiper 4\nJordyn Starks — Mary\nTyfany Adaka — Shira\nTasha Simeon — Talia\nJéovanie André — Adina\nAshley Pierre — Dafna\nCaleb Davilmar — Joseph\nMarcus Mainer — Levi\nMichael Stover — Malachi\nDorrien Jones — Caleb\nChris Mcanuff — Ezra\nMarissa Downie — Villager Woman 1",
+        "callGroups": [],
+        "calledPeople": [
+          {
+            "displayName": "Gelvina Maxime"
+          },
+          {
+            "displayName": "James Myers"
+          },
+          {
+            "displayName": "Shanice Palmer"
+          },
+          {
+            "displayName": "Kevin Hohn"
+          },
+          {
+            "displayName": "Charla-Yvonne Cornelius"
+          },
+          {
+            "displayName": "Anaia Downer"
+          },
+          {
+            "displayName": "Victorya Champagne"
+          },
+          {
+            "displayName": "Gabriela Sardinas"
+          },
+          {
+            "displayName": "Jordyn Starks"
+          },
+          {
+            "displayName": "Tyfany Adaka"
+          },
+          {
+            "displayName": "Tasha Simeon"
+          },
+          {
+            "displayName": "Jéovanie André"
+          },
+          {
+            "displayName": "Ashley Pierre"
+          },
+          {
+            "displayName": "Caleb Davilmar"
+          },
+          {
+            "displayName": "Marcus Mainer"
+          },
+          {
+            "displayName": "Michael Stover"
+          },
+          {
+            "displayName": "Dorrien Jones"
+          },
+          {
+            "displayName": "Chris Mcanuff"
+          },
+          {
+            "displayName": "Marissa Downie"
+          }
         ],
-        "calledPeople": [],
-        "calledPeopleIds": [],
-        "calledGroups": [
-          "Full Company",
-          "Dancers",
-          "Children/Youth"
+        "calledPeopleIds": [
+          "P-gelvina-maxime",
+          "P-james-myers",
+          "P-shanice-palmer",
+          "P-kevin-hohn",
+          "P-charla-yvonne-cornelius",
+          "P-anaia-downer",
+          "P-victorya-champagne",
+          "P-gabriela-sardinas",
+          "P-jordyn-starks",
+          "P-tyfany-adaka",
+          "P-tasha-simeon",
+          "P-jeovanie-andre",
+          "P-ashley-pierre",
+          "P-caleb-davilmar",
+          "P-marcus-mainer",
+          "P-michael-stover",
+          "P-dorrien-jones",
+          "P-chris-mcanuff",
+          "P-marissa-downie"
         ],
+        "personalCallTimes": {
+          "P-gelvina-maxime": "6:30 PM",
+          "P-james-myers": "6:30 PM",
+          "P-shanice-palmer": "6:30 PM",
+          "P-kevin-hohn": "6:30 PM",
+          "P-charla-yvonne-cornelius": "6:30 PM",
+          "P-anaia-downer": "6:30 PM",
+          "P-victorya-champagne": "6:30 PM",
+          "P-gabriela-sardinas": "6:30 PM",
+          "P-jordyn-starks": "6:30 PM",
+          "P-tyfany-adaka": "6:30 PM",
+          "P-tasha-simeon": "6:30 PM",
+          "P-jeovanie-andre": "6:30 PM",
+          "P-ashley-pierre": "6:30 PM",
+          "P-caleb-davilmar": "6:30 PM",
+          "P-marcus-mainer": "6:30 PM",
+          "P-michael-stover": "6:30 PM",
+          "P-dorrien-jones": "6:30 PM",
+          "P-chris-mcanuff": "6:30 PM",
+          "P-marissa-downie": "6:30 PM"
+        },
+        "personalCallEndTimes": {
+          "P-gelvina-maxime": "7:30 PM",
+          "P-james-myers": "7:30 PM",
+          "P-shanice-palmer": "7:30 PM",
+          "P-kevin-hohn": "7:30 PM",
+          "P-charla-yvonne-cornelius": "7:30 PM",
+          "P-anaia-downer": "7:30 PM",
+          "P-victorya-champagne": "7:30 PM",
+          "P-gabriela-sardinas": "7:30 PM",
+          "P-jordyn-starks": "7:30 PM",
+          "P-tyfany-adaka": "7:30 PM",
+          "P-tasha-simeon": "7:30 PM",
+          "P-jeovanie-andre": "7:30 PM",
+          "P-ashley-pierre": "7:30 PM",
+          "P-caleb-davilmar": "7:30 PM",
+          "P-marcus-mainer": "7:30 PM",
+          "P-michael-stover": "7:30 PM",
+          "P-dorrien-jones": "7:30 PM",
+          "P-chris-mcanuff": "7:30 PM",
+          "P-marissa-downie": "7:30 PM"
+        },
+        "calledGroups": [],
         "exactCallStatus": "READY",
         "callDataVersion": 3,
-        "work": "On-stage production rehearsal",
+        "work": "Record the spoken parts in Welcome to Nazareth (Scene 1) with Minister Mickey Platt.",
         "focus": "",
-        "prep": "Full Company, including all children, reports at 6:30 PM at the Auditorium. Auditorium stage access begins at 7:00 PM. Everyone is called through 9:30 PM. Arrive off script and ready. Bring water.",
+        "prep": "ADDED RECORDING CALL: Tuesday, December 15, 6:30–7:30 PM at The Faith Center, conducted by Minister Mickey Platt. Added due to scheduling conflicts.\n\nOnly the named actors with speaking parts in Scene 1, Welcome to Nazareth, are called. Review the current script and your spoken cues; arrive ready to record. Check in with Minister Mickey Platt for the recording room.\n\nThis is a separate recording call. Wednesday, December 16 remains the full-company Studio rehearsal, 6:30–9:30 PM.",
         "notice": "",
         "changeType": ""
       },
@@ -7318,6 +7802,42 @@
         "work": "Official show-day call; performance day",
         "focus": "",
         "prep": "Focus: SHOW DAY. FOOD WILL BE PROVIDED.  Please check the live schedule for final room and call details.",
+        "notice": "",
+        "changeType": ""
+      },
+      {
+        "id": "CHOSEN-20261214-REH",
+        "eventKey": "CHOSEN-20261214-REH",
+        "start": "2026-12-14T23:30:00.000Z",
+        "end": "2026-12-15T02:30:00.000Z",
+        "date": "December 14, 2026",
+        "dateIso": "2026-12-14",
+        "day": "Monday",
+        "dateLabel": "December 14, 2026",
+        "dayLabel": "Monday",
+        "time": "6:30 PM–9:30 PM",
+        "title": "CHOSEN Rehearsal - Full On-Stage Production Rehearsal",
+        "status": "CONFIRMED",
+        "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
+        "called": "6:30–9:30 PM — Full Company, including all children",
+        "callGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "calledPeople": [],
+        "calledPeopleIds": [],
+        "calledGroups": [
+          "Full Company",
+          "Dancers",
+          "Children/Youth"
+        ],
+        "exactCallStatus": "READY",
+        "callDataVersion": 3,
+        "work": "On-stage production rehearsal",
+        "focus": "",
+        "prep": "Full Company, including all children, reports at 6:30 PM at the Auditorium. Auditorium stage access begins at 7:00 PM. Everyone is called through 9:30 PM. Arrive off script and ready. Bring water.",
         "notice": "",
         "changeType": ""
       },
@@ -14035,11 +14555,6 @@
     ],
     "groups": [
       {
-        "id": "children-youth",
-        "name": "Children/Youth",
-        "count": 2
-      },
-      {
         "id": "crew-tech",
         "name": "Crew/Tech",
         "count": 6
@@ -14047,16 +14562,16 @@
       {
         "id": "dancers",
         "name": "Dancers",
-        "count": 8
+        "count": 6
       },
       {
         "id": "full-company",
         "name": "Full Company",
-        "count": 10
+        "count": 8
       }
     ],
     "count": 5,
-    "pastCount": 44
+    "pastCount": 45
   },
   "scripts": {
     "items": [
@@ -14424,7 +14939,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-14T22:56:06.532Z",
+    "updated": "2026-12-15T05:09:09.100Z",
     "kind": "scripts"
   },
   "music": {
@@ -14793,7 +15308,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-14T22:56:06.532Z",
+    "updated": "2026-12-15T05:09:09.101Z",
     "kind": "music"
   }
 }
