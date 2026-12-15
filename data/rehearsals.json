@@ -4215,12 +4215,10 @@
     "title": "CHOSEN Recording - Scene 1: Welcome to Nazareth",
     "location": "The Faith Center | 5555 NW 95th Ave, Sunrise, FL 33351",
     "status": "CONFIRMED",
-    "called": "6:30–7:30 PM — Scene 1 speaking actors only:\nGelvina Maxime — Nia\nJames Myers — Simon\nShanice Palmer — Merchant 1 / Merchant 2 / Gossiper 2\nKevin Hohn — Customer 1\nCharla-Yvonne Cornelius — Woman Customer 1\nAnaia Downer — Gossiper 1\nVictorya Champagne — Gossiper 3\nGabriela Sardinas — Gossiper 4\nJordyn Starks — Mary\nTyfany Adaka — Shira\nTasha Simeon — Talia\nJéovanie André — Adina\nAshley Pierre — Dafna\nCaleb Davilmar — Joseph\nMarcus Mainer — Levi\nMichael Stover — Malachi\nDorrien Jones — Caleb\nChris Mcanuff — Ezra\nMarissa Downie — Villager Woman 1",
+    "called": "6:30–7:30 PM — Actors with dialogue WITHIN THE SONG only:\nShanice Palmer — Merchant 1 / Merchant 2 / Gossiper 2\nKevin Hohn — Customer 1\nCharla-Yvonne Cornelius — Woman Customer 1\nAnaia Downer — Gossiper 1\nVictorya Champagne — Gossiper 3\nGabriela Sardinas — Gossiper 4\nJordyn Starks — Mary\nTyfany Adaka — Shira\nTasha Simeon — Talia\nJéovanie André — Adina\nAshley Pierre — Dafna\nCaleb Davilmar — Joseph\nMarcus Mainer — Levi\nMichael Stover — Malachi\nDorrien Jones — Caleb\nChris Mcanuff — Ezra\nMarissa Downie — Villager Woman 1",
     "work": "Record the spoken parts in Welcome to Nazareth (Scene 1) with Minister Mickey Platt.",
-    "prep": "ADDED RECORDING CALL: Tuesday, December 15, 6:30–7:30 PM at The Faith Center, conducted by Minister Mickey Platt. Added due to scheduling conflicts.\n\nOnly the named actors with speaking parts in Scene 1, Welcome to Nazareth, are called. Review the current script and your spoken cues; arrive ready to record. Check in with Minister Mickey Platt for the recording room.\n\nThis is a separate recording call. Wednesday, December 16 remains the full-company Studio rehearsal, 6:30–9:30 PM.",
+    "prep": "ADDED RECORDING CALL: Tuesday, December 15, 6:30–7:30 PM at The Faith Center, conducted by Minister Mickey Platt. Added due to scheduling conflicts.\n\nOnly the named actors with dialogue WITHIN THE SONG, Welcome to Nazareth, are called. Nia and Simon are NOT called for this recording; opening and closing narration are outside its scope. Review the current song dialogue and cues; arrive ready to record. Check in with Minister Mickey Platt for the recording room.\n\nWednesday, December 16 remains the full-company Studio rehearsal, 6:30–9:30 PM.",
     "calledPeople": [
-      "Gelvina Maxime",
-      "James Myers",
       "Shanice Palmer",
       "Kevin Hohn",
       "Charla-Yvonne Cornelius",
@@ -4240,8 +4238,6 @@
       "Marissa Downie"
     ],
     "calledPeopleIds": [
-      "P-gelvina-maxime",
-      "P-james-myers",
       "P-shanice-palmer",
       "P-kevin-hohn",
       "P-charla-yvonne-cornelius",
@@ -4264,8 +4260,6 @@
     "exactCallStatus": "READY",
     "callDataVersion": 3,
     "personalCallTimes": {
-      "P-gelvina-maxime": "6:30 PM",
-      "P-james-myers": "6:30 PM",
       "P-shanice-palmer": "6:30 PM",
       "P-kevin-hohn": "6:30 PM",
       "P-charla-yvonne-cornelius": "6:30 PM",
@@ -4285,8 +4279,6 @@
       "P-marissa-downie": "6:30 PM"
     },
     "personalCallEndTimes": {
-      "P-gelvina-maxime": "7:30 PM",
-      "P-james-myers": "7:30 PM",
       "P-shanice-palmer": "7:30 PM",
       "P-kevin-hohn": "7:30 PM",
       "P-charla-yvonne-cornelius": "7:30 PM",
