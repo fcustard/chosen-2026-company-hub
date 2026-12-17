@@ -4,7 +4,7 @@ import { initRehearsalAnnouncement, REHEARSAL_NOTICE_EXPIRES } from '../rehearsa
 
 // Exercise navigation persistence, blocked storage, and an open page crossing
 // dismissal time. Native dialog focus/keyboard/scroll behavior is checked in UI.
-function page({ storage = new Map(), time = '2026-12-12T14:59:59-05:00', blocked = false } = {}) {
+function page({ storage = new Map(), time = '2026-12-17T22:29:59-05:00', blocked = false } = {}) {
   const elements = [], docEvents = {}, winEvents = {};
   let clock = Date.parse(time), timer;
   class Element {
@@ -53,17 +53,17 @@ test('new notice opens once across Hub pages and can be reopened after closing',
   next.start(); assert.equal(next.elements.filter(e=>e.tag==='dialog').length,1);
 });
 
-test('3 PM Eastern cutoff removes even an already open notice and its reopen control', () => {
-  assert.equal(new Date(REHEARSAL_NOTICE_EXPIRES).toISOString(),'2026-12-12T20:00:00.000Z');
+test('10:30 PM Eastern cutoff removes even an already open notice and its reopen control', () => {
+  assert.equal(new Date(REHEARSAL_NOTICE_EXPIRES).toISOString(),'2026-12-18T03:30:00.000Z');
   const p=page(); assert.equal(p.timer.ms,1000);
-  p.tick('2026-12-12T15:00:00-05:00'); p.timer.f();
+  p.tick('2026-12-17T22:30:00-05:00'); p.timer.f();
   assert.equal(p.dialog.open,false); assert.equal(p.dialog.removed,true); assert.equal(p.banner.removed,true);
-  assert.equal(page({time:'2026-12-12T20:00:00Z'}).dialog,undefined);
+  assert.equal(page({time:'2026-12-18T03:30:00Z'}).dialog,undefined);
 });
 
 test('returning from a suspended tab or browser history enforces expiry', () => {
   for(const event of ['visibilitychange','pageshow']) {
-    const p=page(); p.tick('2026-12-12T20:01:00Z');
+    const p=page(); p.tick('2026-12-18T03:31:00Z');
     (event==='pageshow'?p.winEvents:p.docEvents)[event]();
     assert.equal(p.dialog.removed,true); assert.equal(p.banner.removed,true);
   }
@@ -73,5 +73,5 @@ test('blocked local storage still permits closing, reopening, and expiry', () =>
   const p=page({blocked:true}); assert.equal(p.dialog.open,true);
   p.dialog.querySelector('[data-notice-close]').handlers.click(); assert.equal(p.dialog.open,false);
   p.banner.querySelector('button').handlers.click(); assert.equal(p.dialog.open,true);
-  p.tick('2026-12-12T20:00:00Z'); p.timer.f(); assert.equal(p.dialog.removed,true);
+  p.tick('2026-12-18T03:30:00Z'); p.timer.f(); assert.equal(p.dialog.removed,true);
 });
