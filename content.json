@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:10:27.303Z",
+  "updated": "2026-12-17T15:26:07.652Z",
   "announcement": "",
   "links": {
     "liveSchedule": "https://script.google.com/macros/s/AKfycbyqkEKdzbK4XnoWadntdAKkQaizj1941aRB-7N4EZk_Ft1tSCFtNv09jlRQOKmNkY6u7Q/exec",
@@ -27,7 +27,7 @@
     "status": "CONFIRMED",
     "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
     "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-    "called": "6:30–9:30 PM — Children\n6:30–10:30 PM — Teens, Adults and Crew\nFull Company is called.",
+    "called": "6:30–10:30 PM — Full Company (all children, teens, adults and crew)",
     "callGroups": [
       "Full Company",
       "Dancers",
@@ -310,13 +310,13 @@
       "P-victorya-champagne": "6:30 PM"
     },
     "personalCallEndTimes": {
-      "P-alexandria-platt": "9:30 PM",
-      "P-annalise-mongeois": "9:30 PM",
-      "P-ariella-davidson": "9:30 PM",
-      "P-delvin-rogers-jr": "9:30 PM",
-      "P-gelvina-maxime": "9:30 PM",
-      "P-james-myers": "9:30 PM",
-      "P-nelcia-fosttin": "9:30 PM",
+      "P-alexandria-platt": "10:30 PM",
+      "P-annalise-mongeois": "10:30 PM",
+      "P-ariella-davidson": "10:30 PM",
+      "P-delvin-rogers-jr": "10:30 PM",
+      "P-gelvina-maxime": "10:30 PM",
+      "P-james-myers": "10:30 PM",
+      "P-nelcia-fosttin": "10:30 PM",
       "P-abi": "10:30 PM",
       "P-alicia-butler": "10:30 PM",
       "P-allania-mitchell": "10:30 PM",
@@ -374,7 +374,7 @@
     "callDataVersion": 3,
     "work": "Final room run / cue pickup; production crew check",
     "focus": "",
-    "prep": "FINAL TECHNICAL REHEARSAL — Thursday, December 17 · Auditorium\n\nBe ready to begin at 6:30 PM. Arrive early enough for check-in, costume preparation and mic fitting.\n\nCHILDREN: 6:30–9:30 PM. Parents and guardians, plan for 9:30 PM pickup and sign out with youth leadership.\nTEENS, ADULTS AND CREW: 6:30–10:30 PM.\n\nAll cast, dancers and crew are required, including lighting, audio, LED, stage, props and wardrobe. This is our final technical rehearsal and Bishop’s production preview. The additional hour is needed to ensure everything is ready for the production. Final scenic check and crew slots will be directed by stage management.\n\nCome off script with assigned shoes, proper undergarments, costume pieces and hair ready as directed. Bring water. Stay focused, keep backstage quiet, follow stage-management instructions and remain available until your scheduled release.\n\nRunning late or absent? Use Report Absence / Late on the Hub. Questions? Use Production Help.\n\nThank you for helping us bring everything together. We practice how we perform!",
+    "prep": "FINAL TECHNICAL REHEARSAL — Thursday, December 17 · Auditorium\n\nBe ready to begin at 6:30 PM. Arrive early enough for check-in, costume preparation and mic fitting.\n\nALL CHILDREN, TEENS, ADULTS AND CREW: 6:30–10:30 PM. Parents and guardians, plan for 10:30 PM pickup and sign out with youth leadership.\n\nAll cast, dancers and crew are required, including lighting, audio, LED, stage, props and wardrobe. This is our final technical rehearsal and Bishop’s production preview. The additional hour is needed to ensure everything is ready for the production. Final scenic check and crew slots will be directed by stage management.\n\nCome off script with assigned shoes, proper undergarments, costume pieces and hair ready as directed. Bring water. Stay focused, keep backstage quiet, follow stage-management instructions and remain available until your scheduled release.\n\nRunning late or absent? Use Report Absence / Late on the Hub. Questions? Use Production Help.\n\nThank you for helping us bring everything together. We practice how we perform!",
     "notice": "",
     "changeType": ""
   },
@@ -398,7 +398,7 @@
         "status": "CONFIRMED",
         "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Children\n6:30–10:30 PM — Teens, Adults and Crew\nFull Company is called.",
+        "called": "6:30–10:30 PM — Full Company (all children, teens, adults and crew)",
         "callGroups": [
           "Full Company",
           "Dancers",
@@ -681,13 +681,13 @@
           "P-victorya-champagne": "6:30 PM"
         },
         "personalCallEndTimes": {
-          "P-alexandria-platt": "9:30 PM",
-          "P-annalise-mongeois": "9:30 PM",
-          "P-ariella-davidson": "9:30 PM",
-          "P-delvin-rogers-jr": "9:30 PM",
-          "P-gelvina-maxime": "9:30 PM",
-          "P-james-myers": "9:30 PM",
-          "P-nelcia-fosttin": "9:30 PM",
+          "P-alexandria-platt": "10:30 PM",
+          "P-annalise-mongeois": "10:30 PM",
+          "P-ariella-davidson": "10:30 PM",
+          "P-delvin-rogers-jr": "10:30 PM",
+          "P-gelvina-maxime": "10:30 PM",
+          "P-james-myers": "10:30 PM",
+          "P-nelcia-fosttin": "10:30 PM",
           "P-abi": "10:30 PM",
           "P-alicia-butler": "10:30 PM",
           "P-allania-mitchell": "10:30 PM",
@@ -745,7 +745,7 @@
         "callDataVersion": 3,
         "work": "Final room run / cue pickup; production crew check",
         "focus": "",
-        "prep": "FINAL TECHNICAL REHEARSAL — Thursday, December 17 · Auditorium\n\nBe ready to begin at 6:30 PM. Arrive early enough for check-in, costume preparation and mic fitting.\n\nCHILDREN: 6:30–9:30 PM. Parents and guardians, plan for 9:30 PM pickup and sign out with youth leadership.\nTEENS, ADULTS AND CREW: 6:30–10:30 PM.\n\nAll cast, dancers and crew are required, including lighting, audio, LED, stage, props and wardrobe. This is our final technical rehearsal and Bishop’s production preview. The additional hour is needed to ensure everything is ready for the production. Final scenic check and crew slots will be directed by stage management.\n\nCome off script with assigned shoes, proper undergarments, costume pieces and hair ready as directed. Bring water. Stay focused, keep backstage quiet, follow stage-management instructions and remain available until your scheduled release.\n\nRunning late or absent? Use Report Absence / Late on the Hub. Questions? Use Production Help.\n\nThank you for helping us bring everything together. We practice how we perform!",
+        "prep": "FINAL TECHNICAL REHEARSAL — Thursday, December 17 · Auditorium\n\nBe ready to begin at 6:30 PM. Arrive early enough for check-in, costume preparation and mic fitting.\n\nALL CHILDREN, TEENS, ADULTS AND CREW: 6:30–10:30 PM. Parents and guardians, plan for 10:30 PM pickup and sign out with youth leadership.\n\nAll cast, dancers and crew are required, including lighting, audio, LED, stage, props and wardrobe. This is our final technical rehearsal and Bishop’s production preview. The additional hour is needed to ensure everything is ready for the production. Final scenic check and crew slots will be directed by stage management.\n\nCome off script with assigned shoes, proper undergarments, costume pieces and hair ready as directed. Bring water. Stay focused, keep backstage quiet, follow stage-management instructions and remain available until your scheduled release.\n\nRunning late or absent? Use Report Absence / Late on the Hub. Questions? Use Production Help.\n\nThank you for helping us bring everything together. We practice how we perform!",
         "notice": "",
         "changeType": ""
       },
@@ -1507,7 +1507,7 @@
         "status": "CONFIRMED",
         "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Children\n6:30–10:30 PM — Teens, Adults and Crew\nFull Company is called.",
+        "called": "6:30–10:30 PM — Full Company (all children, teens, adults and crew)",
         "callGroups": [
           "Full Company",
           "Dancers",
@@ -1790,13 +1790,13 @@
           "P-victorya-champagne": "6:30 PM"
         },
         "personalCallEndTimes": {
-          "P-alexandria-platt": "9:30 PM",
-          "P-annalise-mongeois": "9:30 PM",
-          "P-ariella-davidson": "9:30 PM",
-          "P-delvin-rogers-jr": "9:30 PM",
-          "P-gelvina-maxime": "9:30 PM",
-          "P-james-myers": "9:30 PM",
-          "P-nelcia-fosttin": "9:30 PM",
+          "P-alexandria-platt": "10:30 PM",
+          "P-annalise-mongeois": "10:30 PM",
+          "P-ariella-davidson": "10:30 PM",
+          "P-delvin-rogers-jr": "10:30 PM",
+          "P-gelvina-maxime": "10:30 PM",
+          "P-james-myers": "10:30 PM",
+          "P-nelcia-fosttin": "10:30 PM",
           "P-abi": "10:30 PM",
           "P-alicia-butler": "10:30 PM",
           "P-allania-mitchell": "10:30 PM",
@@ -1854,7 +1854,7 @@
         "callDataVersion": 3,
         "work": "Final room run / cue pickup; production crew check",
         "focus": "",
-        "prep": "FINAL TECHNICAL REHEARSAL — Thursday, December 17 · Auditorium\n\nBe ready to begin at 6:30 PM. Arrive early enough for check-in, costume preparation and mic fitting.\n\nCHILDREN: 6:30–9:30 PM. Parents and guardians, plan for 9:30 PM pickup and sign out with youth leadership.\nTEENS, ADULTS AND CREW: 6:30–10:30 PM.\n\nAll cast, dancers and crew are required, including lighting, audio, LED, stage, props and wardrobe. This is our final technical rehearsal and Bishop’s production preview. The additional hour is needed to ensure everything is ready for the production. Final scenic check and crew slots will be directed by stage management.\n\nCome off script with assigned shoes, proper undergarments, costume pieces and hair ready as directed. Bring water. Stay focused, keep backstage quiet, follow stage-management instructions and remain available until your scheduled release.\n\nRunning late or absent? Use Report Absence / Late on the Hub. Questions? Use Production Help.\n\nThank you for helping us bring everything together. We practice how we perform!",
+        "prep": "FINAL TECHNICAL REHEARSAL — Thursday, December 17 · Auditorium\n\nBe ready to begin at 6:30 PM. Arrive early enough for check-in, costume preparation and mic fitting.\n\nALL CHILDREN, TEENS, ADULTS AND CREW: 6:30–10:30 PM. Parents and guardians, plan for 10:30 PM pickup and sign out with youth leadership.\n\nAll cast, dancers and crew are required, including lighting, audio, LED, stage, props and wardrobe. This is our final technical rehearsal and Bishop’s production preview. The additional hour is needed to ensure everything is ready for the production. Final scenic check and crew slots will be directed by stage management.\n\nCome off script with assigned shoes, proper undergarments, costume pieces and hair ready as directed. Bring water. Stay focused, keep backstage quiet, follow stage-management instructions and remain available until your scheduled release.\n\nRunning late or absent? Use Report Absence / Late on the Hub. Questions? Use Production Help.\n\nThank you for helping us bring everything together. We practice how we perform!",
         "notice": "",
         "changeType": ""
       },
@@ -9530,7 +9530,7 @@
         "status": "CONFIRMED",
         "location": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
         "locationShort": "The Faith Center — Auditorium | 5555 NW 95th Ave, Sunrise, FL 33351",
-        "called": "6:30–9:30 PM — Children\n6:30–10:30 PM — Teens, Adults and Crew\nFull Company is called.",
+        "called": "6:30–10:30 PM — Full Company (all children, teens, adults and crew)",
         "callGroups": [
           "Full Company",
           "Dancers",
@@ -9813,13 +9813,13 @@
           "P-victorya-champagne": "6:30 PM"
         },
         "personalCallEndTimes": {
-          "P-alexandria-platt": "9:30 PM",
-          "P-annalise-mongeois": "9:30 PM",
-          "P-ariella-davidson": "9:30 PM",
-          "P-delvin-rogers-jr": "9:30 PM",
-          "P-gelvina-maxime": "9:30 PM",
-          "P-james-myers": "9:30 PM",
-          "P-nelcia-fosttin": "9:30 PM",
+          "P-alexandria-platt": "10:30 PM",
+          "P-annalise-mongeois": "10:30 PM",
+          "P-ariella-davidson": "10:30 PM",
+          "P-delvin-rogers-jr": "10:30 PM",
+          "P-gelvina-maxime": "10:30 PM",
+          "P-james-myers": "10:30 PM",
+          "P-nelcia-fosttin": "10:30 PM",
           "P-abi": "10:30 PM",
           "P-alicia-butler": "10:30 PM",
           "P-allania-mitchell": "10:30 PM",
@@ -9877,7 +9877,7 @@
         "callDataVersion": 3,
         "work": "Final room run / cue pickup; production crew check",
         "focus": "",
-        "prep": "FINAL TECHNICAL REHEARSAL — Thursday, December 17 · Auditorium\n\nBe ready to begin at 6:30 PM. Arrive early enough for check-in, costume preparation and mic fitting.\n\nCHILDREN: 6:30–9:30 PM. Parents and guardians, plan for 9:30 PM pickup and sign out with youth leadership.\nTEENS, ADULTS AND CREW: 6:30–10:30 PM.\n\nAll cast, dancers and crew are required, including lighting, audio, LED, stage, props and wardrobe. This is our final technical rehearsal and Bishop’s production preview. The additional hour is needed to ensure everything is ready for the production. Final scenic check and crew slots will be directed by stage management.\n\nCome off script with assigned shoes, proper undergarments, costume pieces and hair ready as directed. Bring water. Stay focused, keep backstage quiet, follow stage-management instructions and remain available until your scheduled release.\n\nRunning late or absent? Use Report Absence / Late on the Hub. Questions? Use Production Help.\n\nThank you for helping us bring everything together. We practice how we perform!",
+        "prep": "FINAL TECHNICAL REHEARSAL — Thursday, December 17 · Auditorium\n\nBe ready to begin at 6:30 PM. Arrive early enough for check-in, costume preparation and mic fitting.\n\nALL CHILDREN, TEENS, ADULTS AND CREW: 6:30–10:30 PM. Parents and guardians, plan for 10:30 PM pickup and sign out with youth leadership.\n\nAll cast, dancers and crew are required, including lighting, audio, LED, stage, props and wardrobe. This is our final technical rehearsal and Bishop’s production preview. The additional hour is needed to ensure everything is ready for the production. Final scenic check and crew slots will be directed by stage management.\n\nCome off script with assigned shoes, proper undergarments, costume pieces and hair ready as directed. Bring water. Stay focused, keep backstage quiet, follow stage-management instructions and remain available until your scheduled release.\n\nRunning late or absent? Use Report Absence / Late on the Hub. Questions? Use Production Help.\n\nThank you for helping us bring everything together. We practice how we perform!",
         "notice": "",
         "changeType": ""
       },
@@ -17921,7 +17921,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-17T15:10:27.309Z",
+    "updated": "2026-12-17T15:26:07.655Z",
     "kind": "scripts"
   },
   "music": {
@@ -18290,7 +18290,7 @@
       }
     ],
     "count": 12,
-    "updated": "2026-12-17T15:10:27.309Z",
+    "updated": "2026-12-17T15:26:07.655Z",
     "kind": "music"
   }
 }
