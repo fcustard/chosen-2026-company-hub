@@ -1,6 +1,6 @@
 // One company-wide notice, including visitors who land directly on My Calls.
 export const REHEARSAL_NOTICE_EXPIRES = Date.parse('2026-12-17T22:30:00-05:00');
-const SEEN_KEY = 'chosen2026-rehearsal-20261217-finaltech-v1';
+const SEEN_KEY = 'chosen2026-rehearsal-20261217-finaltech-v2';
 
 export function initRehearsalAnnouncement({ doc = document, win = window, now = () => Date.now() } = {}) {
   if (now() >= REHEARSAL_NOTICE_EXPIRES || doc.getElementById('rehearsal-announcement')) return;
@@ -23,7 +23,7 @@ export function initRehearsalAnnouncement({ doc = document, win = window, now = 
         <p>📍 <strong>The Faith Center · AUDITORIUM</strong></p>
       </div>
       <dl class="rehearsalNoticeSchedule">
-        <div><dt>Children</dt><dd><strong>6:30–9:30 PM</strong><br>Parents and guardians: plan for 9:30 PM pickup and sign out with youth leadership.</dd></div>
+        <div><dt>Children</dt><dd><strong>6:30–10:30 PM</strong><br>Parents and guardians: plan for 10:30 PM pickup and sign out with youth leadership.</dd></div>
         <div class="rehearsalNoticeDismissal"><dt>Teens, adults &amp; crew</dt><dd><strong>6:30–10:30 PM</strong></dd></div>
       </dl>
       <p>This is our <strong>final technical rehearsal and Bishop’s production preview.</strong> The extra hour is needed to ensure everything is ready for the production.</p>
@@ -42,7 +42,7 @@ export function initRehearsalAnnouncement({ doc = document, win = window, now = 
   const banner = doc.createElement('aside');
   banner.className = 'rehearsalNoticeBanner';
   banner.setAttribute('aria-label', 'Tonight’s rehearsal update');
-  banner.innerHTML = `<div><strong>Tonight · December 17 · Auditorium · Ready at 6:30 PM</strong><span>Children: release 9:30 PM · Teens, adults &amp; crew: through 10:30 PM</span></div><button class="btn" type="button" aria-haspopup="dialog" aria-controls="rehearsal-announcement">Tonight’s rehearsal update</button>`;
+  banner.innerHTML = `<div><strong>Tonight · December 17 · Auditorium · Ready at 6:30 PM</strong><span>Everyone stays until 10:30 PM, including children</span></div><button class="btn" type="button" aria-haspopup="dialog" aria-controls="rehearsal-announcement">Tonight’s rehearsal update</button>`;
   const reopen = banner.querySelector('button');
   const stylesheet = doc.createElement('link');
   stylesheet.rel = 'stylesheet';
