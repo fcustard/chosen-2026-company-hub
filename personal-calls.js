@@ -70,7 +70,17 @@ export function personalCallSummary(person, call) {
   const valueFor = values => Object.entries(values || {}).find(([id]) => samePersonId(id, person.id))?.[1] || '';
   if (call.showDay) {
     const crew = (person.groups || []).some(group => norm(group) === norm('Crew/Tech'));
-    return { report: valueFor(call.personalCallTimes) || (crew ? call.showDay.crewCall : call.showDay.companyCall),
+    const minute = value => {
+      const m = String(value || '').match(/^(\d{1,2}):(\d{2}) (AM|PM)$/);
+      return m && +m[1] >= 1 && +m[1] <= 12 && +m[2] <= 59
+        ? +m[1] % 12 * 60 + +m[2] + (m[3] === 'PM' ? 720 : 0) : NaN;
+    };
+    const override = valueFor(call.personalCallTimes);
+    // A valid explicit report wins; out-of-window stale data does not.
+    const report = minute(override) >= minute(call.showDay.crewCall) &&
+      minute(override) < minute(call.showDay.showtime)
+      ? override : crew ? call.showDay.crewCall : call.showDay.companyCall;
+    return { report,
       through: '', showtime: call.showDay.showtime, tentativeEnd: call.showDay.tentativeEnd };
   }
   const report = valueFor(call.personalCallTimes);

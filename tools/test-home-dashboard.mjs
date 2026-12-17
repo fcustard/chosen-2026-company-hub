@@ -99,6 +99,8 @@ test('show day distinguishes crew calls, company calls, and tentative show end',
   assert.equal(personalCallSummary(person, show).report, '3:00 PM');
   assert.equal(personalCallSummary({ ...person, groups: ['Crew/Tech'] }, show).report, '1:00 PM');
   assert.equal(personalCallSummary(person, show).through, '');
+  const exact = { ...show, personalCallTimes: { 'P-mary': '2:00 PM' }, personalCallEndTimes: { 'P-mary': '8:00 PM' } };
+  assert.deepEqual(personalCallSummary(person, exact), { report: '2:00 PM', through: '', showtime: '6:00 PM', tentativeEnd: '8:00 PM' });
 });
 
 test('call material uses numbered call scenes intersected with assignments and approved publication', () => {
