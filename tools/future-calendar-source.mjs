@@ -1,5 +1,5 @@
 import { parseCsv } from './wardrobe-feed.mjs';
-import { mergeCalendarRehearsals } from './calendar-merge.mjs';
+import { mergeCalendarRehearsals, approvedDressEarlyRole } from './calendar-merge.mjs';
 
 const SHEET = 'https://docs.google.com/spreadsheets/d/1-d6_f2Yw5dMG4fRCjinw3ksdJkRNbISwoVvk1yJV1ks/export?format=csv&gid=';
 const MASTER = SHEET + '2140410104&range=A%3AAA';
@@ -97,7 +97,12 @@ export function mergeFutureCalendarRows(rows, personalRows, company, published, 
     const first = clock(row[4]), last = clock(row[5]);
     const eventFirst = clock(event.start.match(/\d{1,2}:\d{2} [AP]M$/)[0]);
     const eventLast = clock(event.end.match(/\d{1,2}:\d{2} [AP]M$/)[0]);
-    if (first < eventFirst || last > eventLast || last <= first) throw new Error('Personal window outside event: ' + key);
+    const person = byId.get(id);
+    const earlyRole = approvedDressEarlyRole(event, first);
+    const crew = (person.groups || []).includes('Crew/Tech');
+    const approvedEarly = earlyRole === 'crew' ? crew :
+      earlyRole === 'cast' ? !crew && person.companyType === 'Performer' : false;
+    if ((first < eventFirst && !approvedEarly) || last > eventLast || last <= first) throw new Error('Personal window outside event: ' + key);
     if (!personal.has(key)) personal.set(key, new Map());
     if (personal.get(key).has(id)) throw new Error('Duplicate personal window: ' + key);
     personal.get(key).set(id, { name:trim(row[3]), first:trim(row[4]), last:trim(row[5]) });

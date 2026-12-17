@@ -66,3 +66,32 @@ test('Full Company personal exceptions preserve every active person and complete
   assert.equal(personalCallSummary(f.company.people[0], call).through, '8:30 PM');
   assert.equal(personalCallSummary(f.company.people[1], call).through, '9:30 PM');
 });
+
+test('approved dress rehearsal report times may precede the shared window, only for the matching role', () => {
+  const f = fixture(), r = f.rows[1];
+  const id = 'CHOSEN-20261219-REH';
+  Object.assign(r, {0:'Dec 19, 2026',9:id,10:'Dec 19, 2026 10:00 AM',11:'Dec 19, 2026 3:00 PM',
+    16:'Crew Call Time -8:30am\nCast Call Time-9:15am',23:'',24:'Full Company'});
+  f.company.people[0].groups=['Crew/Tech']; f.company.people[0].companyType='Production';
+  f.company.people[1].companyType='Performer';
+  f.personal=[personalHeader,[id,'Dec 19, 2026','P-a','A','8:30 AM','3:00 PM','READY'],
+    [id,'Dec 19, 2026','P-b','B','9:15 AM','3:00 PM','READY']];
+  // New event, no other future keys.
+  f.published=[past]; f.baseline=createCalendarBaseline(f.published);
+  const result=merge(f).rehearsals.find(e=>e.id===id);
+  assert.equal(result.start,r[10]);
+  assert.equal(result.end,r[11]);
+  assert.equal(personalCallSummary(f.company.people[0],result).report,'8:30 AM');
+  assert.equal(personalCallSummary(f.company.people[1],result).report,'9:15 AM');
+  f.personal[2][4]='8:30 AM';
+  assert.throws(()=>merge(f),/outside event/);
+  f.personal[2][4]='9:15 AM'; r[16]='No approved early times';
+  assert.throws(()=>merge(f),/outside event/);
+});
+
+test('show-day personal report overrides take precedence but end stays tentative', () => {
+  const person={id:'P-jordyn',groups:['Principals/Featured']};
+  const show={showDay:{crewCall:'1:00 PM',companyCall:'3:00 PM',showtime:'6:00 PM',tentativeEnd:'8:00 PM'},
+    personalCallTimes:{'P-jordyn':'2:00 PM'},personalCallEndTimes:{'P-jordyn':'8:00 PM'}};
+  assert.deepEqual(personalCallSummary(person,show),{report:'2:00 PM',through:'',showtime:'6:00 PM',tentativeEnd:'8:00 PM'});
+});

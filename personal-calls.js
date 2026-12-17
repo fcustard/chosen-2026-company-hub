@@ -70,7 +70,7 @@ export function personalCallSummary(person, call) {
   const valueFor = values => Object.entries(values || {}).find(([id]) => samePersonId(id, person.id))?.[1] || '';
   if (call.showDay) {
     const crew = (person.groups || []).some(group => norm(group) === norm('Crew/Tech'));
-    return { report: crew ? call.showDay.crewCall : call.showDay.companyCall,
+    return { report: valueFor(call.personalCallTimes) || (crew ? call.showDay.crewCall : call.showDay.companyCall),
       through: '', showtime: call.showDay.showtime, tentativeEnd: call.showDay.tentativeEnd };
   }
   const report = valueFor(call.personalCallTimes);

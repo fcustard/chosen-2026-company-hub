@@ -53,6 +53,20 @@ function sourceFields(record) {
   return Object.keys(record).filter(key => !SOURCE_EXCLUDED_FIELDS.has(key));
 }
 
+// Only the approved final dress call has report times before the shared
+// rehearsal window. Require the matching role-specific time in the source notes.
+export function approvedDressEarlyRole(record, minute) {
+  if (record.id !== 'CHOSEN-20261219-REH' ||
+      record.status !== 'CONFIRMED' || record.exactCallStatus !== 'READY') return '';
+  for (const match of String(record.prep || '').matchAll(/^\s*(Crew|Cast) Call Time\s*[-–:]\s*(\d{1,2}):(\d{2})\s*(am|pm)\s*$/gim)) {
+    const [, role, hour, min, period] = match;
+    if (+hour < 1 || +hour > 12 || +min > 59) continue;
+    const approved = +hour % 12 * 60 + +min + (period.toLowerCase() === 'pm' ? 720 : 0);
+    if (approved === minute) return role.toLowerCase();
+  }
+  return '';
+}
+
 function checkSourceWindows(source, before, errors) {
   const hasStart = Object.hasOwn(source, 'personalCallTimes');
   const hasEnd = Object.hasOwn(source, 'personalCallEndTimes');
@@ -98,7 +112,7 @@ function checkSourceWindows(source, before, errors) {
     const first = minutes(start[personId]);
     const last = minutes(end[personId]);
     if (!Number.isFinite(first) || !Number.isFinite(last) ||
-        first < startMinute || last > endMinute || last <= first) {
+        (first < startMinute && !approvedDressEarlyRole(source, first)) || last > endMinute || last <= first) {
       errors.push(`${id}: invalid personal report/release window for ${personId}.`);
     }
   }
