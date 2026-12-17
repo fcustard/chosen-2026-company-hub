@@ -43,6 +43,17 @@ function canonical(value, field) {
   return value ?? null;
 }
 
+export function calendarLocalBounds(record) {
+  const start = canonical(record.start, 'start');
+  const end = canonical(record.end, 'end');
+  if (typeof start !== 'string' || typeof end !== 'string' ||
+      !/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(start) ||
+      !/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(end) ||
+      start.slice(0,10) !== end.slice(0,10)) return null;
+  const minute = value => Number(value.slice(11,13)) * 60 + Number(value.slice(14,16));
+  return { start:minute(start), end:minute(end) };
+}
+
 function digest(value, field) {
   return createHash('sha256')
     .update(JSON.stringify(canonical(value, field)))

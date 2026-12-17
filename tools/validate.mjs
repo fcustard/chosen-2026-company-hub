@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { approvedDressEarlyRole, calendarLocalBounds } from './calendar-merge.mjs';
 
 const read = p => JSON.parse(fs.readFileSync(p, 'utf8'));
 
@@ -6,6 +7,8 @@ const scripts = read('data/scripts.json');
 const music = read('data/music.json');
 const rehearsals = read('data/rehearsals.json');
 const site = read('data/site.json');
+const company = read('data/company.json');
+const peopleById = new Map(company.people.map(person => [person.id, person]));
 
 const errors = [];
 
@@ -148,12 +151,24 @@ for (const r of rehearsals) {
         errors.push(`REHEARSAL ${r.id}: invalid personal end time for ${id}`);
         continue;
       }
-      const day = r.start?.split(' ').slice(0, 3).join(' ');
-      const start = new Date(`${day} ${arrival}`);
-      const end = new Date(`${day} ${departure}`);
+      const minute = value => {
+        const m = String(value || '').match(/^(\d{1,2}):(\d{2}) (AM|PM)$/);
+        return m && +m[1] >= 1 && +m[1] <= 12 && +m[2] <= 59
+          ? +m[1] % 12 * 60 + +m[2] + (m[3] === 'PM' ? 720 : 0) : NaN;
+      };
+      // The source uses local Sheet clocks, but Show Day uses ISO offsets.
+      // Compare both in the same local clock, not the Actions runner time zone.
+      const first = minute(arrival);
+      const last = minute(departure);
+      const bounds = calendarLocalBounds(r);
+      const role = approvedDressEarlyRole(r, first);
+      const person = peopleById.get(id);
+      const crew = (person?.groups || []).includes('Crew/Tech');
+      const approvedEarly = role === 'crew' ? crew :
+        role === 'cast' ? !crew && person?.companyType === 'Performer' : false;
       if (
-        !arrival || !Number.isFinite(start.getTime()) || !Number.isFinite(end.getTime()) ||
-        start < new Date(r.start) || end > new Date(r.end) || end <= start
+        !bounds || !Number.isFinite(first) || !Number.isFinite(last) ||
+        (first < bounds.start && !approvedEarly) || last > bounds.end || last <= first
       ) {
         errors.push(`REHEARSAL ${r.id}: personal window outside the event for ${id}`);
       }
