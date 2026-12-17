@@ -6,8 +6,8 @@
   "companyPublish": true,
   "source": "Master script Google Doc",
   "sourceDocTitle": "CHOSEN: THE STORY BEFORE THE MANGER-SCRIPT",
-  "sourceUpdated": "2026-12-17T21:38:01.133Z",
-  "contentHash": "c4775f7bc84b0984502d704940643e5af6b3377e26ed2550e8b570636cf5e10b",
+  "sourceUpdated": "2026-12-17T23:10:04.615Z",
+  "contentHash": "9bbc963a0646d68fd8fd26b2c09b6e1aed98a1c254ba6a445ba0f1ad95a1ec34",
   "publicationNote": "This scene was auto-published from the CHOSEN master script.",
   "blocks": [
     {
@@ -244,9 +244,9 @@
       "namedStyleType": "HEADING_6"
     },
     {
-      "type": "character",
-      "text": "VILLAGER WOMAN 1",
-      "namedStyleType": "HEADING_3"
+      "type": "dialogue",
+      "text": "VILLAGER WOMAN 2",
+      "namedStyleType": "NORMAL_TEXT"
     },
     {
       "type": "dialogue",
@@ -1046,9 +1046,9 @@
       "text": ""
     },
     {
-      "type": "character",
-      "text": "VILLAGER WOMAN 1",
-      "namedStyleType": "HEADING_3"
+      "type": "lyric",
+      "text": "VILLAGER WOMAN 2",
+      "namedStyleType": "TITLE"
     },
     {
       "type": "lyric",
@@ -1322,9 +1322,9 @@
       "namedStyleType": "HEADING_6"
     },
     {
-      "type": "character",
-      "text": "VILLAGER WOMAN 1",
-      "namedStyleType": "HEADING_3"
+      "type": "dialogue",
+      "text": "VILLAGER WOMAN 2",
+      "namedStyleType": "NORMAL_TEXT"
     },
     {
       "type": "dialogue",
@@ -1346,9 +1346,9 @@
       "namedStyleType": "NORMAL_TEXT"
     },
     {
-      "type": "character",
-      "text": "VILLAGER WOMAN 1",
-      "namedStyleType": "HEADING_3"
+      "type": "dialogue",
+      "text": "VILLAGER WOMAN 2",
+      "namedStyleType": "NORMAL_TEXT"
     },
     {
       "type": "dialogue",
@@ -2688,9 +2688,9 @@
       "namedStyleType": "HEADING_6"
     },
     {
-      "type": "character",
-      "text": "VILLAGER WOMAN 1",
-      "namedStyleType": "HEADING_3"
+      "type": "dialogue",
+      "text": "VILLAGER WOMAN 2",
+      "namedStyleType": "NORMAL_TEXT"
     },
     {
       "type": "dialogue",
@@ -2703,9 +2703,9 @@
       "namedStyleType": "HEADING_6"
     },
     {
-      "type": "character",
-      "text": "VILLAGER WOMAN 1",
-      "namedStyleType": "HEADING_3"
+      "type": "dialogue",
+      "text": "VILLAGER WOMAN 2",
+      "namedStyleType": "NORMAL_TEXT"
     },
     {
       "type": "dialogue",
