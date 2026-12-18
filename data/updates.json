@@ -6,8 +6,21 @@
     "published": true,
     "publishedAt": "2026-10-29T20:50:00Z",
     "expiresAt": "2026-11-13T05:00:00Z",
-    "scenes": [8],
+    "scenes": [
+      8
+    ],
     "url": "music.html#track-Still-Yours--Instrumental-",
     "linkLabel": "Open Still Yours"
+  },
+  {
+    "id": "directors-notes-20261218",
+    "title": "Director’s Notes: Final Dress & Show Day",
+    "description": "Read the notes for your role before Dec 19–20. Review backstage rules and the call-and-response guide.",
+    "published": true,
+    "publishedAt": "2026-12-18T05:00:00Z",
+    "expiresAt": "2026-12-21T05:00:00Z",
+    "scenes": [],
+    "url": "director-notes.html",
+    "linkLabel": "Read Director’s Notes"
   }
 ]
