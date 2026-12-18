@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0d1726">
   <title>Schedule | CHOSEN 2026</title>
   <link rel="stylesheet" href="styles.css?v=20261107-reminders">
-  <script defer src="app.js?v=20261220-showday1"></script>
+  <script defer src="app.js?v=20261218-weekend2"></script>
   <link rel="stylesheet" href="site-flow.css?v=20261030-flow1">
 </head>
 
@@ -21,20 +21,17 @@
 
       <button id="menuBtn" class="menu" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
 
-      <nav id="nav" aria-label="Primary"><a href="schedule.html" aria-current="page">My Calls</a><a href="scripts.html">Scripts</a><a href="music.html">Music</a><a href="practice.html">Practice</a><a href="this-week.html">This Week</a><a href="search.html">Search</a><details class="navMore"><summary>More</summary><div class="navMoreMenu"><a href="lines.html">Lines</a><a href="schedule.html?view=all">Full Schedule</a><a href="resources.html">Resources</a><a href="company.html">Company</a><a href="production.html">Production</a><a href="getting-started.html">Start Here</a></div></details></nav>
+      <nav id="nav" aria-label="Primary"><a href="schedule.html" aria-current="page">My Calls</a><a href="show-day.html">Show Day</a><a href="scripts.html">Scripts</a><a href="music.html">Music</a><a href="production.html">Production</a><a href="search.html">Search</a><details class="navMore"><summary>More</summary><div class="navMoreMenu"><a href="lines.html">Lines</a><a href="practice.html">Practice</a><a href="this-week.html">This Week</a><a href="director-notes.html">Director’s Notes</a><a href="tech-week.html">Final Dress &amp; Show Day</a><a href="schedule.html?view=all">Full Schedule</a><a href="resources.html">Resources</a><a href="company.html">Company</a><a href="getting-started.html">Start Here / Help</a></div></details></nav>
     </div>
   </header>
 
   <main>
     <section class="sub scheduleIntro">
-      <p class="ey">PUBLISHED COMPANY SCHEDULE</p>
-      <h1>Schedule</h1><p><a class="btn gold" href="show-day.html">Show Day Command Center</a></p>
-      <p>These are the published company calls. Check the Hub before you leave for rehearsal.</p>
-      <p><a class="btn gold" href="director-notes.html">Director’s Notes for my role</a></p>
+      <h1>My Calls</h1><p>Check your report time before you leave.</p>
     </section>
 
     <section class="scheduleSection">
-      <div class="scheduleHeading">
+      <div class="scheduleHeading" id="scheduleGuestHeading">
         <div>
           <p class="ey">UPCOMING</p>
           <h2>Rehearsals & Calls</h2>
@@ -45,7 +42,7 @@
       <div id="personalSchedulePanel" class="myCallsPanel" hidden>
         <div class="myCallsTop">
           <div>
-            <p class="ey">MY SCHEDULE</p>
+
             <h3 id="personalScheduleTitle">Here are your calls</h3>
             <p id="personalScheduleLead" class="myCallsLead">Showing only rehearsals you are specifically called for.</p>
           </div>
@@ -53,10 +50,8 @@
           <div class="actions">
             <button id="showMyCalls" class="btn primary" type="button">My Calls</button>
             <button id="showAllCalls" class="btn" type="button">All Calls</button>
-            <a class="textBtn" href="company.html">Change person</a>
-            <a class="textBtn" href="scripts.html">My scene scripts</a>
-            <a class="textBtn" href="lines.html">My Lines roles</a>
-            <a class="textBtn" href="music.html">Dance tracks</a>
+            <a class="textBtn" href="company.html#my-role">Change person</a>
+
           </div>
         </div>
 
@@ -80,6 +75,7 @@
 
       <p id="upcomingEmpty" class="note" hidden>No upcoming published rehearsals.</p>
       <div id="upcomingSchedule" class="scheduleList"></div>
+      <p><a href="show-day.html">Show Day plan</a> · <a href="director-notes.html">Director’s Notes for my role</a> · <a href="production.html">Production plan</a></p>
     </section>
 
     <section id="calendarSubscriptions" class="calendarTools">

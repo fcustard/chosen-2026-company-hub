@@ -1,7 +1,7 @@
 // Dancer dress-rehearsal notice, including visitors who land directly on My Calls.
 import { findPerson } from './personal-calls.js?v=20261217-earlycalls1';
 export const REHEARSAL_NOTICE_EXPIRES = Date.parse('2026-12-20T00:00:00-05:00');
-const SEEN_KEY = 'chosen2026-dancers-20261219-dress-v1';
+const SEEN_KEY = 'chosen2026-dancers-20261219-dress-v2';
 
 export function initRehearsalAnnouncement({ doc = document, win = window, now = () => Date.now(), fetcher = fetch } = {}) {
   if (now() >= REHEARSAL_NOTICE_EXPIRES || doc.getElementById('rehearsal-announcement')) return;
@@ -44,7 +44,7 @@ export function initRehearsalAnnouncement({ doc = document, win = window, now = 
   const reopen = banner.querySelector('button');
   const stylesheet = doc.createElement('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = 'rehearsal-announcement.css?v=20261219-dress1';
+  stylesheet.href = 'rehearsal-announcement.css?v=20261218-weekend2';
   doc.head.append(stylesheet);
   doc.body.append(dialog);
   const header = doc.querySelector('header');
@@ -66,12 +66,14 @@ export function initRehearsalAnnouncement({ doc = document, win = window, now = 
     win.removeEventListener('pageshow', expire);
     return true;
   };
+  let selectedDancer = '';
+  const seenKey = () => selectedDancer ? SEEN_KEY + ':' + selectedDancer : '';
   const show = () => {
     if (expire() || dialog.open) return;
     if (typeof dialog.showModal === 'function') dialog.showModal();
     else dialog.setAttribute('open', '');
     dialog.querySelector('[data-notice-close]').focus();
-    try { win.localStorage.setItem(SEEN_KEY, 'seen'); } catch (_) { /* Private browsing still gets a dismissible notice. */ }
+    try { if (seenKey()) win.localStorage.setItem(seenKey(), 'seen'); } catch (_) { /* Private browsing still gets a dismissible notice. */ }
   };
   const close = () => {
     if (typeof dialog.close === 'function') dialog.close();
@@ -79,28 +81,37 @@ export function initRehearsalAnnouncement({ doc = document, win = window, now = 
   };
   dialog.querySelectorAll('[data-notice-close]').forEach(button => button.addEventListener('click', close));
   dialog.querySelectorAll('a').forEach(link => link.addEventListener('click', close));
-  dialog.addEventListener('close', () => { if (!expired) reopen.focus(); });
+  dialog.addEventListener('close', () => { if (!expired && !banner.hidden) reopen.focus(); });
   reopen.addEventListener('click', show);
   doc.addEventListener('visibilitychange', expire);
   win.addEventListener('pageshow', expire);
   timer = win.setTimeout(expire, REHEARSAL_NOTICE_EXPIRES - now());
-  // The banner is accessible even before a name is chosen. Only a selected
-  // dancer gets the automatic pop-up, so other departments are not interrupted.
+  // Before selection, the labeled notice remains available. Once a person is
+  // selected, only dancers see it. The seen state belongs to each dancer.
   let peoplePromise;
-  let shownOnThisPage = false;
+  let revision = 0;
   async function maybeShow() {
-    if (expired || shownOnThisPage || dialog.open) return;
+    if (expire()) return;
+    const request = ++revision;
     try {
-      if (win.localStorage.getItem(SEEN_KEY) || !win.localStorage.getItem('chosen2026-person')) return;
+      const saved = win.localStorage.getItem('chosen2026-person') || '';
+      if (!saved) {
+        selectedDancer = '';
+        banner.hidden = false;
+        return;
+      }
       peoplePromise ||= fetcher('company.json', { cache: 'no-store' })
         .then(async response => response.ok ? (await response.json()).people || [] : []);
       const people = await peoplePromise;
-      const person = findPerson(people, win.localStorage.getItem('chosen2026-person'));
-      if (!expired && !shownOnThisPage && person?.groups?.includes('Dancers') && !win.localStorage.getItem(SEEN_KEY)) {
-        shownOnThisPage = true;
-        show();
-      }
-    } catch (_) { /* The banner stays usable if storage or the roster is unavailable. */ }
+      if (expire() || request !== revision) return;
+      const person = findPerson(people, saved);
+      const isDancer = person?.groups?.includes('Dancers') || person?.danceEnsemble === true;
+      selectedDancer = isDancer ? person.id : '';
+      // If the roster cannot be checked, leave the labeled notice accessible.
+      banner.hidden = !!person && !isDancer;
+      if (banner.hidden && dialog.open) close();
+      if (isDancer && !dialog.open && !win.localStorage.getItem(seenKey())) show();
+    } catch (_) { /* The labeled notice stays usable if storage is unavailable. */ }
   }
   function onNameChange(event) {
     if (event.target?.id === 'castSelect') void maybeShow();

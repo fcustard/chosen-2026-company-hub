@@ -78,17 +78,17 @@ test('blocked local storage still permits closing, reopening, and expiry', async
   p.tick('2026-12-20T05:00:00Z'); p.timer.f(); assert.equal(p.dialog.removed,true);
 });
 
-test('other departments and unselected visitors see a labeled banner without an automatic dialog', async () => {
+test('other departments hide the notice; unselected visitors can still read it', async () => {
   for (const storage of [new Map([['chosen2026-person','actor']]), new Map()]) {
     const p = await page({storage});
     assert.equal(p.dialog.open,false);
+    assert.equal(p.banner.hidden, storage.has('chosen2026-person'));
     assert.match(p.banner.innerHTML,/Dancers · Saturday, December 19/);
     assert.match(p.dialog.innerHTML,/Scene 9 to Scene 10/);
     assert.match(p.dialog.innerHTML,/Scene 10 to Scene 11/);
     assert.match(p.dialog.innerHTML,/Angel Dress/);
     assert.match(p.dialog.innerHTML,/white shoes/);
-    p.banner.querySelector('button').handlers.click();
-    assert.equal(p.dialog.open,true);
+    if (!p.banner.hidden) { p.banner.querySelector('button').handlers.click(); assert.equal(p.dialog.open,true); }
   }
 });
 test('choosing a dancer opens the notice on the home page', async () => {
@@ -97,4 +97,16 @@ test('choosing a dancer opens the notice on the home page', async () => {
   p.storage.set('chosen2026-person','P-dancer');
   await p.docEvents['chosen-person-change']();
   assert.equal(p.dialog.open,true);
+});
+
+test('changing from a dancer to another role removes the distracting banner', async () => {
+  const p=await page();
+  p.storage.set('chosen2026-person','actor');
+  await p.docEvents['chosen-person-change']();
+  assert.equal(p.banner.hidden,true);
+  assert.equal(p.dialog.open,false);
+  p.storage.set('chosen2026-person','dancer');
+  await p.docEvents['chosen-person-change']();
+  assert.equal(p.banner.hidden,false);
+  assert.equal(p.dialog.open,false);
 });

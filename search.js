@@ -58,6 +58,11 @@ function intentUrls(query) {
       /\b(call|called|arrive|arrival|report|leave|there|needed|rehearsal|time|through)\b/.test(q)) {
     urls.push('company.html#my-role');
   }
+  if (/\b(pickup|pick up|sign out|dismissal)\b/.test(q) && /\b(parent|guardian|child|children|kid|minor|show|sunday)\b/.test(q)) urls.push('show-day.html#pickup');
+  if (/\b(show day|showtime|doors open|performance day|sunday show)\b/.test(q)) urls.push('show-day.html');
+  if (/\b(recording|record|mickey)\b/.test(q)) urls.push('show-day.html#recording');
+  if (/\b(director.?s? notes|backstage rules|backstage calls|runner calls)\b/.test(q)) urls.push('director-notes.html');
+  if (/\b(run of show|cue plan|show day cues|stage management|stage manager|bow ending)\b/.test(q)) urls.push('show-day-cues.html');
   if (/\b(tech week|show day|final dress|parking|studio|pickup|pick up)\b/.test(q)) urls.push('tech-week.html');
   if (/\b(absent|absence|late|sick|miss|missing|cannot attend|cant attend|cannot come|cant come|can t come|wont make)\b/.test(q)) urls.push('absence');
   if (/\b(what.*wear|wardrobe|costume|clothing|outfit|fitting|dress code)\b/.test(q)) urls.push('production.html#wardrobe');
@@ -73,6 +78,11 @@ function intentUrls(query) {
 export function buildSearchIndex({ content = {}, scripts = [], music = [], resources = [] } = {}) {
   const entries = [
     { category: 'Help', title: 'Find my role & calls', description: 'Choose your name for your personal report and scheduled-through times.', url: 'company.html#my-role', terms: 'call time my calls cast role personal schedule when do i arrive' },
+    { category: 'Help', title: 'Show Day', description: 'Sunday, December 20: arrival times, 6:00 PM show, cleanup and family pickup.', url: 'show-day.html', terms: 'show day showtime itinerary Sunday December 20 doors dinner places' },
+    { category: 'Help', title: 'Show Day: Parent pickup', description: 'Wait for a leader to approve pickup at the front of the stage.', url: 'show-day.html#pickup', terms: 'parent pickup guardian child children minors pickup sign out dismissal Sunday' },
+    { category: 'Help', title: 'Show Day: Recording', description: 'If you missed recording, go right after Sunday church service.', url: 'show-day.html#recording', terms: 'record recording missed Mickey office second hallway Sunday church service' },
+    { category: 'Help', title: 'Director’s Notes', description: 'Rules for everyone and notes for each team, plus backstage calls.', url: 'director-notes.html', terms: 'director notes backstage rules calls response runner wardrobe props stage managers' },
+    { category: 'Production', title: 'Show Day Run & Cues', description: 'Stage manager and booth cue plan, scene transitions and bows.', url: 'show-day-cues.html', terms: 'run of show stage management stage manager cue plan scene transitions bows' },
     { category: 'Help', title: 'Tech Week & Show Day', description: 'Confirmed calls, Studio location, parking, pickup, packing, and who to contact.', url: 'tech-week.html', terms: 'tech week show day studio rehearsal final dress parking pickup pick up packing release report children sign out December' },
     { category: 'Help', title: 'This week', description: 'The next rehearsal and this week’s plan.', url: 'this-week.html', terms: 'week today next rehearsal' },
     { category: 'Help', title: 'My scene scripts', description: 'Choose your name to find your current scenes in order.', url: 'scripts.html', terms: 'my scenes scripts which scene am i in' },

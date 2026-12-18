@@ -1,11 +1,11 @@
 const primary = [
-  ['schedule.html', 'My Calls'], ['scripts.html', 'Scripts'], ['music.html', 'Music'],
-  ['practice.html', 'Practice'], ['this-week.html', 'This Week'], ['search.html', 'Search']
+  ['schedule.html', 'My Calls'], ['show-day.html', 'Show Day'], ['scripts.html', 'Scripts'], ['music.html', 'Music'],
+  ['production.html', 'Production'], ['search.html', 'Search']
 ];
 const more = [
-  ['lines.html', 'Lines'], ['schedule.html?view=all', 'Full Schedule'],
+  ['lines.html', 'Lines'], ['practice.html', 'Practice'], ['this-week.html', 'This Week'], ['director-notes.html', 'Director’s Notes'], ['tech-week.html', 'Final Dress &amp; Show Day'], ['schedule.html?view=all', 'Full Schedule'],
   ['resources.html', 'Resources'], ['company.html', 'Company'],
-  ['production.html', 'Production'], ['getting-started.html', 'Start Here']
+  ['getting-started.html', 'Start Here / Help']
 ];
 export function primaryNavigation(current = '') {
   const links = items => items.map(([href, label]) => `<a href="${href}"${href === current ? ' aria-current="page"' : ''}>${label}</a>`).join('');

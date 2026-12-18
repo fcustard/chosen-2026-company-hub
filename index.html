@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#0d1726">
   <title>Company Hub | CHOSEN 2026</title>
   <link rel="stylesheet" href="styles.css?v=20261014-homequest1">
-  <script defer src="app.js?v=20261220-showday1"></script>
-  <link rel="stylesheet" href="home-dashboard.css?v=20261213-tech2">
+  <script defer src="app.js?v=20261218-weekend2"></script>
+  <link rel="stylesheet" href="home-dashboard.css?v=20261218-weekend2">
   <link rel="stylesheet" href="search.css?v=20261005-hero">
   <link rel="stylesheet" href="site-flow.css?v=20261030-prep1">
 </head>
@@ -23,20 +23,13 @@
 
       <button id="menuBtn" class="menu" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
 
-      <nav id="nav" aria-label="Primary"><a href="schedule.html">My Calls</a><a href="scripts.html">Scripts</a><a href="music.html">Music</a><a href="practice.html">Practice</a><a href="this-week.html">This Week</a><a href="search.html">Search</a><details class="navMore"><summary>More</summary><div class="navMoreMenu"><a href="lines.html">Lines</a><a href="schedule.html?view=all">Full Schedule</a><a href="resources.html">Resources</a><a href="company.html">Company</a><a href="production.html">Production</a><a href="getting-started.html">Start Here</a></div></details></nav>
+      <nav id="nav" aria-label="Primary"><a href="schedule.html">My Calls</a><a href="show-day.html">Show Day</a><a href="scripts.html">Scripts</a><a href="music.html">Music</a><a href="production.html">Production</a><a href="search.html">Search</a><details class="navMore"><summary>More</summary><div class="navMoreMenu"><a href="lines.html">Lines</a><a href="practice.html">Practice</a><a href="this-week.html">This Week</a><a href="director-notes.html">Director’s Notes</a><a href="tech-week.html">Final Dress &amp; Show Day</a><a href="schedule.html?view=all">Full Schedule</a><a href="resources.html">Resources</a><a href="company.html">Company</a><a href="getting-started.html">Start Here / Help</a></div></details></nav>
     </div>
   </header>
 
   <main>
     <section class="hero homeHero" aria-labelledby="homeTitle">
       <div class="hero-grid">
-        <nav class="homeQuickActions" aria-label="Show week essentials">
-          <a class="btn gold" href="show-day.html">Show Day Command Center</a>
-          <a class="btn gold" href="schedule.html">My Calls</a>
-          <a class="btn" href="tech-week.html">Tech Week &amp; Show Day</a>
-          <a class="btn" href="director-notes.html">Director’s Notes</a>
-          <a class="btn" data-link="absence" href="company.html#help">Report Absence / Late</a>
-        </nav>
         <div class="homeIntro">
           <p class="k">CHOSEN · THE STORY BEFORE THE MANGER</p>
           <p id="homeWelcome" class="homeWelcome" hidden></p>
@@ -55,7 +48,7 @@
             </div>
           </div>
           <p class="homeStartLink"><a href="getting-started.html">New to CHOSEN? Start here →</a></p>
-          <p class="hubTrust">Official company information · <a href="company.html#my-role">Open My Calls in Company</a></p>
+
           <div id="announcement" class="announce" hidden></div>
         </div>
         <div id="my-next-call" class="next homePersonalCall" tabindex="-1" aria-labelledby="homeCallTitle" aria-live="polite" aria-atomic="true">
@@ -67,7 +60,13 @@
       </div>
     </section>
 
-    <section id="homeShowDay" class="homeUpdates" aria-label="Your show day" hidden></section>
+    <section id="homeShowDay" class="homeUpdates homeShowCard" aria-label="Your show day" hidden></section>
+    <section class="homeWeekendLinks" aria-label="Show weekend essentials">
+      <a href="director-notes.html"><strong>Director’s Notes</strong><span>Read the notes for your role.</span></a>
+      <a href="tech-week.html"><strong>Final Dress &amp; Show Day</strong><span>What to bring, where to go and family pickup.</span></a>
+      <a href="show-day-cues.html"><strong>Show Day Run &amp; Cues</strong><span>For stage management and crew.</span></a>
+      <a data-link="absence" href="company.html#help"><strong>Report Absence / Late</strong><span>Tell us as soon as you know.</span></a>
+    </section>
     <section id="homeUpdates" class="homeUpdates" aria-label="Published updates" hidden></section>
 
     <section id="homePreparation" class="homePreparation" aria-labelledby="homePreparationTitle">
@@ -102,7 +101,7 @@
     <section>
       <div class="head">
         <p class="ey">HELP & ESSENTIALS</p>
-        <h2>Find support quickly.</h2>
+        <h2>Help &amp; resources</h2>
       </div>
 
       <div class="util homeHelp">

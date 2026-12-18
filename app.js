@@ -386,7 +386,7 @@ function getNextPublishedRehearsal(rehearsals, now = new Date()) {
 
 document.addEventListener('DOMContentLoaded', async () => {
   // Run independently of content loading so rehearsal notices appear first.
-  void import('./rehearsal-announcement.js?v=20261219-dress1')
+  void import('./rehearsal-announcement.js?v=20261218-weekend2')
     .then(({ initRehearsalAnnouncement }) => initRehearsalAnnouncement())
     .catch(error => console.error('Unable to load rehearsal announcement.', error));
   const m = document.querySelector('#menuBtn');
@@ -457,7 +457,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (document.body.dataset.page === 'home') {
     document.addEventListener('chosen-person-change', () => void renderHomeQuest(d));
     try {
-      const { initHomeDashboard } = await import('./home-dashboard.js?v=20261220-showday1');
+      const { initHomeDashboard } = await import('./home-dashboard.js?v=20261218-weekend2');
       await initHomeDashboard(d);
     } catch (error) {
       console.error('Unable to load the personal rehearsal plan.', error);
@@ -1388,6 +1388,7 @@ document.addEventListener('DOMContentLoaded', async () => {
               ${showDay ? `<div class="callout"><p><a href="show-day.html"><strong>Show Day Command Center</strong></a></p>${personalView && person && showDay.recordingPeopleIds?.some(id => samePersonId(id, person.id)) ? `<p><strong>Your recording:</strong> ${esc(showDay.recordingWhen)}. Go to ${esc(showDay.recordingLocation)}.</p>` : ""}<p>Adults: help clean up after pictures. Minors: wait for approval. Parents: pick up at the front of the stage after release.</p></div>` : ""}
               <div class="groupTags">
                 ${normalizeGroupList(x.callGroups)
+                  .filter(g => !personalView || !person || g === "Full Company" || (person.groups || []).includes(g))
                   .map(
                     g =>
                       `<span>${esc(g)}</span>`
@@ -1521,6 +1522,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 
     function renderPersonalControls() {
+      const guestHeading=document.querySelector("#scheduleGuestHeading");
+      if (guestHeading) guestHeading.hidden=!!person;
       if (!person) {
         if (personalPanel) {
           personalPanel.hidden = true;

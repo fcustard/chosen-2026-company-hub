@@ -34,7 +34,8 @@ document.addEventListener('DOMContentLoaded',async()=>{
     if(!p){result.hidden=true;return}
     localStorage.setItem(CHOSEN_PERSON_KEY,p.id);
 
-    const cards=[
+    const crew=p.companyType==='Production';
+    const cards=crew ? [] : [
       `<div><small>MY SCENES</small><strong>${cEsc((p.scenes||[]).join(', '))}</strong></div>`
     ];
     if(p.understudy) cards.push(`<div><small>UNDERSTUDY</small><strong>${cEsc(p.understudy)}</strong></div>`);
@@ -47,12 +48,11 @@ document.addEventListener('DOMContentLoaded',async()=>{
       <div class="savedPersonTop"><span class="savedBadge">REMEMBERED ON THIS DEVICE</span><button id="forgetPerson" class="textBtn" type="button">Change person</button></div>
       <h3>Hi, ${cEsc(p.name.split(/\s+/)[0])}.</h3>
       <div class="roleTitle">${cEsc(p.roles)}</div>
-      <div class="roleMeta${cards.length===1?' single':''}">${cards.join('')}</div>
+      ${cards.length ? `<div class="roleMeta${cards.length===1?' single':''}">${cards.join('')}</div>` : ""}
       ${report ? `<div class="callout"><h4>Sunday, Dec 20</h4><p><strong>Your report: ${cEsc(report)}</strong> · Show: 6:00 PM</p>${recording ? `<p><strong>Your recording:</strong> ${cEsc(show.showDay.recordingWhen)}. Go to ${cEsc(show.showDay.recordingLocation)}.</p>` : ""}<p><a href="show-day.html">Read the full show day plan</a></p></div>` : ""}
       <div class="roleActions">
         <a class="btn primary" href="schedule.html">My Calls</a>
-        <a class="btn" href="scripts.html">My scene scripts</a>
-        <a class="btn" href="lines.html">My Lines roles</a>
+        ${crew ? '<a class="btn" href="production.html">Production plan</a><a class="btn" href="director-notes.html">Director’s Notes</a>' : '<a class="btn" href="scripts.html">My scene scripts</a><a class="btn" href="lines.html">My Lines roles</a>'}
         ${p.danceEnsemble ? '<a class="btn" href="music.html">Dance rehearsal tracks</a>' : ''}
       </div>`;
     result.hidden=false;

@@ -1,14 +1,13 @@
 #!/usr/bin/env node
 /**
- * Build the public cast roster consumed by company.html.
+ * Build the company call selector consumed by Home, Company and My Calls.
  *
  * data/company.json is the canonical, automation-synced company feed. The
- * browser-facing roster intentionally contains performers only; production
- * assignments remain available in data/company.json for Hub automation.
+ * browser-facing roster includes active performers and production members with
+ * published calls. Do not copy contact information or private notes.
  *
- * Existing public profiles are preserved verbatim when their person remains a
- * performer. This keeps actor-facing role labels stable while still adding new
- * performers and removing people who have explicitly moved out of the cast.
+ * Existing role labels remain stable for active members. Refresh call groups from
+ * the approved source and include production members without inventing cast roles.
  */
 import fs from 'node:fs/promises';
 
@@ -52,6 +51,7 @@ const danceScenesFor = person => [...new Set((person?.assignments || [])
   .filter(assignment => assignment.type === 'Dance Ensemble')
   .flatMap(assignment => String(assignment.scope || '').match(/\b\d{1,2}\b/g) || [])
   .map(Number))].sort((a, b) => a - b);
+const eligible = person => ["performer", "production"].includes(String(person.companyType || "").trim().toLowerCase()) && String(person.reviewStatus || "").toUpperCase() === "READY";
 const sourceById = new Map(source.people.map(person => [normalizeId(person.id), person]));
 const sourceByName = new Map(source.people.map(person => [normalizedName(person.name), person]));
 // A former public listing for the same performer. Keep the old device ID as
@@ -81,14 +81,15 @@ for (const current of existing.people) {
   const person = sourceById.get(currentId) || sourceByName.get(normalizedName(current.name));
 
   // Preserve unmatched legacy profiles. Remove a profile only when the
-  // canonical record explicitly says the person is no longer a performer.
-  if (person && String(person.companyType || '').trim().toLowerCase() !== 'performer') continue;
+  // canonical record explicitly says the person is no longer ready for publication.
+  if (person && !eligible(person)) continue;
 
   const legacyIds = aliasesFor(currentId);
   const { danceScenes: _oldDanceScenes, ...stableProfile } = current;
   const dancer = person ? person.danceEnsemble === true : current.danceEnsemble;
   people.push({
     ...stableProfile,
+    ...(person ? { companyType: person.companyType, groups: person.groups || [] } : {}),
     danceEnsemble: dancer,
     ...(person && dancer ? { danceScenes: danceScenesFor(person) } : {}),
     ...(legacyIds.length ? { legacyIds } : {}),
@@ -97,7 +98,7 @@ for (const current of existing.people) {
 }
 
 for (const person of source.people) {
-  if (String(person.companyType || '').trim().toLowerCase() !== 'performer') continue;
+  if (!eligible(person)) continue;
   const id = normalizeId(person.id);
   if (includedIds.has(id) || people.some(current => normalizedName(current.name) === normalizedName(person.name))) continue;
   if (!calledIds.has(id) && !calledNames.has(normalizedName(person.name))) continue;
@@ -105,6 +106,7 @@ for (const person of source.people) {
   people.push({
     id,
     name: String(person.name || '').trim(),
+    companyType: person.companyType,
     ...(aliasesFor(id).length ? { legacyIds: aliasesFor(id) } : {}),
     roles: String(person.roles || person.primaryAssignment || '').trim(),
     scenes: normalizeScenes(person.scenes),
@@ -118,13 +120,13 @@ for (const person of source.people) {
 people.sort((a, b) => a.name.localeCompare(b.name));
 
 if (source.people.length && !people.length) {
-  throw new Error('Refusing to publish an empty performer roster from non-empty company data.');
+  throw new Error('Refusing to publish an empty company roster from non-empty company data.');
 }
 
 const ids = new Set();
 for (const person of people) {
-  if (!person.id || !person.name) throw new Error('Published performer is missing an id or name.');
-  if (ids.has(person.id)) throw new Error(`Duplicate public performer id: ${person.id}`);
+  if (!person.id || !person.name) throw new Error('Published person is missing an id or name.');
+  if (ids.has(person.id)) throw new Error(`Duplicate public person id: ${person.id}`);
   ids.add(person.id);
 }
 
@@ -136,4 +138,4 @@ const publicRoster = {
 
 await fs.writeFile(JSON_OUTPUT, `${JSON.stringify(publicRoster, null, 2)}\n`, 'utf8');
 
-console.log(`Public company roster built: ${people.length} performers.`);
+console.log(`Company call roster built: ${people.length} people.`);

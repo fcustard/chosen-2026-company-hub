@@ -35,3 +35,5 @@
   .rehearsalNoticeSchedule > div { grid-template-columns: 1fr; }
   .rehearsalNoticeActions .btn { flex: 1 1 100%; }
 }
+
+.rehearsalNoticeBanner[hidden]{display:none!important}

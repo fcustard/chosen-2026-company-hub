@@ -3,6 +3,19 @@
   "source": "CHOSEN 2026 Company Roster",
   "people": [
     {
+      "id": "abi",
+      "name": "Abi",
+      "companyType": "Production",
+      "roles": "Wardrobe Props (Day of Show)",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Wardrobe / Props",
+        "Crew/Tech"
+      ]
+    },
+    {
       "id": "alexandria-platt",
       "name": "Alexandria Platt",
       "roles": "DANCER / ENSEMBLE",
@@ -19,10 +32,24 @@
         "Ensemble",
         "Children/Youth"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
         12
+      ]
+    },
+    {
+      "id": "alicia-butler",
+      "name": "Alicia Butler",
+      "companyType": "Production",
+      "roles": "Costumes",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Wardrobe",
+        "Crew/Tech"
       ]
     },
     {
@@ -41,6 +68,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -64,6 +92,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -88,10 +117,24 @@
         "Ensemble",
         "Principals/Featured"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
         12
+      ]
+    },
+    {
+      "id": "andre-sartin",
+      "name": "Andre Sartin",
+      "companyType": "Production",
+      "roles": "Stage Hand/ Acting Coach/Media",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Media",
+        "Crew/Tech"
       ]
     },
     {
@@ -111,6 +154,7 @@
         "Ensemble",
         "Children/Youth"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -135,6 +179,7 @@
         "Ensemble",
         "Children/Youth"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -158,6 +203,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -180,7 +226,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "aubrie-lewis",
@@ -199,6 +246,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -220,6 +268,20 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
+      ],
+      "companyType": "Performer"
+    },
+    {
+      "id": "blaise",
+      "name": "Blaise",
+      "companyType": "Production",
+      "roles": "Back Stage Crew, Props",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Stagehands",
+        "Crew/Tech"
       ]
     },
     {
@@ -242,7 +304,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "caris-hunte",
@@ -261,6 +324,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -284,6 +348,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -303,7 +368,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "charla-yvonne-cornelius",
@@ -318,7 +384,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "chris-mcanuff",
@@ -336,6 +403,20 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
+      ],
+      "companyType": "Performer"
+    },
+    {
+      "id": "clifton-mcclenney",
+      "name": "Clifton MCclenney",
+      "companyType": "Production",
+      "roles": "Sound and microphones, Lighting, Setup and cleanup",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Stagehands",
+        "Crew/Tech"
       ]
     },
     {
@@ -355,6 +436,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -375,9 +457,9 @@
       "groups": [
         "Dancers",
         "Ensemble",
-        "Children/Youth",
-        "Principals/Featured"
+        "Children/Youth"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -400,7 +482,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "edison-browne",
@@ -415,6 +498,20 @@
       "groups": [
         "Ensemble",
         "Principals/Featured"
+      ],
+      "companyType": "Performer"
+    },
+    {
+      "id": "etta-wright",
+      "name": "Etta Wright",
+      "companyType": "Production",
+      "roles": "Back Stage Costumes, Props",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Wardrobe",
+        "Crew/Tech"
       ]
     },
     {
@@ -431,8 +528,10 @@
       "understudy": null,
       "danceEnsemble": false,
       "groups": [
+        "Ensemble",
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "gabriela-sardinas",
@@ -451,7 +550,8 @@
       "groups": [
         "Ensemble",
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "gabriella-fearon",
@@ -470,6 +570,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -493,6 +594,7 @@
         "Children/Youth",
         "Principals/Featured"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -516,6 +618,7 @@
         "Children/Youth",
         "Principals/Featured"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -537,7 +640,8 @@
       "groups": [
         "Ensemble",
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "jeovanie-andre",
@@ -554,7 +658,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "jordyn-starks",
@@ -577,6 +682,20 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
+      ],
+      "companyType": "Performer"
+    },
+    {
+      "id": "kaela-moses",
+      "name": "Kaela Moses",
+      "companyType": "Production",
+      "roles": "Administration/Floater",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Administration",
+        "Crew/Tech"
       ]
     },
     {
@@ -595,6 +714,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -614,7 +734,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "kourtney-ann-palmer",
@@ -633,6 +754,7 @@
         "Dancers",
         "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -655,6 +777,20 @@
       "groups": [
         "Ensemble",
         "Principals/Featured"
+      ],
+      "companyType": "Performer"
+    },
+    {
+      "id": "lounise-blaise",
+      "name": "Lounise Blaise",
+      "companyType": "Production",
+      "roles": "Administration",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Administration",
+        "Crew/Tech"
       ]
     },
     {
@@ -673,7 +809,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "marissa-downie",
@@ -689,8 +826,10 @@
       "understudy": null,
       "danceEnsemble": true,
       "groups": [
-        "Dancers"
+        "Dancers",
+        "Ensemble"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
@@ -713,7 +852,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "moenike-custard",
@@ -732,10 +872,24 @@
         "Ensemble",
         "Principals/Featured"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
         12
+      ]
+    },
+    {
+      "id": "natasha-thomas",
+      "name": "Natasha Thomas",
+      "companyType": "Production",
+      "roles": "Costumes",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Wardrobe",
+        "Crew/Tech"
       ]
     },
     {
@@ -755,10 +909,37 @@
         "Ensemble",
         "Children/Youth"
       ],
+      "companyType": "Performer",
       "danceScenes": [
         1,
         9,
         12
+      ]
+    },
+    {
+      "id": "nigel-adaka",
+      "name": "Nigel Adaka",
+      "companyType": "Production",
+      "roles": "Pictures/ Videos",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Media",
+        "Crew/Tech"
+      ]
+    },
+    {
+      "id": "sanaa",
+      "name": "Sanaa",
+      "companyType": "Production",
+      "roles": "Film, Edit",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Media",
+        "Crew/Tech"
       ]
     },
     {
@@ -777,6 +958,33 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
+      ],
+      "companyType": "Performer"
+    },
+    {
+      "id": "shavonne-adaka",
+      "name": "Shavonne Adaka",
+      "companyType": "Production",
+      "roles": "Wardrobe Props (Day of Show)",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Wardrobe / Props",
+        "Crew/Tech"
+      ]
+    },
+    {
+      "id": "sheen-jospeh",
+      "name": "Sheen Jospeh",
+      "companyType": "Production",
+      "roles": "Building Sets",
+      "scenes": [],
+      "understudy": null,
+      "danceEnsemble": false,
+      "groups": [
+        "Scenic",
+        "Crew/Tech"
       ]
     },
     {
@@ -793,7 +1001,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "tyfany-adaka",
@@ -812,7 +1021,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     },
     {
       "id": "victorya-champagne",
@@ -829,7 +1039,8 @@
       "danceEnsemble": false,
       "groups": [
         "Principals/Featured"
-      ]
+      ],
+      "companyType": "Performer"
     }
   ]
 }

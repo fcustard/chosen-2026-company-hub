@@ -68,7 +68,9 @@ export function relevantUpdates(updates, person, now = new Date()) {
   return (Array.isArray(updates) ? updates : []).filter(update =>
     update.published === true && Date.parse(update.publishedAt) <= now.getTime() &&
     Date.parse(update.expiresAt) > now.getTime() &&
-    (!update.scenes?.length || person && update.scenes.some(scene => scenes.has(Number(scene)))))
+    (!update.scenes?.length || person && update.scenes.some(scene => scenes.has(Number(scene)))) &&
+    (!update.groups?.length || person && update.groups.some(group => person.groups?.includes(group))) &&
+    (!update.peopleIds?.length || person && update.peopleIds.some(id => samePersonId(id, person.id))))
     .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)).slice(0, 3);
 }
 
@@ -114,7 +116,7 @@ export async function initHomeDashboard(content, { root = document, fetcher = fe
     const detailUrl = 'schedule.html#' + callAnchor(call);
     const scriptLinks = prep.scripts.map(item => `<li><a href="${esc(item.readUrl)}">Scene ${Number(item.scene)}: ${esc(item.title || item.name)}</a></li>`).join('');
     const musicLinks = prep.music.map(item => `<li><a href="music.html#track-${esc(String(item.title || item.name || '').replace(/[^a-zA-Z0-9_-]/g, '-'))}">${esc(item.title || item.name)}</a></li>`).join('');
-    preparation.innerHTML = `<p class="ey">PREPARE FOR YOUR NEXT CALL</p><h2 id="homePreparationTitle">Your rehearsal plan.</h2>
+    preparation.innerHTML = `<p class="ey">PREPARE FOR YOUR NEXT CALL</p><h2 id="homePreparationTitle">Get ready for your call.</h2>
       <p>Your preparation helps us tell this story clearly.</p>
       <p>${prep.callSpecific ? 'Your assigned scenes within this call' : 'Your assigned scenes'}${prep.scenes.length ? ': ' + prep.scenes.join(', ') + '.' : ': follow the instructions below.'}
       ${!prep.callSpecific && prep.scenes.length ? 'This call does not name specific scenes; use its preparation notes to guide your practice.' : ''}</p>
@@ -155,7 +157,7 @@ export async function initHomeDashboard(content, { root = document, fetcher = fe
       welcome.textContent = selected ? `Welcome back, ${selected.name.split(/\s+/)[0]}.` : '';
     }
     const heading = root.querySelector('#homeTitle');
-    if (heading) heading.innerHTML = selected ? 'Your rehearsal plan.' : 'Chosen by God.<br>Ready to serve.';
+    if (heading) heading.innerHTML = selected ? 'Your next call' : 'Chosen by God.<br>Ready to serve.';
     const updatePanel = root.querySelector('#homeUpdates');
     if (updatePanel) {
       const visible = relevantUpdates(updates, selected, clock());
@@ -167,12 +169,12 @@ export async function initHomeDashboard(content, { root = document, fetcher = fe
       const show = (content.schedule?.rehearsals || []).find(x => x.eventKey === 'CHOSEN-20261220-SHOW');
       showPanel.hidden = !show || new Date(show.end) < clock();
       if (!showPanel.hidden) {
-        const time = selected ? personalCallSummary(selected, show).report : '';
+        const time = selected && personMatchesCall(selected, show) ? personalCallSummary(selected, show).report : '';
         const recording = selected && show.showDay?.recordingPeopleIds?.some(id => samePersonId(id, selected.id));
-        showPanel.innerHTML = '<h2>Sunday, Dec 20 · Show Day</h2>' +
-          (time ? '<p><strong>Your report: ' + esc(time) + '</strong></p>' : '<p>Choose your name to see your report time.</p>') +
+        showPanel.innerHTML = '<p class="showCardDate">SUNDAY · DECEMBER 20</p><h2>Show Day</h2><p class="showCardTime">6:00 PM</p><p>The Faith Center Auditorium</p>' +
+          (time ? '<p><strong>Your report: ' + esc(time) + '</strong></p>' : selected ? '<p>Check My Calls for your report time.</p>' : '<p>Choose your name to see your report time.</p>') +
           (recording ? '<p><strong>Your recording:</strong> ' + esc(show.showDay.recordingWhen) + '. Go to ' + esc(show.showDay.recordingLocation) + '.</p>' : '') +
-          '<p><strong>6:00 PM show</strong> · The Faith Center Auditorium</p><p><a class="btn gold" href="show-day.html">Show Day Command Center</a></p>';
+          '<p><a class="btn gold" href="show-day.html">View show day plan</a></p>';
       }
     }
     change.hidden = !selected;
@@ -209,7 +211,7 @@ export async function initHomeDashboard(content, { root = document, fetcher = fe
         ${call.work || call.focus ? `<p><strong>Focus:</strong> ${paragraphs(call.work || call.focus)}</p>` : ''}
         ${call.prep ? `<p><strong>Prepare:</strong> ${paragraphs(call.prep)}</p>` : ''}</details>
         ${call.notice ? `<p class="homeCallNotice"><strong>Important:</strong> ${paragraphs(call.notice)}</p>` : ''}
-        <a class="homeDetailLink" href="${esc(url)}">View full call details →</a>
+        <a class="btn primary homeCallAction" href="${esc(url)}">View My Calls</a>
         <p class="homeCallReminder">Check again before you leave home.</p>`;
     }
     renderPreparation(call);

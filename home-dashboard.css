@@ -67,3 +67,32 @@ body[data-page="home"] main>section:not(.homeHero){width:calc(100% - 36px);max-w
 @media(max-width:850px){.homePrepSteps{grid-template-columns:1fr}.homePreparation{padding:22px}.homeHero .hero-grid{gap:24px;grid-template-columns:1fr}}
 @media(max-width:650px){.homeHero{padding-top:28px}.homeHero h1{font-size:2.3rem}.homePersonPicker select{max-width:none}.homePickerActions .btn{width:100%}.homePersonalCall{padding:20px}.homePersonalCall h2{font-size:1.7rem}.homeCallFacts{grid-template-columns:1fr}.homePractice .homeQuest{display:block}.homePractice .homeQuest .btn{width:100%;margin-top:18px}.homePreparation{padding:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Show weekend: one column, high-priority information first. */
+body[data-page="home"] main>section:not(.homeHero){max-width:760px}
+body[data-page="home"] .homeHero .hero-grid{max-width:760px;grid-template-columns:minmax(0,1fr);gap:18px}
+body[data-page="home"] .homeHero .homeIntro{grid-row:1}
+body[data-page="home"] .homeHero .homePersonalCall{grid-row:2}
+body[data-page="home"] .homeHero{padding-top:20px;padding-bottom:22px}
+body[data-page="home"].hasPerson .homeHero h1{display:none}
+body[data-page="home"] .homePersonPicker{margin-top:10px}
+body[data-page="home"].hasPerson #homeCallButton,
+body[data-page="home"].hasPerson #homeChangePerson{display:none}
+body[data-page="home"] .homePickerActions{margin-bottom:0}
+body[data-page="home"] .homeIntro .homeStartLink{margin:10px 0 0}
+body[data-page="home"].hasPerson .homeIntro .homeStartLink{display:none}
+body[data-page="home"] .homeCallFacts{grid-template-columns:1fr}
+body[data-page="home"] .homeCallFacts dd{font-size:1.65rem}
+body[data-page="home"] .homeCallFacts .homeWhere dd{font-size:1rem}
+body[data-page="home"] .homeCallAction{display:flex;justify-content:center;min-height:48px}
+.homeShowCard{background:#0d1726;color:#fffdf8;border-radius:16px;padding:24px;margin-top:18px;margin-bottom:18px}
+.homeShowCard[hidden]{display:none}
+.homeShowCard h2{color:#fffdf8;margin:5px 0}
+.homeShowCard .showCardDate{font-size:.85rem;font-weight:800;color:#d9ae57}
+.homeShowCard .showCardTime{font:700 2.4rem/1.1 Georgia,serif;color:#d9ae57;margin:8px 0}
+.homeShowCard .btn.gold{display:flex;justify-content:center;min-height:48px}
+.homeWeekendLinks{display:grid;gap:8px;margin:18px auto}
+.homeWeekendLinks a{display:flex;flex-direction:column;gap:4px;background:#fffdf8;border:1px solid #ddd7ca;border-radius:12px;padding:15px 18px;text-decoration:none;min-height:50px}
+.homeWeekendLinks a:hover,.homeWeekendLinks a:focus-visible{border-color:#99702a}
+.homeWeekendLinks a span{font-size:.95rem;color:#526075}
+body[data-page="home"] .homePrepSteps,body[data-page="home"] .hubUpdates,body[data-page="home"] .util.homeHelp{grid-template-columns:1fr}
