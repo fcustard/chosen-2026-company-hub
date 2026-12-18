@@ -1,8 +1,9 @@
-// One company-wide notice, including visitors who land directly on My Calls.
-export const REHEARSAL_NOTICE_EXPIRES = Date.parse('2026-12-17T22:30:00-05:00');
-const SEEN_KEY = 'chosen2026-rehearsal-20261217-finaltech-v2';
+// Dancer dress-rehearsal notice, including visitors who land directly on My Calls.
+import { findPerson } from './personal-calls.js?v=20261217-earlycalls1';
+export const REHEARSAL_NOTICE_EXPIRES = Date.parse('2026-12-20T00:00:00-05:00');
+const SEEN_KEY = 'chosen2026-dancers-20261219-dress-v1';
 
-export function initRehearsalAnnouncement({ doc = document, win = window, now = () => Date.now() } = {}) {
+export function initRehearsalAnnouncement({ doc = document, win = window, now = () => Date.now(), fetcher = fetch } = {}) {
   if (now() >= REHEARSAL_NOTICE_EXPIRES || doc.getElementById('rehearsal-announcement')) return;
 
   const dialog = doc.createElement('dialog');
@@ -12,26 +13,23 @@ export function initRehearsalAnnouncement({ doc = document, win = window, now = 
   dialog.setAttribute('aria-describedby', 'rehearsal-notice-summary');
   dialog.innerHTML = `
     <div class="rehearsalNoticeHeader">
-      <div><p class="rehearsalNoticeEyebrow">CHOSEN FAMILY · THURSDAY, DECEMBER 17</p>
-        <h2 id="rehearsal-notice-title">Tonight: final technical rehearsal</h2></div>
+      <div><p class="rehearsalNoticeEyebrow">DANCERS · SATURDAY, DECEMBER 19</p>
+        <h2 id="rehearsal-notice-title">Dress rehearsal: What to wear</h2></div>
       <button type="button" class="rehearsalNoticeClose" data-notice-close aria-label="Close announcement">Close</button>
     </div>
     <div class="rehearsalNoticeBody" tabindex="0" role="region" aria-label="Rehearsal announcement details">
-      <p id="rehearsal-notice-summary">All cast, dancers and crew are required tonight, including lighting, audio, LED, stage, props and wardrobe.</p>
       <div class="rehearsalNoticeFacts">
-        <p>⏰ <strong>Be ready to begin at 6:30 PM.</strong><br>Arrive early enough for check-in, costume preparation and mic fitting.</p>
-        <p>📍 <strong>The Faith Center · AUDITORIUM</strong></p>
+        <p id="rehearsal-notice-summary"><strong>All dancers:</strong> Come dressed in <strong>ALL FITTED BLACK (LEGGINGS, NOT SHORTS).</strong></p>
+        <p>Put on your <strong>headpieces</strong> and <strong>black jazz shoes</strong> as soon as you arrive.</p>
       </div>
-      <dl class="rehearsalNoticeSchedule">
-        <div><dt>Children</dt><dd><strong>6:30–10:30 PM</strong><br>Parents and guardians: plan for 10:30 PM pickup and sign out with youth leadership.</dd></div>
-        <div class="rehearsalNoticeDismissal"><dt>Teens, adults &amp; crew</dt><dd><strong>6:30–10:30 PM</strong></dd></div>
-      </dl>
-      <p>This is our <strong>final technical rehearsal and Bishop’s production preview.</strong> The extra hour is needed to ensure everything is ready for the production.</p>
-      <p><strong>Come prepared:</strong> off script, with assigned shoes, proper undergarments, costume pieces and hair ready as directed. Bring water.</p>
-      <p><strong>Stay focused:</strong> keep backstage quiet, follow stage-management instructions and remain available until your scheduled release.</p>
-      <p>Running late or absent? Use <a href="company.html#help">Report Absence / Late</a>. For questions, use <strong>Production Help</strong> on the Hub.</p>
-      <p>Thank you for helping us bring everything together! 🙏🏽</p>
-      <p class="rehearsalNoticeMotto">“We practice how we perform!”</p>
+      <h3>Travelers &amp; Villagers</h3>
+      <p>If you change from <strong>Scene 9 to Scene 10</strong> or <strong>Scene 10 to Scene 11</strong>, practice your quick changes using your traveler or villager costume.</p>
+      <p><strong>You do not need to wear your dresses.</strong> Put the costume pieces over your all-black clothes.</p>
+      <h3>Angels</h3>
+      <p>Put your <strong>Angel Dress</strong> and <strong>Overlay</strong> over your <strong>FITTED BLACK TOP AND LEGGINGS</strong>. Wear your <strong>white shoes</strong>.</p>
+      <p><strong>You do not need to put on the unitard.</strong></p>
+      <h3>Important reminder</h3>
+      <p>Watch the main <strong>CHOSEN group chat</strong> today and throughout production weekend for important announcements, updates, and instructions.</p>
     </div>
     <div class="rehearsalNoticeActions">
       <a class="btn primary" href="schedule.html">View My Calls</a>
@@ -41,12 +39,12 @@ export function initRehearsalAnnouncement({ doc = document, win = window, now = 
 
   const banner = doc.createElement('aside');
   banner.className = 'rehearsalNoticeBanner';
-  banner.setAttribute('aria-label', 'Tonight’s rehearsal update');
-  banner.innerHTML = `<div><strong>Tonight · December 17 · Auditorium · Ready at 6:30 PM</strong><span>Everyone stays until 10:30 PM, including children</span></div><button class="btn" type="button" aria-haspopup="dialog" aria-controls="rehearsal-announcement">Tonight’s rehearsal update</button>`;
+  banner.setAttribute('aria-label', 'Dancer dress rehearsal update');
+  banner.innerHTML = `<div><strong>Dancers · Saturday, December 19 · Dress rehearsal</strong><span>Wear all fitted black: leggings, not shorts.</span></div><button class="btn" type="button" aria-haspopup="dialog" aria-controls="rehearsal-announcement">Read dancer instructions</button>`;
   const reopen = banner.querySelector('button');
   const stylesheet = doc.createElement('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = 'rehearsal-announcement.css?v=20261217-finaltech1';
+  stylesheet.href = 'rehearsal-announcement.css?v=20261219-dress1';
   doc.head.append(stylesheet);
   doc.body.append(dialog);
   const header = doc.querySelector('header');
@@ -62,11 +60,14 @@ export function initRehearsalAnnouncement({ doc = document, win = window, now = 
     dialog.remove();
     banner.remove();
     doc.removeEventListener('visibilitychange', expire);
+    doc.removeEventListener('chosen-person-change', maybeShow);
+    doc.removeEventListener('change', onNameChange);
+    win.removeEventListener('storage', maybeShow);
     win.removeEventListener('pageshow', expire);
     return true;
   };
   const show = () => {
-    if (expire()) return;
+    if (expire() || dialog.open) return;
     if (typeof dialog.showModal === 'function') dialog.showModal();
     else dialog.setAttribute('open', '');
     dialog.querySelector('[data-notice-close]').focus();
@@ -83,7 +84,29 @@ export function initRehearsalAnnouncement({ doc = document, win = window, now = 
   doc.addEventListener('visibilitychange', expire);
   win.addEventListener('pageshow', expire);
   timer = win.setTimeout(expire, REHEARSAL_NOTICE_EXPIRES - now());
-  let seen = false;
-  try { seen = Boolean(win.localStorage.getItem(SEEN_KEY)); } catch (_) { /* Storage is optional. */ }
-  if (!seen) show();
+  // The banner is accessible even before a name is chosen. Only a selected
+  // dancer gets the automatic pop-up, so other departments are not interrupted.
+  let peoplePromise;
+  let shownOnThisPage = false;
+  async function maybeShow() {
+    if (expired || shownOnThisPage || dialog.open) return;
+    try {
+      if (win.localStorage.getItem(SEEN_KEY) || !win.localStorage.getItem('chosen2026-person')) return;
+      peoplePromise ||= fetcher('company.json', { cache: 'no-store' })
+        .then(async response => response.ok ? (await response.json()).people || [] : []);
+      const people = await peoplePromise;
+      const person = findPerson(people, win.localStorage.getItem('chosen2026-person'));
+      if (!expired && !shownOnThisPage && person?.groups?.includes('Dancers') && !win.localStorage.getItem(SEEN_KEY)) {
+        shownOnThisPage = true;
+        show();
+      }
+    } catch (_) { /* The banner stays usable if storage or the roster is unavailable. */ }
+  }
+  function onNameChange(event) {
+    if (event.target?.id === 'castSelect') void maybeShow();
+  }
+  doc.addEventListener('chosen-person-change', maybeShow);
+  doc.addEventListener('change', onNameChange);
+  win.addEventListener('storage', maybeShow);
+  return maybeShow();
 }
