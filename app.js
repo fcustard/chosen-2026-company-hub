@@ -457,7 +457,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (document.body.dataset.page === 'home') {
     document.addEventListener('chosen-person-change', () => void renderHomeQuest(d));
     try {
-      const { initHomeDashboard } = await import('./home-dashboard.js?v=20261217-earlycalls1');
+      const { initHomeDashboard } = await import('./home-dashboard.js?v=20261220-showday1');
       await initHomeDashboard(d);
     } catch (error) {
       console.error('Unable to load the personal rehearsal plan.', error);
@@ -1326,9 +1326,9 @@ document.addEventListener('DOMContentLoaded', async () => {
       const timeDetails = showDay
         ? [
             reportTime || `Crew call: ${showDay.crewCall}`,
-            ...(reportTime ? [] : [`Company call: ${showDay.companyCall}`]),
+            ...(reportTime ? [] : [...(showDay.principalCall ? [`Mary & Joseph: ${showDay.principalCall}`] : []), `Other cast: ${showDay.companyCall}`]),
             `Show begins: ${showDay.showtime}`,
-            `Tentative end: ${showDay.tentativeEnd}`
+            `Tentative show end: ${showDay.tentativeEnd} (not release)`
           ].map(line => `<span class="callTimeLine">${esc(line)}</span>`).join('')
         : personalArrival
           ? `<span class="callTimeLine">Report at ${esc(personalArrival)}</span>${personalEnd ? `<span class="callTimeLine">Scheduled through ${esc(personalEnd)}</span>` : ''}`
@@ -1385,6 +1385,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
               </div>
 
+              ${showDay ? `<div class="callout"><p><a href="show-day.html"><strong>Show Day Command Center</strong></a></p>${personalView && person && showDay.recordingPeopleIds?.some(id => samePersonId(id, person.id)) ? `<p><strong>Your recording:</strong> ${esc(showDay.recordingWhen)}. Go to ${esc(showDay.recordingLocation)}.</p>` : ""}<p>Adults: help clean up after pictures. Minors: wait for approval. Parents: pick up at the front of the stage after release.</p></div>` : ""}
               <div class="groupTags">
                 ${normalizeGroupList(x.callGroups)
                   .map(

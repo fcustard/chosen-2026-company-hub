@@ -1,4 +1,4 @@
-import { findPerson, personMatchesCall, upcomingPublishedCalls, personalCallSummary, callAnchor, callPublicationStatus } from './personal-calls.js?v=20261217-earlycalls1';
+import { samePersonId, findPerson, personMatchesCall, upcomingPublishedCalls, personalCallSummary, callAnchor, callPublicationStatus } from './personal-calls.js?v=20261217-earlycalls1';
 import { preparationChecklist, createPreparationStore } from './preparation-checklist.js?v=20261030-prep1';
 
 const personKey = 'chosen2026-person';
@@ -161,6 +161,19 @@ export async function initHomeDashboard(content, { root = document, fetcher = fe
       const visible = relevantUpdates(updates, selected, clock());
       updatePanel.hidden = !visible.length;
       updatePanel.innerHTML = `<p class="ey">${selected ? 'UPDATES FOR YOUR PREPARATION' : 'LATEST HUB UPDATES'}</p><h2>What changed?</h2><div class="hubUpdates">${visible.map(update => `<article><p class="updateDate">${esc(new Intl.DateTimeFormat('en-US', {month:'short',day:'numeric',timeZone:'America/New_York'}).format(new Date(update.publishedAt)))}</p><h3>${esc(update.title)}</h3><p>${esc(update.description)}</p>${/^(?:[a-z0-9-]+\.html)(?:[?#][^"<>]*)?$/i.test(update.url || '') ? `<a href="${esc(update.url)}">${esc(update.linkLabel || 'View update')} →</a>` : ''}</article>`).join('')}</div>`;
+    }
+    const showPanel = root.querySelector('#homeShowDay');
+    if (showPanel) {
+      const show = (content.schedule?.rehearsals || []).find(x => x.eventKey === 'CHOSEN-20261220-SHOW');
+      showPanel.hidden = !show || new Date(show.end) < clock();
+      if (!showPanel.hidden) {
+        const time = selected ? personalCallSummary(selected, show).report : '';
+        const recording = selected && show.showDay?.recordingPeopleIds?.some(id => samePersonId(id, selected.id));
+        showPanel.innerHTML = '<h2>Sunday, Dec 20 · Show Day</h2>' +
+          (time ? '<p><strong>Your report: ' + esc(time) + '</strong></p>' : '<p>Choose your name to see your report time.</p>') +
+          (recording ? '<p><strong>Your recording:</strong> ' + esc(show.showDay.recordingWhen) + '. Go to ' + esc(show.showDay.recordingLocation) + '.</p>' : '') +
+          '<p><strong>6:00 PM show</strong> · The Faith Center Auditorium</p><p><a class="btn gold" href="show-day.html">Show Day Command Center</a></p>';
+      }
     }
     change.hidden = !selected;
     helper.textContent = canRemember
