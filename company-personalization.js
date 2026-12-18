@@ -16,6 +16,8 @@ document.addEventListener('DOMContentLoaded',async()=>{
   let roster;
   try{roster=await loadCompanyRoster()}catch(e){return}
   const people=Array.isArray(roster.people)?roster.people:[];
+  let show=null;
+  try { const r=await fetch('content.json',{cache:'no-store'}); if(r.ok){const c=await r.json(); show=(c.schedule?.rehearsals||[]).find(x=>x.eventKey==='CHOSEN-20261220-SHOW' && new Date(x.end)>=new Date());} } catch (_) {}
   const select=document.querySelector('#castSelect');
   const result=document.querySelector('#roleResult');
   if(!select||!result)return;
@@ -38,11 +40,15 @@ document.addEventListener('DOMContentLoaded',async()=>{
     if(p.understudy) cards.push(`<div><small>UNDERSTUDY</small><strong>${cEsc(p.understudy)}</strong></div>`);
     if(p.danceEnsemble) cards.push(`<div><small>DANCE</small><strong>${cEsc(danceLabel(p))}</strong></div>`);
 
+    const idKey=id=>String(id||'').replace(/^P-/i,'').toLowerCase();
+    const report=show&&Object.entries(show.personalCallTimes||{}).find(([id])=>[p.id,...(p.legacyIds||[])].some(x=>idKey(id)===idKey(x)))?.[1];
+    const recording=show?.showDay?.recordingPeopleIds?.some(id=>[p.id,...(p.legacyIds||[])].some(x=>idKey(id)===idKey(x)));
     result.innerHTML=`
       <div class="savedPersonTop"><span class="savedBadge">REMEMBERED ON THIS DEVICE</span><button id="forgetPerson" class="textBtn" type="button">Change person</button></div>
       <h3>Hi, ${cEsc(p.name.split(/\s+/)[0])}.</h3>
       <div class="roleTitle">${cEsc(p.roles)}</div>
       <div class="roleMeta${cards.length===1?' single':''}">${cards.join('')}</div>
+      ${report ? `<div class="callout"><h4>Sunday, Dec 20</h4><p><strong>Your report: ${cEsc(report)}</strong> · Show: 6:00 PM</p>${recording ? `<p><strong>Your recording:</strong> ${cEsc(show.showDay.recordingWhen)}. Go to ${cEsc(show.showDay.recordingLocation)}.</p>` : ""}<p><a href="show-day.html">Read the full show day plan</a></p></div>` : ""}
       <div class="roleActions">
         <a class="btn primary" href="schedule.html">My Calls</a>
         <a class="btn" href="scripts.html">My scene scripts</a>
