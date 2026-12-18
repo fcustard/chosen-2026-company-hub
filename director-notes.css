@@ -1,0 +1,35 @@
+/* Director's notes: single-column, responsive and printable. */
+.director-notes { max-width: 760px; margin: 0 auto; padding: 1.2rem 1rem 3rem; }
+.director-notes [hidden] { display: none !important; }
+.director-notes .director-intro { padding: 1rem 0 0; }
+.director-intro h1 { font-size: clamp(1.8rem, 5.5vw, 2.8rem); line-height: 1.15; }
+.director-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1rem; }
+.director-actions .btn { white-space: normal; text-align: center; }
+.director-card { border: 1px solid rgba(180, 194, 217, .28); border-radius: 14px; padding: clamp(1rem, 4vw, 1.55rem); margin: 1rem 0; background: rgba(126, 151, 183, .07); scroll-margin-top: 6rem; }
+.director-card h2 { font-size: clamp(1.35rem, 4vw, 1.8rem); margin: 0 0 .65rem; line-height: 1.2; }
+.director-card p, .director-card li { line-height: 1.6; }
+.director-card li + li { margin-top: .45rem; }
+.director-card ul, .director-card ol { padding-left: 1.25rem; }
+.director-card label { display: block; font-weight: 700; margin-bottom: .45rem; }
+.director-card select { width: 100%; max-width: 100%; min-height: 44px; padding: .6rem; font: inherit; }
+.director-call { padding: .8rem 0; border-top: 1px solid rgba(180, 194, 217, .3); }
+.director-call p { margin: .25rem 0; }
+.director-calls button { margin-top: .65rem; }
+.print-label { display: none; }
+@media (max-width: 520px) {
+  .director-actions { flex-direction: column; }
+  .director-actions .btn, .director-card .btn { width: 100%; box-sizing: border-box; }
+}
+@media print {
+  @page { size: auto; margin: .55in; }
+  body[data-page="director-notes"] { background: white !important; color: black !important; }
+  body[data-page="director-notes"] > :not(main),
+  .director-notes > :not(#backstage-calls),
+  #backstage-calls button { display: none !important; }
+  .director-notes, #backstage-calls { display: block !important; padding: 0 !important; margin: 0 !important; max-width: none !important; border: 0 !important; background: white !important; box-shadow: none !important; color: black !important; }
+  #backstage-calls * { color: black !important; }
+  #backstage-calls .print-label { display: block; font-weight: bold; margin: 0 0 .6rem; }
+  #backstage-calls h2 { font-size: 20pt; }
+  #backstage-calls .director-call { break-inside: avoid; border-color: black; }
+  #backstage-calls p { font-size: 12pt; line-height: 1.45; }
+}

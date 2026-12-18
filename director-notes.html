@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d1726">
+  <title>Director’s Notes | CHOSEN 2026</title>
+  <link rel="stylesheet" href="styles.css?v=20261107-reminders">
+  <link rel="stylesheet" href="site-flow.css?v=20261030-flow1">
+  <link rel="stylesheet" href="director-notes.css?v=20261218-notes1">
+  <script defer src="app.js?v=20261219-dress1"></script>
+  <script type="module" src="director-notes.js?v=20261218-notes1"></script>
+</head>
+<body data-page="director-notes">
+<header class="sitebar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <small>THE FAITH CENTER PRESENTS</small>
+        <b>CHOSEN 2026</b>
+        <span>Company Hub</span>
+      </a>
+
+      <button id="menuBtn" class="menu" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
+
+      <nav id="nav" aria-label="Primary"><a href="schedule.html">My Calls</a><a href="scripts.html">Scripts</a><a href="music.html">Music</a><a href="practice.html">Practice</a><a href="this-week.html">This Week</a><a href="search.html">Search</a><details class="navMore"><summary>More</summary><div class="navMoreMenu"><a href="lines.html">Lines</a><a href="schedule.html?view=all">Full Schedule</a><a href="resources.html">Resources</a><a href="company.html">Company</a><a href="production.html">Production</a><a href="getting-started.html">Start Here</a></div></details></nav>
+    </div>
+  </header>
+  <main class="director-notes">
+    <section class="sub director-intro">
+      <p class="ey">DECEMBER 19–20, 2026</p>
+      <h1>Director’s Notes &amp; Backstage Protocol</h1>
+      <p>Read these notes before final dress and show day.</p>
+      <p>Check <a href="schedule.html">My Calls</a> for your report time. These notes do not change your call.</p>
+      <div class="director-actions"><a class="btn" href="#backstage-calls">Backstage calls / print guide</a><a class="btn" href="show-day-cues.html">Show Day Run &amp; Cues</a></div>
+    </section>
+    <section class="director-card director-filter" id="notes-filter" hidden>
+      <h2>Notes for your role</h2>
+      <p id="notes-status" role="status" aria-live="polite">Choose the notes you need.</p>
+      <label for="notes-role">View notes</label>
+      <select id="notes-role">
+        <option value="all">All notes</option>
+        <option value="mine" hidden>My roles</option>
+        <option value="cast">Cast & dancers</option>
+        <option value="stage-management">Stage Manager & Stage Assistants</option>
+        <option value="wardrobe">Wardrobe</option>
+        <option value="props">Props</option>
+        <option value="runners">Runners</option>
+        <option value="stagehands">Stagehands</option>
+        <option value="tech">Audio, Lighting & LED</option>
+      </select>
+      <p class="note">Help on another team? Pick that role or view all notes. <a href="company.html#my-role">Change person</a>.</p>
+    </section>
+    <section class="director-card" id="everyone">
+      <h2>Everyone</h2>
+      <ul>
+        <li>Look for work that needs to be done. Do not wait for someone to ask.</li>
+        <li>Think ahead. Help your team and tell them what they need to know.</li>
+        <li>Stay focused. Keep side talks and distractions to a minimum.</li>
+        <li>Stay ready to help until your work is done. Do not sit or chat while work is waiting.</li>
+        <li>If something goes wrong, stay calm. Follow the Stage Manager. If anyone is in immediate danger, stop and call for help.</li>
+      </ul>
+    </section>
+    <section class="director-card" id="backstage">
+      <h2>Backstage rules</h2>
+      <ul>
+        <li>Keep quiet. Microphones may be LIVE!</li>
+        <li>Practice quick microphone changes.</li>
+        <li>Stay in your assigned dressing room when you are not on stage or called to standby.</li>
+        <li>Tell a runner or the Stage Manager if you need to leave your assigned area.</li>
+        <li>Keep paths clear. Listen for calls and follow directions.</li>
+      </ul>
+    </section>
+    <section class="director-card" id="cast" data-note-role="cast">
+      <h2>Cast & dancers</h2>
+      <ul>
+        <li>Use words that fit Bible times. Avoid modern slang.</li>
+        <li>Speak each word clearly and loudly enough for the audience to hear.</li>
+        <li>Keep each scene moving with energy. Do not let it drag.</li>
+        <li>Be ready for your entrances, exits and scene changes.</li>
+      </ul>
+    </section>
+    <section class="director-card" id="stage-management" data-note-role="stage-management">
+      <h2>Stage Manager & Stage Assistants</h2>
+      <ul>
+        <li>Bring your walkie-talkies.</li>
+        <li>Keep the paths clear for cast members coming on and off stage.</li>
+        <li>Keep your assigned wings quiet so everyone can hear calls.</li>
+        <li>Think ahead to the next scene change and tell your team what is needed.</li>
+        <li>The Stage Manager gives the official cues. Runners pass along calls; they do not give technical cues.</li>
+      </ul>
+    </section>
+    <section class="director-card" id="wardrobe" data-note-role="wardrobe">
+      <h2>Wardrobe</h2>
+      <ul>
+        <li>Once everyone is dressed, set out the next costumes for quick changes.</li>
+        <li>Check each dressing room often. Keep the rooms neat.</li>
+        <li>Check that all headpieces are pinned in place.</li>
+        <li>Check costumes for any last-minute fixes.</li>
+        <li>Bring a fanny pack with safety pins, bobby pins, scissors and other wardrobe supplies.</li>
+      </ul>
+    </section>
+    <section class="director-card" id="props" data-note-role="props">
+      <h2>Props</h2>
+      <ul>
+        <li>Get props ready one scene early for actors and dancers.</li>
+        <li>Put props back in place as soon as they are returned.</li>
+        <li>Keep prop tables neat and clearly labeled.</li>
+        <li>Help stagehands move or clear props as assigned.</li>
+      </ul>
+    </section>
+    <section class="director-card" id="runners" data-note-role="runners">
+      <h2>Runners</h2>
+      <ul>
+        <li>Stay active, alert and ready to help.</li>
+        <li>Give cast members their scene calls.</li>
+        <li>Tell cast when to get props, get ready and go to their assigned wings.</li>
+        <li>Help with prop handoffs and quick costume changes.</li>
+        <li>Keep backstage and dressing rooms quiet.</li>
+        <li>Help other teams when needed. Pass along the Stage Manager’s calls. Do not give technical cues.</li>
+      </ul>
+    </section>
+    <section class="director-card" id="stagehands" data-note-role="stagehands">
+      <h2>Stagehands</h2>
+      <ul>
+        <li>Know the next set move before the current scene ends.</li>
+        <li>Keep paths clear and move sets and props only as assigned.</li>
+        <li>Follow the Stage Manager’s cues.</li>
+      </ul>
+    </section>
+    <section class="director-card" id="tech" data-note-role="tech">
+      <h2>Audio, Lighting & LED</h2>
+      <ul>
+        <li>Confirm when you are on standby.</li>
+        <li>Wait for the Stage Manager’s GO before running a cue.</li>
+        <li>Keep the team informed if a cue or microphone change needs help.</li>
+      </ul>
+    </section>
+    <section class="director-card director-calls" id="backstage-calls">
+      <p class="print-label">CHOSEN 2026 · Backstage quick guide</p>
+      <h2>Standard backstage calls &amp; responses</h2>
+      <p>Speak clearly, quietly and with respect. Answer each call so the runner knows you heard it.</p>
+      <div class="director-call"><p><strong>Runner:</strong> “15 minutes, please. 15 minutes.”</p><p><strong>Cast:</strong> “Thank you, 15!”</p></div>
+      <div class="director-call"><p><strong>Runner:</strong> “5 minutes, please. 5 minutes to places.”</p><p><strong>Cast:</strong> “Thank you, 5!”</p></div>
+      <div class="director-call"><p><strong>Runner:</strong> “Places, please. Places for Scene 9.”</p><p><strong>Cast:</strong> “Thank you, places for Scene 9!”</p></div>
+      <div class="director-call"><p><strong>Runner:</strong> “Scene 9, collect your props and report to the wings.”</p><p><strong>Cast:</strong> “Thank you, Scene 9!”</p></div>
+      <p>Only the Stage Manager gives official cues. Keep paths clear and stay quiet backstage.</p>
+      <button type="button" class="btn gold" id="print-backstage" hidden>Print backstage quick guide</button>
+    </section>
+    <section class="director-card" id="director-feedback">
+      <h2>Department leads: send your notes</h2>
+      <p>Before final dress, send the director a short note if your team needs help.</p>
+      <ol><li>What is the problem?</li><li>What needs to change?</li><li>What help do you need?</li></ol>
+      <a class="btn gold" data-link="help" href="company.html#help">Production Help</a>
+    </section>
+    <section class="director-card">
+      <h2>Finish strong together</h2>
+      <p>We are in the final stretch. Let's serve with care, work as one team, and give our best. Thank you for your hard work and commitment!</p>
+    </section>
+  </main>
+  <footer><b>CHOSEN 2026</b><span>Broadway Church Production &amp; Dance System™</span></footer>
+</body>
+</html>
