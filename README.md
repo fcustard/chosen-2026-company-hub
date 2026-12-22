@@ -1,2 +1,3 @@
-# chosen-2026-public-celebration
-Public CHOSEN 2026 celebration and team feedback pages only.
+# CHOSEN 2026 — Public Celebration Hub
+
+Public post-show celebration and approved feedback links only. Production files and internal materials are maintained separately with restricted access.
